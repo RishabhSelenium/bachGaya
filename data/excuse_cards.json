@@ -1,0 +1,1327 @@
+[
+  {
+    "id": "boss_deck_recovered",
+    "type": "proof",
+    "title": "Recovered deck PDF",
+    "tags": [
+      "office",
+      "proof",
+      "document"
+    ],
+    "believability": 72,
+    "drama": 8,
+    "risk": 6,
+    "proof": 78,
+    "shame": 3
+  },
+  {
+    "id": "boss_status_thread",
+    "type": "proof",
+    "title": "Status thread screenshot",
+    "tags": [
+      "office",
+      "corporate",
+      "accountability",
+      "proof"
+    ],
+    "believability": 74,
+    "drama": 6,
+    "risk": 7,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "boss_camera_bandwidth",
+    "type": "cause",
+    "title": "Bandwidth died mid-call",
+    "tags": [
+      "office",
+      "tech",
+      "corporate"
+    ],
+    "believability": 67,
+    "drama": 8,
+    "risk": 8,
+    "proof": 22,
+    "shame": 4
+  },
+  {
+    "id": "boss_version_history",
+    "type": "proof",
+    "title": "Version history proof",
+    "tags": [
+      "office",
+      "document",
+      "proof"
+    ],
+    "believability": 78,
+    "drama": 5,
+    "risk": 5,
+    "proof": 82,
+    "shame": 2
+  },
+  {
+    "id": "boss_lunch_client_call",
+    "type": "cause",
+    "title": "Client callback came",
+    "tags": [
+      "office",
+      "calendar",
+      "corporate"
+    ],
+    "believability": 66,
+    "drama": 8,
+    "risk": 9,
+    "proof": 28,
+    "shame": 4
+  },
+  {
+    "id": "boss_shared_drive_sync",
+    "type": "cause",
+    "title": "Drive sync got stuck",
+    "tags": [
+      "office",
+      "tech",
+      "document"
+    ],
+    "believability": 68,
+    "drama": 8,
+    "risk": 8,
+    "proof": 30,
+    "shame": 4
+  },
+  {
+    "id": "boss_sprint_blocker",
+    "type": "emotion",
+    "title": "Blocked, not lazy",
+    "tags": [
+      "office",
+      "accountability",
+      "calm"
+    ],
+    "believability": 70,
+    "drama": 6,
+    "risk": 7,
+    "proof": 0,
+    "shame": 7
+  },
+  {
+    "id": "boss_late_build_logs",
+    "type": "proof",
+    "title": "Build logs prove work",
+    "tags": [
+      "office",
+      "proof",
+      "tech"
+    ],
+    "believability": 76,
+    "drama": 7,
+    "risk": 6,
+    "proof": 80,
+    "shame": 3
+  },
+  {
+    "id": "boss_client_timezone",
+    "type": "cause",
+    "title": "Timezone mix-up happened",
+    "tags": [
+      "office",
+      "calendar",
+      "corporate"
+    ],
+    "believability": 65,
+    "drama": 8,
+    "risk": 10,
+    "proof": 24,
+    "shame": 4
+  },
+  {
+    "id": "boss_demo_backup",
+    "type": "proof",
+    "title": "Backup demo ready",
+    "tags": [
+      "office",
+      "proof",
+      "startup"
+    ],
+    "believability": 73,
+    "drama": 10,
+    "risk": 8,
+    "proof": 72,
+    "shame": 4
+  },
+  {
+    "id": "mom_cab_receipt",
+    "type": "proof",
+    "title": "Cab receipt, Maa",
+    "tags": [
+      "family",
+      "late-night",
+      "proof"
+    ],
+    "believability": 72,
+    "drama": 7,
+    "risk": 6,
+    "proof": 72,
+    "shame": 3
+  },
+  {
+    "id": "mom_medicine_bill",
+    "type": "proof",
+    "title": "Medicine bill saved",
+    "tags": [
+      "family",
+      "health",
+      "proof"
+    ],
+    "believability": 78,
+    "drama": 6,
+    "risk": 5,
+    "proof": 82,
+    "shame": 2
+  },
+  {
+    "id": "mom_function_voice_note",
+    "type": "emotion",
+    "title": "Chachu confirmed lovingly",
+    "tags": [
+      "family",
+      "emotion",
+      "respect"
+    ],
+    "believability": 70,
+    "drama": 12,
+    "risk": 8,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "mom_cleaning_before_photo",
+    "type": "proof",
+    "title": "Before-cleaning photo",
+    "tags": [
+      "family",
+      "home",
+      "proof"
+    ],
+    "believability": 68,
+    "drama": 8,
+    "risk": 8,
+    "proof": 60,
+    "shame": 5
+  },
+  {
+    "id": "mom_order_for_you",
+    "type": "emotion",
+    "title": "Ordered for you",
+    "tags": [
+      "family",
+      "food",
+      "emotion"
+    ],
+    "believability": 69,
+    "drama": 12,
+    "risk": 7,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "mom_train_ticket",
+    "type": "proof",
+    "title": "Train ticket screenshot",
+    "tags": [
+      "family",
+      "travel",
+      "proof"
+    ],
+    "believability": 76,
+    "drama": 5,
+    "risk": 5,
+    "proof": 82,
+    "shame": 2
+  },
+  {
+    "id": "mom_router_blinking",
+    "type": "proof",
+    "title": "Router light video",
+    "tags": [
+      "family",
+      "home",
+      "tech",
+      "proof"
+    ],
+    "believability": 72,
+    "drama": 6,
+    "risk": 6,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "mom_honest_low_battery",
+    "type": "cause",
+    "title": "Phone died honestly",
+    "tags": [
+      "family",
+      "emotion",
+      "tech"
+    ],
+    "believability": 64,
+    "drama": 8,
+    "risk": 10,
+    "proof": 14,
+    "shame": 6
+  },
+  {
+    "id": "mom_tiffin_respect",
+    "type": "emotion",
+    "title": "Saved tiffin respectfully",
+    "tags": [
+      "family",
+      "food",
+      "respect"
+    ],
+    "believability": 70,
+    "drama": 8,
+    "risk": 6,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "mom_video_freeze",
+    "type": "cause",
+    "title": "Video froze, promise",
+    "tags": [
+      "family",
+      "home",
+      "tech"
+    ],
+    "believability": 65,
+    "drama": 7,
+    "risk": 9,
+    "proof": 18,
+    "shame": 4
+  },
+  {
+    "id": "aunty_salary_tax",
+    "type": "cause",
+    "title": "Tax season confusion",
+    "tags": [
+      "shaadi",
+      "salary-dodge",
+      "sanskar"
+    ],
+    "believability": 64,
+    "drama": 8,
+    "risk": 10,
+    "proof": 10,
+    "shame": 6
+  },
+  {
+    "id": "aunty_shaadi_elder_first",
+    "type": "emotion",
+    "title": "Elders first, aunty",
+    "tags": [
+      "shaadi",
+      "family",
+      "sanskar"
+    ],
+    "believability": 74,
+    "drama": 10,
+    "risk": 6,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "aunty_job_learning",
+    "type": "emotion",
+    "title": "Learning before switching",
+    "tags": [
+      "shaadi",
+      "respect",
+      "calm"
+    ],
+    "believability": 68,
+    "drama": 6,
+    "risk": 7,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "aunty_photo_formal",
+    "type": "proof",
+    "title": "Formal photo pending",
+    "tags": [
+      "shaadi",
+      "proof",
+      "sanskar"
+    ],
+    "believability": 70,
+    "drama": 7,
+    "risk": 7,
+    "proof": 62,
+    "shame": 4
+  },
+  {
+    "id": "aunty_whatsapp_muted",
+    "type": "cause",
+    "title": "Family group muted",
+    "tags": [
+      "family",
+      "tech",
+      "respect"
+    ],
+    "believability": 62,
+    "drama": 6,
+    "risk": 12,
+    "proof": 8,
+    "shame": 5
+  },
+  {
+    "id": "aunty_salary_rounding",
+    "type": "emotion",
+    "title": "Rounded down humbly",
+    "tags": [
+      "salary-dodge",
+      "sanskar",
+      "respect"
+    ],
+    "believability": 67,
+    "drama": 7,
+    "risk": 8,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "aunty_sunday_pooja",
+    "type": "cause",
+    "title": "Pooja timing clash",
+    "tags": [
+      "family",
+      "sanskar",
+      "calendar"
+    ],
+    "believability": 73,
+    "drama": 10,
+    "risk": 6,
+    "proof": 10,
+    "shame": 3
+  },
+  {
+    "id": "aunty_biodata_update",
+    "type": "proof",
+    "title": "Biodata being updated",
+    "tags": [
+      "shaadi",
+      "proof",
+      "family"
+    ],
+    "believability": 69,
+    "drama": 8,
+    "risk": 8,
+    "proof": 60,
+    "shame": 5
+  },
+  {
+    "id": "aunty_career_blessings",
+    "type": "emotion",
+    "title": "Need blessings first",
+    "tags": [
+      "shaadi",
+      "respect",
+      "emotion"
+    ],
+    "believability": 72,
+    "drama": 9,
+    "risk": 6,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "aunty_network_issue",
+    "type": "cause",
+    "title": "Network went sanskari",
+    "tags": [
+      "family",
+      "tech",
+      "sanskar"
+    ],
+    "believability": 61,
+    "drama": 9,
+    "risk": 13,
+    "proof": 10,
+    "shame": 7
+  },
+  {
+    "id": "gf_seen_typing",
+    "type": "emotion",
+    "title": "Reply draft got heavy",
+    "tags": [
+      "dating",
+      "ghosting",
+      "emotion"
+    ],
+    "believability": 70,
+    "drama": 9,
+    "risk": 7,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "gf_anniversary_alarm",
+    "type": "proof",
+    "title": "Alarm was set",
+    "tags": [
+      "dating",
+      "calendar",
+      "proof"
+    ],
+    "believability": 75,
+    "drama": 8,
+    "risk": 6,
+    "proof": 78,
+    "shame": 3
+  },
+  {
+    "id": "gf_plan_migraine",
+    "type": "cause",
+    "title": "Migraine hit suddenly",
+    "tags": [
+      "dating",
+      "health",
+      "emotion"
+    ],
+    "believability": 66,
+    "drama": 14,
+    "risk": 9,
+    "proof": 12,
+    "shame": 6
+  },
+  {
+    "id": "gf_story_auto_open",
+    "type": "cause",
+    "title": "Story auto-opened",
+    "tags": [
+      "dating",
+      "ghosting",
+      "tech"
+    ],
+    "believability": 62,
+    "drama": 9,
+    "risk": 12,
+    "proof": 12,
+    "shame": 6
+  },
+  {
+    "id": "gf_location_old_cache",
+    "type": "cause",
+    "title": "Location cache purana",
+    "tags": [
+      "dating",
+      "tech",
+      "proof"
+    ],
+    "believability": 65,
+    "drama": 7,
+    "risk": 10,
+    "proof": 24,
+    "shame": 5
+  },
+  {
+    "id": "gf_gift_tracking",
+    "type": "proof",
+    "title": "Gift tracking link",
+    "tags": [
+      "dating",
+      "proof",
+      "calendar"
+    ],
+    "believability": 76,
+    "drama": 7,
+    "risk": 5,
+    "proof": 80,
+    "shame": 3
+  },
+  {
+    "id": "gf_new_excuse_note",
+    "type": "emotion",
+    "title": "No repeat, honest",
+    "tags": [
+      "dating",
+      "honesty",
+      "emotion"
+    ],
+    "believability": 70,
+    "drama": 10,
+    "risk": 7,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "gf_battery_receipt",
+    "type": "proof",
+    "title": "Low battery screenshot",
+    "tags": [
+      "dating",
+      "tech",
+      "proof"
+    ],
+    "believability": 70,
+    "drama": 6,
+    "risk": 7,
+    "proof": 68,
+    "shame": 3
+  },
+  {
+    "id": "gf_calendar_shared",
+    "type": "proof",
+    "title": "Shared calendar proof",
+    "tags": [
+      "dating",
+      "calendar",
+      "proof"
+    ],
+    "believability": 74,
+    "drama": 6,
+    "risk": 6,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "gf_call_anxiety",
+    "type": "emotion",
+    "title": "I froze, sorry",
+    "tags": [
+      "dating",
+      "emotion",
+      "honesty"
+    ],
+    "believability": 71,
+    "drama": 12,
+    "risk": 7,
+    "proof": 0,
+    "shame": 6
+  },
+  {
+    "id": "hr_doctor_certificate",
+    "type": "proof",
+    "title": "Doctor certificate",
+    "tags": [
+      "office",
+      "health",
+      "document",
+      "proof"
+    ],
+    "believability": 82,
+    "drama": 5,
+    "risk": 4,
+    "proof": 88,
+    "shame": 2
+  },
+  {
+    "id": "hr_goa_work_log",
+    "type": "proof",
+    "title": "Work log attached",
+    "tags": [
+      "office",
+      "document",
+      "calm"
+    ],
+    "believability": 74,
+    "drama": 5,
+    "risk": 6,
+    "proof": 78,
+    "shame": 2
+  },
+  {
+    "id": "hr_founder_permission",
+    "type": "proof",
+    "title": "Learning approval mail",
+    "tags": [
+      "startup",
+      "corporate",
+      "document"
+    ],
+    "believability": 70,
+    "drama": 7,
+    "risk": 8,
+    "proof": 70,
+    "shame": 3
+  },
+  {
+    "id": "hr_timesheet_draft",
+    "type": "proof",
+    "title": "Timesheet draft saved",
+    "tags": [
+      "office",
+      "document",
+      "proof"
+    ],
+    "believability": 76,
+    "drama": 5,
+    "risk": 5,
+    "proof": 82,
+    "shame": 2
+  },
+  {
+    "id": "hr_training_certificate",
+    "type": "proof",
+    "title": "Training certificate",
+    "tags": [
+      "office",
+      "document",
+      "corporate"
+    ],
+    "believability": 78,
+    "drama": 4,
+    "risk": 4,
+    "proof": 84,
+    "shame": 2
+  },
+  {
+    "id": "hr_leave_portal_bug",
+    "type": "cause",
+    "title": "Leave portal bug",
+    "tags": [
+      "office",
+      "tech",
+      "document"
+    ],
+    "believability": 67,
+    "drama": 6,
+    "risk": 9,
+    "proof": 28,
+    "shame": 4
+  },
+  {
+    "id": "hr_cafe_wifi_invoice",
+    "type": "proof",
+    "title": "Cafe Wi-Fi invoice",
+    "tags": [
+      "office",
+      "proof",
+      "document"
+    ],
+    "believability": 70,
+    "drama": 6,
+    "risk": 7,
+    "proof": 70,
+    "shame": 4
+  },
+  {
+    "id": "hr_expense_gst_bill",
+    "type": "proof",
+    "title": "GST bill attached",
+    "tags": [
+      "office",
+      "document",
+      "money"
+    ],
+    "believability": 79,
+    "drama": 4,
+    "risk": 4,
+    "proof": 84,
+    "shame": 2
+  },
+  {
+    "id": "hr_policy_ack",
+    "type": "emotion",
+    "title": "Policy acknowledged calmly",
+    "tags": [
+      "office",
+      "corporate",
+      "calm"
+    ],
+    "believability": 71,
+    "drama": 4,
+    "risk": 5,
+    "proof": 0,
+    "shame": 3
+  },
+  {
+    "id": "hr_meeting_notes",
+    "type": "proof",
+    "title": "Meeting notes attached",
+    "tags": [
+      "office",
+      "document",
+      "accountability"
+    ],
+    "believability": 73,
+    "drama": 4,
+    "risk": 6,
+    "proof": 74,
+    "shame": 3
+  },
+  {
+    "id": "landlord_bank_delay",
+    "type": "cause",
+    "title": "Bank delay message",
+    "tags": [
+      "rent",
+      "money",
+      "date"
+    ],
+    "believability": 68,
+    "drama": 5,
+    "risk": 8,
+    "proof": 20,
+    "shame": 4
+  },
+  {
+    "id": "landlord_payment_ref",
+    "type": "proof",
+    "title": "Payment ref number",
+    "tags": [
+      "rent",
+      "money",
+      "proof"
+    ],
+    "believability": 82,
+    "drama": 4,
+    "risk": 4,
+    "proof": 88,
+    "shame": 2
+  },
+  {
+    "id": "landlord_water_meter",
+    "type": "proof",
+    "title": "Meter photo proof",
+    "tags": [
+      "rent",
+      "home",
+      "proof"
+    ],
+    "believability": 75,
+    "drama": 5,
+    "risk": 5,
+    "proof": 78,
+    "shame": 3
+  },
+  {
+    "id": "landlord_noise_guest",
+    "type": "emotion",
+    "title": "Guests left early",
+    "tags": [
+      "rent",
+      "home",
+      "respect"
+    ],
+    "believability": 67,
+    "drama": 7,
+    "risk": 8,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "landlord_deposit_receipt",
+    "type": "proof",
+    "title": "Deposit receipt",
+    "tags": [
+      "rent",
+      "money",
+      "document"
+    ],
+    "believability": 80,
+    "drama": 4,
+    "risk": 4,
+    "proof": 86,
+    "shame": 2
+  },
+  {
+    "id": "landlord_plumber_token",
+    "type": "proof",
+    "title": "Plumber token photo",
+    "tags": [
+      "rent",
+      "home",
+      "proof"
+    ],
+    "believability": 73,
+    "drama": 6,
+    "risk": 6,
+    "proof": 74,
+    "shame": 3
+  },
+  {
+    "id": "landlord_guest_entry",
+    "type": "proof",
+    "title": "Guest entry register",
+    "tags": [
+      "rent",
+      "home",
+      "document"
+    ],
+    "believability": 72,
+    "drama": 5,
+    "risk": 6,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "landlord_upi_limit",
+    "type": "cause",
+    "title": "UPI limit hit",
+    "tags": [
+      "rent",
+      "money",
+      "tech"
+    ],
+    "believability": 66,
+    "drama": 5,
+    "risk": 10,
+    "proof": 18,
+    "shame": 5
+  },
+  {
+    "id": "landlord_society_notice",
+    "type": "proof",
+    "title": "Society notice photo",
+    "tags": [
+      "rent",
+      "document",
+      "proof"
+    ],
+    "believability": 74,
+    "drama": 5,
+    "risk": 6,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "landlord_polite_extension",
+    "type": "emotion",
+    "title": "Two days, pakka",
+    "tags": [
+      "rent",
+      "money",
+      "respect"
+    ],
+    "believability": 66,
+    "drama": 6,
+    "risk": 9,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "weak_alarm_failed",
+    "type": "cause",
+    "title": "Alarm betrayed me",
+    "tags": [
+      "late",
+      "home"
+    ],
+    "believability": 38,
+    "drama": 10,
+    "risk": 24,
+    "proof": 0,
+    "shame": 8
+  },
+  {
+    "id": "weak_cat_keyboard",
+    "type": "cause",
+    "title": "Cat typed nonsense",
+    "tags": [
+      "tech",
+      "blame"
+    ],
+    "believability": 24,
+    "drama": 28,
+    "risk": 50,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "weak_cosmic_mercury",
+    "type": "cause",
+    "title": "Mercury retrograde",
+    "tags": [
+      "philosophy",
+      "drama"
+    ],
+    "believability": 22,
+    "drama": 35,
+    "risk": 52,
+    "proof": 0,
+    "shame": 18
+  },
+  {
+    "id": "weak_intern_again",
+    "type": "cause",
+    "title": "Intern again, obviously",
+    "tags": [
+      "office",
+      "blame"
+    ],
+    "believability": 28,
+    "drama": 24,
+    "risk": 48,
+    "proof": 0,
+    "shame": 14
+  },
+  {
+    "id": "weak_phone_in_fridge",
+    "type": "cause",
+    "title": "Phone fridge mein tha",
+    "tags": [
+      "home",
+      "tech"
+    ],
+    "believability": 30,
+    "drama": 20,
+    "risk": 42,
+    "proof": 4,
+    "shame": 15
+  },
+  {
+    "id": "weak_auto_correct",
+    "type": "cause",
+    "title": "Autocorrect ruined life",
+    "tags": [
+      "tech",
+      "drama"
+    ],
+    "believability": 34,
+    "drama": 18,
+    "risk": 34,
+    "proof": 0,
+    "shame": 12
+  },
+  {
+    "id": "weak_neighbor_wifi",
+    "type": "cause",
+    "title": "Neighbor Wi-Fi jealous",
+    "tags": [
+      "home",
+      "tech"
+    ],
+    "believability": 36,
+    "drama": 16,
+    "risk": 32,
+    "proof": 0,
+    "shame": 11
+  },
+  {
+    "id": "weak_cloud_angry",
+    "type": "cause",
+    "title": "Cloud was angry",
+    "tags": [
+      "tech",
+      "philosophy"
+    ],
+    "believability": 24,
+    "drama": 24,
+    "risk": 46,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "weak_traffic_spiritual",
+    "type": "cause",
+    "title": "Traffic felt spiritual",
+    "tags": [
+      "travel",
+      "philosophy"
+    ],
+    "believability": 30,
+    "drama": 22,
+    "risk": 40,
+    "proof": 0,
+    "shame": 13
+  },
+  {
+    "id": "weak_meeting_dream",
+    "type": "cause",
+    "title": "Meeting happened in dream",
+    "tags": [
+      "office",
+      "drama"
+    ],
+    "believability": 20,
+    "drama": 30,
+    "risk": 55,
+    "proof": 0,
+    "shame": 18
+  },
+  {
+    "id": "weak_crying_wifi",
+    "type": "emotion",
+    "title": "Wi-Fi made me emotional",
+    "tags": [
+      "emotion",
+      "tech"
+    ],
+    "believability": 32,
+    "drama": 28,
+    "risk": 34,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "weak_deep_thinking",
+    "type": "emotion",
+    "title": "I was thinking deeply",
+    "tags": [
+      "philosophy",
+      "calm"
+    ],
+    "believability": 36,
+    "drama": 14,
+    "risk": 28,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "weak_vibes_wrong",
+    "type": "emotion",
+    "title": "Vibes were incorrect",
+    "tags": [
+      "drama",
+      "attitude"
+    ],
+    "believability": 24,
+    "drama": 26,
+    "risk": 44,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "weak_silence_powerful",
+    "type": "emotion",
+    "title": "Silence is powerful",
+    "tags": [
+      "philosophy",
+      "attitude"
+    ],
+    "believability": 28,
+    "drama": 18,
+    "risk": 38,
+    "proof": 0,
+    "shame": 14
+  },
+  {
+    "id": "weak_too_honest",
+    "type": "emotion",
+    "title": "Too honest to reply",
+    "tags": [
+      "honesty",
+      "attitude"
+    ],
+    "believability": 34,
+    "drama": 16,
+    "risk": 32,
+    "proof": 0,
+    "shame": 12
+  },
+  {
+    "id": "weak_universe_testing",
+    "type": "emotion",
+    "title": "Universe was testing me",
+    "tags": [
+      "emotion",
+      "philosophy"
+    ],
+    "believability": 26,
+    "drama": 30,
+    "risk": 48,
+    "proof": 0,
+    "shame": 17
+  },
+  {
+    "id": "weak_main_character",
+    "type": "emotion",
+    "title": "Main character moment",
+    "tags": [
+      "drama",
+      "attitude"
+    ],
+    "believability": 24,
+    "drama": 24,
+    "risk": 46,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "weak_manifesting_success",
+    "type": "emotion",
+    "title": "Manifesting completion",
+    "tags": [
+      "startup",
+      "philosophy"
+    ],
+    "believability": 30,
+    "drama": 20,
+    "risk": 38,
+    "proof": 0,
+    "shame": 14
+  },
+  {
+    "id": "weak_respectfully_sleeping",
+    "type": "emotion",
+    "title": "Respectfully sleeping",
+    "tags": [
+      "respect",
+      "home"
+    ],
+    "believability": 38,
+    "drama": 18,
+    "risk": 30,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "weak_mood_buffering",
+    "type": "emotion",
+    "title": "Mood was buffering",
+    "tags": [
+      "emotion",
+      "tech"
+    ],
+    "believability": 32,
+    "drama": 20,
+    "risk": 35,
+    "proof": 0,
+    "shame": 12
+  },
+  {
+    "id": "fake_screenshot_crop",
+    "type": "cause",
+    "title": "Screenshot cropped itself",
+    "tags": [
+      "tech",
+      "risky"
+    ],
+    "believability": 38,
+    "drama": 6,
+    "risk": 38,
+    "proof": 8,
+    "shame": 10
+  },
+  {
+    "id": "fake_pdf_final_final",
+    "type": "cause",
+    "title": "PDF acted official",
+    "tags": [
+      "document",
+      "risky"
+    ],
+    "believability": 42,
+    "drama": 8,
+    "risk": 36,
+    "proof": 10,
+    "shame": 9
+  },
+  {
+    "id": "fake_voice_static",
+    "type": "cause",
+    "title": "Mic recorded static",
+    "tags": [
+      "tech",
+      "drama"
+    ],
+    "believability": 40,
+    "drama": 12,
+    "risk": 34,
+    "proof": 8,
+    "shame": 9
+  },
+  {
+    "id": "fake_old_receipt",
+    "type": "cause",
+    "title": "Receipt time-travelled",
+    "tags": [
+      "money",
+      "drama"
+    ],
+    "believability": 36,
+    "drama": 8,
+    "risk": 42,
+    "proof": 8,
+    "shame": 12
+  },
+  {
+    "id": "fake_loading_gif",
+    "type": "emotion",
+    "title": "Loading emotionally",
+    "tags": [
+      "tech",
+      "emotion",
+      "risky"
+    ],
+    "believability": 32,
+    "drama": 8,
+    "risk": 48,
+    "proof": 0,
+    "shame": 13
+  },
+  {
+    "id": "fake_blurry_photo",
+    "type": "emotion",
+    "title": "Photo felt shy",
+    "tags": [
+      "emotion",
+      "risky"
+    ],
+    "believability": 38,
+    "drama": 8,
+    "risk": 36,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "fake_email_draft",
+    "type": "emotion",
+    "title": "Draft needed courage",
+    "tags": [
+      "document",
+      "emotion"
+    ],
+    "believability": 44,
+    "drama": 5,
+    "risk": 30,
+    "proof": 0,
+    "shame": 8
+  },
+  {
+    "id": "fake_calendar_1970",
+    "type": "emotion",
+    "title": "Calendar time-travelled",
+    "tags": [
+      "calendar",
+      "emotion",
+      "risky"
+    ],
+    "believability": 26,
+    "drama": 10,
+    "risk": 52,
+    "proof": 0,
+    "shame": 15
+  },
+  {
+    "id": "fake_bank_pending",
+    "type": "emotion",
+    "title": "Bank believed slowly",
+    "tags": [
+      "money",
+      "emotion"
+    ],
+    "believability": 42,
+    "drama": 5,
+    "risk": 32,
+    "proof": 0,
+    "shame": 9
+  },
+  {
+    "id": "fake_screenshot_low_battery",
+    "type": "emotion",
+    "title": "Battery got dramatic",
+    "tags": [
+      "tech",
+      "emotion"
+    ],
+    "believability": 46,
+    "drama": 5,
+    "risk": 28,
+    "proof": 0,
+    "shame": 8
+  }
+]

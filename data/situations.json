@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "office_blank_deck",
+    "npcId": "boss",
+    "chapter": "office_monday",
+    "prompt": "Presentation blank kyun hai?",
+    "timerSeconds": 7,
+    "baseSuspicion": 12,
+    "tags": [
+      "office",
+      "proof",
+      "deadline"
+    ],
+    "failLine": "Boss ne live screen share laga diya.",
+    "optionIds": [
+      "boss_deck_recovered",
+      "boss_version_history",
+      "weak_meeting_dream",
+      "fake_pdf_final_final"
+    ],
+    "correctAnswerId": "boss_deck_recovered"
+  },
+  {
+    "id": "boss_missing_status",
+    "npcId": "boss",
+    "chapter": "office_monday",
+    "prompt": "Status update blank kyun hai?",
+    "timerSeconds": 7,
+    "baseSuspicion": 13,
+    "tags": [
+      "office",
+      "corporate",
+      "accountability"
+    ],
+    "failLine": "Boss ne status sheet public kar di.",
+    "optionIds": [
+      "boss_status_thread",
+      "boss_sprint_blocker",
+      "weak_deep_thinking",
+      "weak_intern_again"
+    ],
+    "correctAnswerId": "boss_status_thread"
+  },
+  {
+    "id": "boss_camera_off",
+    "npcId": "boss",
+    "chapter": "office_monday",
+    "prompt": "Daily standup mein camera off kyun tha?",
+    "timerSeconds": 7,
+    "baseSuspicion": 12,
+    "tags": [
+      "office",
+      "tech",
+      "corporate"
+    ],
+    "failLine": "Boss ne quick sync bhej diya.",
+    "optionIds": [
+      "boss_camera_bandwidth",
+      "boss_status_thread",
+      "weak_crying_wifi",
+      "fake_loading_gif"
+    ],
+    "correctAnswerId": "boss_camera_bandwidth"
+  },
+  {
+    "id": "boss_client_deck_old",
+    "npcId": "boss",
+    "chapter": "office_monday",
+    "prompt": "Client ko old deck kyun bheja?",
+    "timerSeconds": 8,
+    "baseSuspicion": 16,
+    "tags": [
+      "office",
+      "document",
+      "deadline"
+    ],
+    "failLine": "Client ne version history khol di.",
+    "optionIds": [
+      "boss_version_history",
+      "boss_deck_recovered",
+      "fake_pdf_final_final",
+      "weak_auto_correct"
+    ],
+    "correctAnswerId": "boss_version_history"
+  },
+  {
+    "id": "boss_lunch_overrun",
+    "npcId": "boss",
+    "chapter": "office_monday",
+    "prompt": "Lunch break 2 ghante kaise ho gaya?",
+    "timerSeconds": 6,
+    "baseSuspicion": 12,
+    "tags": [
+      "office",
+      "late",
+      "calendar"
+    ],
+    "failLine": "Boss ne cafeteria CCTV mention kar diya.",
+    "optionIds": [
+      "boss_lunch_client_call",
+      "boss_client_timezone",
+      "weak_traffic_spiritual",
+      "weak_alarm_failed"
+    ],
+    "correctAnswerId": "boss_lunch_client_call"
+  },
+  {
+    "id": "boss_file_missing",
+    "npcId": "boss",
+    "chapter": "office_monday",
+    "prompt": "Shared folder mein file missing kyun hai?",
+    "timerSeconds": 7,
+    "baseSuspicion": 15,
+    "tags": [
+      "office",
+      "proof",
+      "document"
+    ],
+    "failLine": "Boss ne access logs nikal liye.",
+    "optionIds": [
+      "boss_shared_drive_sync",
+      "boss_version_history",
+      "fake_email_draft",
+      "weak_cloud_angry"
+    ],
+    "correctAnswerId": "boss_shared_drive_sync"
+  },
+  {
+    "id": "boss_sprint_delay",
+    "npcId": "boss",
+    "chapter": "office_monday",
+    "prompt": "Sprint task abhi tak pending kyun hai?",
+    "timerSeconds": 8,
+    "baseSuspicion": 15,
+    "tags": [
+      "office",
+      "deadline",
+      "accountability"
+    ],
+    "failLine": "Boss ne Jira ko courtroom bana diya.",
+    "optionIds": [
+      "boss_sprint_blocker",
+      "boss_status_thread",
+      "weak_manifesting_success",
+      "weak_meeting_dream"
+    ],
+    "correctAnswerId": "boss_sprint_blocker"
+  },
+  {
+    "id": "boss_working_late",
+    "npcId": "boss",
+    "chapter": "office_monday",
+    "prompt": "Online late the, output kahan hai?",
+    "timerSeconds": 7,
+    "baseSuspicion": 14,
+    "tags": [
+      "office",
+      "proof",
+      "tech"
+    ],
+    "failLine": "Boss ne activity graph zoom kar diya.",
+    "optionIds": [
+      "boss_late_build_logs",
+      "boss_shared_drive_sync",
+      "weak_mood_buffering",
+      "fake_loading_gif"
+    ],
+    "correctAnswerId": "boss_late_build_logs"
+  },
+  {
+    "id": "boss_client_timezone",
+    "npcId": "boss",
+    "chapter": "office_monday",
+    "prompt": "Client call miss kaise ho gayi?",
+    "timerSeconds": 7,
+    "baseSuspicion": 14,
+    "tags": [
+      "office",
+      "calendar",
+      "proof"
+    ],
+    "failLine": "Boss ne recording bhej di. You were absent in 4K.",
+    "optionIds": [
+      "boss_client_timezone",
+      "boss_lunch_client_call",
+      "fake_calendar_1970",
+      "weak_alarm_failed"
+    ],
+    "correctAnswerId": "boss_client_timezone"
+  },
+  {
+    "id": "startup_demo_crash",
+    "npcId": "boss",
+    "chapter": "startup_chaos",
+    "prompt": "Demo crash hote hi tum vanish kyun hue?",
+    "timerSeconds": 8,
+    "baseSuspicion": 17,
+    "tags": [
+      "startup",
+      "office",
+      "proof"
+    ],
+    "failLine": "Investor ne silence ko feature samajh liya.",
+    "optionIds": [
+      "boss_demo_backup",
+      "boss_late_build_logs",
+      "weak_manifesting_success",
+      "weak_cloud_angry"
+    ],
+    "correctAnswerId": "boss_demo_backup"
+  },
+  {
+    "id": "late_home",
+    "npcId": "mom",
+    "chapter": "family_function",
+    "prompt": "Itni late ghar kyun aaye?",
+    "timerSeconds": 6,
+    "baseSuspicion": 10,
+    "tags": [
+      "family",
+      "late-night",
+      "emotion"
+    ],
+    "failLine": "Mom ne society CCTV nikalwa liya.",
+    "optionIds": [
+      "mom_cab_receipt",
+      "mom_honest_low_battery",
+      "weak_traffic_spiritual",
+      "weak_phone_in_fridge"
+    ],
+    "correctAnswerId": "mom_cab_receipt"
+  },
+  {
+    "id": "mom_medicine",
+    "npcId": "mom",
+    "chapter": "family_function",
+    "prompt": "Medicine lene gaye the, packet kahan hai?",
+    "timerSeconds": 7,
+    "baseSuspicion": 12,
+    "tags": [
+      "family",
+      "health",
+      "proof"
+    ],
+    "failLine": "Mom ne pharmacy uncle ko call kar diya.",
+    "optionIds": [
+      "mom_medicine_bill",
+      "mom_cab_receipt",
+      "fake_old_receipt",
+      "weak_universe_testing"
+    ],
+    "correctAnswerId": "mom_medicine_bill"
+  },
+  {
+    "id": "mom_function_no_show",
+    "npcId": "mom",
+    "chapter": "family_function",
+    "prompt": "Family function mein dikhe kyun nahi?",
+    "timerSeconds": 7,
+    "baseSuspicion": 13,
+    "tags": [
+      "family",
+      "respect",
+      "calendar"
+    ],
+    "failLine": "Entire family group ne attendance le li.",
+    "optionIds": [
+      "mom_function_voice_note",
+      "aunty_sunday_pooja",
+      "weak_respectfully_sleeping",
+      "fake_voice_static"
+    ],
+    "correctAnswerId": "mom_function_voice_note"
+  },
+  {
+    "id": "mom_dirty_room",
+    "npcId": "mom",
+    "chapter": "family_function",
+    "prompt": "Room abhi bhi messy kyun hai?",
+    "timerSeconds": 6,
+    "baseSuspicion": 10,
+    "tags": [
+      "family",
+      "home",
+      "proof"
+    ],
+    "failLine": "Mom ne inspection mode on kar diya.",
+    "optionIds": [
+      "mom_cleaning_before_photo",
+      "landlord_plumber_token",
+      "weak_neighbor_wifi",
+      "fake_blurry_photo"
+    ],
+    "correctAnswerId": "mom_cleaning_before_photo"
+  },
+  {
+    "id": "mom_online_order",
+    "npcId": "mom",
+    "chapter": "family_function",
+    "prompt": "Mere haath ka khana khaya ya bahar se order kiya?",
+    "timerSeconds": 6,
+    "baseSuspicion": 10,
+    "tags": [
+      "family",
+      "emotion",
+      "food"
+    ],
+    "failLine": "Swiggy notification loud mode mein aa gaya.",
+    "optionIds": [
+      "mom_order_for_you",
+      "mom_tiffin_respect",
+      "weak_too_honest",
+      "fake_old_receipt"
+    ],
+    "correctAnswerId": "mom_order_for_you"
+  },
+  {
+    "id": "mom_train_delay",
+    "npcId": "mom",
+    "chapter": "family_function",
+    "prompt": "Station se nikalne mein itni der kyun?",
+    "timerSeconds": 7,
+    "baseSuspicion": 11,
+    "tags": [
+      "family",
+      "travel",
+      "proof"
+    ],
+    "failLine": "Mom ne platform announcement sun li.",
+    "optionIds": [
+      "mom_train_ticket",
+      "mom_cab_receipt",
+      "weak_traffic_spiritual",
+      "fake_screenshot_crop"
+    ],
+    "correctAnswerId": "mom_train_ticket"
+  },
+  {
+    "id": "mom_router",
+    "npcId": "mom",
+    "chapter": "family_function",
+    "prompt": "Video call kyun cut kiya?",
+    "timerSeconds": 6,
+    "baseSuspicion": 11,
+    "tags": [
+      "family",
+      "home",
+      "tech"
+    ],
+    "failLine": "Mom ne Wi-Fi wale uncle ko phone kar diya.",
+    "optionIds": [
+      "mom_router_blinking",
+      "mom_video_freeze",
+      "weak_neighbor_wifi",
+      "fake_loading_gif"
+    ],
+    "correctAnswerId": "mom_router_blinking"
+  },
+  {
+    "id": "mom_missed_call",
+    "npcId": "mom",
+    "chapter": "family_function",
+    "prompt": "Meri 8 missed calls kyun ignore ki?",
+    "timerSeconds": 6,
+    "baseSuspicion": 12,
+    "tags": [
+      "family",
+      "emotion",
+      "tech"
+    ],
+    "failLine": "Mom ne papa ko conference call pe daal diya.",
+    "optionIds": [
+      "mom_honest_low_battery",
+      "gf_battery_receipt",
+      "weak_mood_buffering",
+      "weak_too_honest"
+    ],
+    "correctAnswerId": "mom_honest_low_battery"
+  },
+  {
+    "id": "mom_food",
+    "npcId": "mom",
+    "chapter": "family_function",
+    "prompt": "Tiffin full wapas kyun aaya?",
+    "timerSeconds": 6,
+    "baseSuspicion": 10,
+    "tags": [
+      "family",
+      "emotion",
+      "food"
+    ],
+    "failLine": "Mom ne dabbe se truth smell kar li.",
+    "optionIds": [
+      "mom_tiffin_respect",
+      "mom_order_for_you",
+      "weak_vibes_wrong",
+      "fake_old_receipt"
+    ],
+    "correctAnswerId": "mom_tiffin_respect"
+  },
+  {
+    "id": "family_video_background",
+    "npcId": "mom",
+    "chapter": "family_function",
+    "prompt": "Video call background itna suspicious kyun hai?",
+    "timerSeconds": 7,
+    "baseSuspicion": 12,
+    "tags": [
+      "family",
+      "home",
+      "tech"
+    ],
+    "failLine": "Mom ne background zoom kar diya.",
+    "optionIds": [
+      "mom_video_freeze",
+      "mom_router_blinking",
+      "weak_phone_in_fridge",
+      "fake_screenshot_low_battery"
+    ],
+    "correctAnswerId": "mom_video_freeze"
+  },
+  {
+    "id": "salary_question",
+    "npcId": "aunty",
+    "chapter": "shaadi_pack",
+    "prompt": "Beta package kitna hai?",
+    "timerSeconds": 8,
+    "baseSuspicion": 15,
+    "tags": [
+      "shaadi",
+      "salary-dodge",
+      "sanskar"
+    ],
+    "failLine": "Biodata group mein forward ho gaya.",
+    "optionIds": [
+      "aunty_salary_tax",
+      "aunty_salary_rounding",
+      "weak_silence_powerful",
+      "fake_pdf_final_final"
+    ],
+    "correctAnswerId": "aunty_salary_tax"
+  },
+  {
+    "id": "aunty_marriage",
+    "npcId": "aunty",
+    "chapter": "shaadi_pack",
+    "prompt": "Shaadi kab kar rahe ho?",
+    "timerSeconds": 6,
+    "baseSuspicion": 11,
+    "tags": [
+      "shaadi",
+      "family",
+      "sanskar"
+    ],
+    "failLine": "Aunty ne rishta bhej diya.",
+    "optionIds": [
+      "aunty_shaadi_elder_first",
+      "aunty_career_blessings",
+      "weak_universe_testing",
+      "weak_main_character"
+    ],
+    "correctAnswerId": "aunty_shaadi_elder_first"
+  },
+  {
+    "id": "aunty_job_switch",
+    "npcId": "aunty",
+    "chapter": "shaadi_pack",
+    "prompt": "Itni baar job switch kyun karte ho?",
+    "timerSeconds": 7,
+    "baseSuspicion": 14,
+    "tags": [
+      "shaadi",
+      "career",
+      "respect"
+    ],
+    "failLine": "Aunty ne LinkedIn stalk kar liya.",
+    "optionIds": [
+      "aunty_job_learning",
+      "hr_policy_ack",
+      "weak_manifesting_success",
+      "weak_vibes_wrong"
+    ],
+    "correctAnswerId": "aunty_job_learning"
+  },
+  {
+    "id": "aunty_biodata_photo",
+    "npcId": "aunty",
+    "chapter": "shaadi_pack",
+    "prompt": "Biodata photo abhi tak kyun nahi bheji?",
+    "timerSeconds": 7,
+    "baseSuspicion": 13,
+    "tags": [
+      "shaadi",
+      "proof",
+      "sanskar"
+    ],
+    "failLine": "Aunty ne childhood photo use kar di.",
+    "optionIds": [
+      "aunty_photo_formal",
+      "aunty_biodata_update",
+      "fake_blurry_photo",
+      "weak_respectfully_sleeping"
+    ],
+    "correctAnswerId": "aunty_photo_formal"
+  },
+  {
+    "id": "aunty_family_whatsapp",
+    "npcId": "aunty",
+    "chapter": "shaadi_pack",
+    "prompt": "Family WhatsApp pe reply kyun nahi karte?",
+    "timerSeconds": 6,
+    "baseSuspicion": 12,
+    "tags": [
+      "family",
+      "respect",
+      "tech"
+    ],
+    "failLine": "Aunty ne good morning audit chala diya.",
+    "optionIds": [
+      "aunty_whatsapp_muted",
+      "mom_honest_low_battery",
+      "weak_too_honest",
+      "fake_voice_static"
+    ],
+    "correctAnswerId": "aunty_whatsapp_muted"
+  },
+  {
+    "id": "aunty_salary_round",
+    "npcId": "aunty",
+    "chapter": "shaadi_pack",
+    "prompt": "Salary round figure mein kyun bata rahe ho?",
+    "timerSeconds": 7,
+    "baseSuspicion": 14,
+    "tags": [
+      "salary-dodge",
+      "sanskar",
+      "respect"
+    ],
+    "failLine": "Aunty ne calculator nikal liya.",
+    "optionIds": [
+      "aunty_salary_rounding",
+      "aunty_salary_tax",
+      "weak_deep_thinking",
+      "fake_bank_pending"
+    ],
+    "correctAnswerId": "aunty_salary_rounding"
+  },
+  {
+    "id": "aunty_sunday_visit",
+    "npcId": "aunty",
+    "chapter": "shaadi_pack",
+    "prompt": "Sunday visit cancel kyun ki?",
+    "timerSeconds": 7,
+    "baseSuspicion": 12,
+    "tags": [
+      "family",
+      "calendar",
+      "sanskar"
+    ],
+    "failLine": "Aunty ne ghar ka route share kar diya.",
+    "optionIds": [
+      "aunty_sunday_pooja",
+      "mom_function_voice_note",
+      "weak_alarm_failed",
+      "fake_calendar_1970"
+    ],
+    "correctAnswerId": "aunty_sunday_pooja"
+  },
+  {
+    "id": "aunty_biodata_update",
+    "npcId": "aunty",
+    "chapter": "shaadi_pack",
+    "prompt": "Biodata mein height blank kyun hai?",
+    "timerSeconds": 7,
+    "baseSuspicion": 13,
+    "tags": [
+      "shaadi",
+      "proof",
+      "family"
+    ],
+    "failLine": "Aunty measuring tape le aayi.",
+    "optionIds": [
+      "aunty_biodata_update",
+      "aunty_photo_formal",
+      "fake_screenshot_crop",
+      "weak_cosmic_mercury"
+    ],
+    "correctAnswerId": "aunty_biodata_update"
+  },
+  {
+    "id": "aunty_career_blessings",
+    "npcId": "aunty",
+    "chapter": "shaadi_pack",
+    "prompt": "Career plan itna vague kyun hai?",
+    "timerSeconds": 7,
+    "baseSuspicion": 12,
+    "tags": [
+      "shaadi",
+      "respect",
+      "emotion"
+    ],
+    "failLine": "Aunty ne five-year plan mang liya.",
+    "optionIds": [
+      "aunty_career_blessings",
+      "aunty_job_learning",
+      "weak_deep_thinking",
+      "weak_manifesting_success"
+    ],
+    "correctAnswerId": "aunty_career_blessings"
+  },
+  {
+    "id": "aunty_network_issue",
+    "npcId": "aunty",
+    "chapter": "shaadi_pack",
+    "prompt": "Rishta call pe network kyun gaya?",
+    "timerSeconds": 6,
+    "baseSuspicion": 12,
+    "tags": [
+      "family",
+      "tech",
+      "sanskar"
+    ],
+    "failLine": "Aunty ne landline se call kar diya.",
+    "optionIds": [
+      "aunty_network_issue",
+      "mom_router_blinking",
+      "weak_neighbor_wifi",
+      "fake_loading_gif"
+    ],
+    "correctAnswerId": "aunty_network_issue"
+  },
+  {
+    "id": "seen_no_reply",
+    "npcId": "girlfriend",
+    "chapter": "dating_disaster",
+    "prompt": "Seen karke reply kyun nahi kiya?",
+    "timerSeconds": 6,
+    "baseSuspicion": 14,
+    "tags": [
+      "dating",
+      "ghosting",
+      "emotion"
+    ],
+    "failLine": "She opened the screenshots folder.",
+    "optionIds": [
+      "gf_seen_typing",
+      "gf_call_anxiety",
+      "weak_too_honest",
+      "fake_screenshot_crop"
+    ],
+    "correctAnswerId": "gf_seen_typing"
+  },
+  {
+    "id": "date_calendar",
+    "npcId": "girlfriend",
+    "chapter": "dating_disaster",
+    "prompt": "Anniversary calendar mein nahi thi?",
+    "timerSeconds": 7,
+    "baseSuspicion": 17,
+    "tags": [
+      "dating",
+      "calendar",
+      "emotion"
+    ],
+    "failLine": "She sent a screenshot named receipts_final_final.",
+    "optionIds": [
+      "gf_anniversary_alarm",
+      "gf_calendar_shared",
+      "fake_calendar_1970",
+      "weak_alarm_failed"
+    ],
+    "correctAnswerId": "gf_anniversary_alarm"
+  },
+  {
+    "id": "girlfriend_plan_cancel",
+    "npcId": "girlfriend",
+    "chapter": "dating_disaster",
+    "prompt": "Plan cancel karne ka real reason kya tha?",
+    "timerSeconds": 7,
+    "baseSuspicion": 14,
+    "tags": [
+      "dating",
+      "emotion",
+      "health"
+    ],
+    "failLine": "She asked one-word question: real?",
+    "optionIds": [
+      "gf_plan_migraine",
+      "gf_call_anxiety",
+      "weak_vibes_wrong",
+      "weak_universe_testing"
+    ],
+    "correctAnswerId": "gf_plan_migraine"
+  },
+  {
+    "id": "girlfriend_story_seen",
+    "npcId": "girlfriend",
+    "chapter": "dating_disaster",
+    "prompt": "Meri story dekhi, message ignore kyun?",
+    "timerSeconds": 6,
+    "baseSuspicion": 15,
+    "tags": [
+      "dating",
+      "ghosting",
+      "emotion"
+    ],
+    "failLine": "She made a slideshow of evidence.",
+    "optionIds": [
+      "gf_story_auto_open",
+      "gf_seen_typing",
+      "weak_main_character",
+      "fake_loading_gif"
+    ],
+    "correctAnswerId": "gf_story_auto_open"
+  },
+  {
+    "id": "girlfriend_location",
+    "npcId": "girlfriend",
+    "chapter": "dating_disaster",
+    "prompt": "Location cafe dikh rahi thi, bola ghar pe ho?",
+    "timerSeconds": 8,
+    "baseSuspicion": 18,
+    "tags": [
+      "dating",
+      "tech",
+      "proof"
+    ],
+    "failLine": "She zoomed into the map.",
+    "optionIds": [
+      "gf_location_old_cache",
+      "gf_battery_receipt",
+      "fake_screenshot_low_battery",
+      "weak_phone_in_fridge"
+    ],
+    "correctAnswerId": "gf_location_old_cache"
+  },
+  {
+    "id": "girlfriend_gift_late",
+    "npcId": "girlfriend",
+    "chapter": "dating_disaster",
+    "prompt": "Gift abhi tak deliver kyun nahi hua?",
+    "timerSeconds": 7,
+    "baseSuspicion": 13,
+    "tags": [
+      "dating",
+      "proof",
+      "calendar"
+    ],
+    "failLine": "She checked the empty doorstep.",
+    "optionIds": [
+      "gf_gift_tracking",
+      "gf_calendar_shared",
+      "fake_old_receipt",
+      "weak_manifesting_success"
+    ],
+    "correctAnswerId": "gf_gift_tracking"
+  },
+  {
+    "id": "girlfriend_same_excuse",
+    "npcId": "girlfriend",
+    "chapter": "dating_disaster",
+    "prompt": "Same excuse phir se kyun?",
+    "timerSeconds": 6,
+    "baseSuspicion": 16,
+    "tags": [
+      "dating",
+      "honesty",
+      "emotion"
+    ],
+    "failLine": "She quoted your 2022 message.",
+    "optionIds": [
+      "gf_new_excuse_note",
+      "gf_call_anxiety",
+      "weak_too_honest",
+      "weak_silence_powerful"
+    ],
+    "correctAnswerId": "gf_new_excuse_note"
+  },
+  {
+    "id": "girlfriend_battery_dead",
+    "npcId": "girlfriend",
+    "chapter": "dating_disaster",
+    "prompt": "Phone dead tha, but online kaise the?",
+    "timerSeconds": 7,
+    "baseSuspicion": 15,
+    "tags": [
+      "dating",
+      "tech",
+      "proof"
+    ],
+    "failLine": "She sent the green dot screenshot.",
+    "optionIds": [
+      "gf_battery_receipt",
+      "gf_location_old_cache",
+      "fake_screenshot_low_battery",
+      "weak_cloud_angry"
+    ],
+    "correctAnswerId": "gf_battery_receipt"
+  },
+  {
+    "id": "girlfriend_double_booked",
+    "npcId": "girlfriend",
+    "chapter": "dating_disaster",
+    "prompt": "Same evening do plans kyun book kiye?",
+    "timerSeconds": 7,
+    "baseSuspicion": 16,
+    "tags": [
+      "dating",
+      "calendar",
+      "proof"
+    ],
+    "failLine": "She found the other invite.",
+    "optionIds": [
+      "gf_calendar_shared",
+      "gf_anniversary_alarm",
+      "fake_calendar_1970",
+      "weak_deep_thinking"
+    ],
+    "correctAnswerId": "gf_calendar_shared"
+  },
+  {
+    "id": "girlfriend_call_cut",
+    "npcId": "girlfriend",
+    "chapter": "dating_disaster",
+    "prompt": "Call cut karke typing kyun band ho gayi?",
+    "timerSeconds": 6,
+    "baseSuspicion": 14,
+    "tags": [
+      "dating",
+      "emotion",
+      "honesty"
+    ],
+    "failLine": "She counted the seconds.",
+    "optionIds": [
+      "gf_call_anxiety",
+      "gf_new_excuse_note",
+      "weak_mood_buffering",
+      "fake_voice_static"
+    ],
+    "correctAnswerId": "gf_call_anxiety"
+  },
+  {
+    "id": "sick_leave_party",
+    "npcId": "hr",
+    "chapter": "office_monday",
+    "prompt": "Sick leave pe party story kaise upload hui?",
+    "timerSeconds": 7,
+    "baseSuspicion": 18,
+    "tags": [
+      "office",
+      "document",
+      "legal-risk"
+    ],
+    "failLine": "HR has joined the chat.",
+    "optionIds": [
+      "hr_doctor_certificate",
+      "hr_policy_ack",
+      "fake_old_receipt",
+      "weak_main_character"
+    ],
+    "correctAnswerId": "hr_doctor_certificate"
+  },
+  {
+    "id": "hr_asap",
+    "npcId": "hr",
+    "chapter": "office_monday",
+    "prompt": "Please explain your 'working from Goa' status.",
+    "timerSeconds": 8,
+    "baseSuspicion": 16,
+    "tags": [
+      "office",
+      "document",
+      "calm"
+    ],
+    "failLine": "HR booked a meeting called Alignment.",
+    "optionIds": [
+      "hr_goa_work_log",
+      "hr_meeting_notes",
+      "weak_vibes_wrong",
+      "fake_screenshot_crop"
+    ],
+    "correctAnswerId": "hr_goa_work_log"
+  },
+  {
+    "id": "hr_startup_fire",
+    "npcId": "hr",
+    "chapter": "startup_chaos",
+    "prompt": "Why were you in a founder podcast during office hours?",
+    "timerSeconds": 8,
+    "baseSuspicion": 17,
+    "tags": [
+      "startup",
+      "corporate",
+      "document"
+    ],
+    "failLine": "HR added your manager to the thread.",
+    "optionIds": [
+      "hr_founder_permission",
+      "hr_policy_ack",
+      "weak_manifesting_success",
+      "fake_pdf_final_final"
+    ],
+    "correctAnswerId": "hr_founder_permission"
+  },
+  {
+    "id": "hr_timesheet",
+    "npcId": "hr",
+    "chapter": "office_monday",
+    "prompt": "Timesheet blank kyun submit hua?",
+    "timerSeconds": 7,
+    "baseSuspicion": 15,
+    "tags": [
+      "office",
+      "document",
+      "proof"
+    ],
+    "failLine": "HR opened Excel like a weapon.",
+    "optionIds": [
+      "hr_timesheet_draft",
+      "hr_meeting_notes",
+      "fake_email_draft",
+      "weak_deep_thinking"
+    ],
+    "correctAnswerId": "hr_timesheet_draft"
+  },
+  {
+    "id": "hr_policy_training",
+    "npcId": "hr",
+    "chapter": "office_monday",
+    "prompt": "Mandatory training skip kyun ki?",
+    "timerSeconds": 7,
+    "baseSuspicion": 14,
+    "tags": [
+      "office",
+      "document",
+      "corporate"
+    ],
+    "failLine": "HR added completion deadline in bold.",
+    "optionIds": [
+      "hr_training_certificate",
+      "hr_policy_ack",
+      "weak_respectfully_sleeping",
+      "fake_loading_gif"
+    ],
+    "correctAnswerId": "hr_training_certificate"
+  },
+  {
+    "id": "hr_leave_balance",
+    "npcId": "hr",
+    "chapter": "office_monday",
+    "prompt": "Leave balance negative kaise ho gaya?",
+    "timerSeconds": 8,
+    "baseSuspicion": 16,
+    "tags": [
+      "office",
+      "tech",
+      "document"
+    ],
+    "failLine": "HR ne portal screenshot bhej diya.",
+    "optionIds": [
+      "hr_leave_portal_bug",
+      "hr_timesheet_draft",
+      "fake_calendar_1970",
+      "weak_cosmic_mercury"
+    ],
+    "correctAnswerId": "hr_leave_portal_bug"
+  },
+  {
+    "id": "hr_work_from_cafe",
+    "npcId": "hr",
+    "chapter": "office_monday",
+    "prompt": "WFH tha, cafe bill kyun hai?",
+    "timerSeconds": 7,
+    "baseSuspicion": 15,
+    "tags": [
+      "office",
+      "proof",
+      "document"
+    ],
+    "failLine": "HR found the latte line item.",
+    "optionIds": [
+      "hr_cafe_wifi_invoice",
+      "hr_goa_work_log",
+      "weak_cat_keyboard",
+      "weak_vibes_wrong"
+    ],
+    "correctAnswerId": "hr_cafe_wifi_invoice"
+  },
+  {
+    "id": "hr_expense_bill",
+    "npcId": "hr",
+    "chapter": "office_monday",
+    "prompt": "Expense claim mein bill missing kyun hai?",
+    "timerSeconds": 7,
+    "baseSuspicion": 14,
+    "tags": [
+      "office",
+      "document",
+      "money"
+    ],
+    "failLine": "Finance CC mein aa gaya.",
+    "optionIds": [
+      "hr_expense_gst_bill",
+      "hr_cafe_wifi_invoice",
+      "fake_bank_pending",
+      "weak_auto_correct"
+    ],
+    "correctAnswerId": "hr_expense_gst_bill"
+  },
+  {
+    "id": "hr_policy_ack",
+    "npcId": "hr",
+    "chapter": "office_monday",
+    "prompt": "Policy acknowledgement late kyun hua?",
+    "timerSeconds": 7,
+    "baseSuspicion": 13,
+    "tags": [
+      "office",
+      "corporate",
+      "calm"
+    ],
+    "failLine": "HR scheduled a gentle reminder storm.",
+    "optionIds": [
+      "hr_policy_ack",
+      "hr_training_certificate",
+      "weak_silence_powerful",
+      "fake_email_draft"
+    ],
+    "correctAnswerId": "hr_policy_ack"
+  },
+  {
+    "id": "startup_pitch_numbers",
+    "npcId": "hr",
+    "chapter": "startup_chaos",
+    "prompt": "Pitch deck numbers HR sheet se different kyun?",
+    "timerSeconds": 8,
+    "baseSuspicion": 17,
+    "tags": [
+      "startup",
+      "document",
+      "accountability"
+    ],
+    "failLine": "HR opened version control.",
+    "optionIds": [
+      "hr_meeting_notes",
+      "hr_founder_permission",
+      "fake_pdf_final_final",
+      "weak_cat_keyboard"
+    ],
+    "correctAnswerId": "hr_meeting_notes"
+  },
+  {
+    "id": "rent_late",
+    "npcId": "landlord",
+    "chapter": "rent_due",
+    "prompt": "Rent 10 din late kyun hai?",
+    "timerSeconds": 7,
+    "baseSuspicion": 12,
+    "tags": [
+      "rent",
+      "money",
+      "date"
+    ],
+    "failLine": "Landlord is outside your door.",
+    "optionIds": [
+      "landlord_bank_delay",
+      "landlord_polite_extension",
+      "weak_deep_thinking",
+      "fake_bank_pending"
+    ],
+    "correctAnswerId": "landlord_bank_delay"
+  },
+  {
+    "id": "rent_transaction",
+    "npcId": "landlord",
+    "chapter": "rent_due",
+    "prompt": "Payment screenshot bhejo abhi.",
+    "timerSeconds": 6,
+    "baseSuspicion": 15,
+    "tags": [
+      "rent",
+      "money",
+      "proof"
+    ],
+    "failLine": "Landlord ne bank statement khol liya.",
+    "optionIds": [
+      "landlord_payment_ref",
+      "landlord_bank_delay",
+      "fake_bank_pending",
+      "fake_screenshot_crop"
+    ],
+    "correctAnswerId": "landlord_payment_ref"
+  },
+  {
+    "id": "landlord_water_bill",
+    "npcId": "landlord",
+    "chapter": "rent_due",
+    "prompt": "Water bill suddenly double kyun hai?",
+    "timerSeconds": 7,
+    "baseSuspicion": 13,
+    "tags": [
+      "rent",
+      "home",
+      "proof"
+    ],
+    "failLine": "Landlord ne meter reading mang li.",
+    "optionIds": [
+      "landlord_water_meter",
+      "landlord_society_notice",
+      "weak_cosmic_mercury",
+      "fake_blurry_photo"
+    ],
+    "correctAnswerId": "landlord_water_meter"
+  },
+  {
+    "id": "landlord_party_noise",
+    "npcId": "landlord",
+    "chapter": "rent_due",
+    "prompt": "Raat ko itna noise kyun tha?",
+    "timerSeconds": 6,
+    "baseSuspicion": 14,
+    "tags": [
+      "rent",
+      "home",
+      "respect"
+    ],
+    "failLine": "Neighbour uncle became witness.",
+    "optionIds": [
+      "landlord_noise_guest",
+      "landlord_guest_entry",
+      "weak_main_character",
+      "fake_voice_static"
+    ],
+    "correctAnswerId": "landlord_noise_guest"
+  },
+  {
+    "id": "landlord_deposit",
+    "npcId": "landlord",
+    "chapter": "rent_due",
+    "prompt": "Deposit receipt kahan hai?",
+    "timerSeconds": 7,
+    "baseSuspicion": 15,
+    "tags": [
+      "rent",
+      "money",
+      "document"
+    ],
+    "failLine": "Landlord ne old diary khol li.",
+    "optionIds": [
+      "landlord_deposit_receipt",
+      "landlord_payment_ref",
+      "fake_old_receipt",
+      "weak_cloud_angry"
+    ],
+    "correctAnswerId": "landlord_deposit_receipt"
+  },
+  {
+    "id": "landlord_broken_tap",
+    "npcId": "landlord",
+    "chapter": "rent_due",
+    "prompt": "Tap tod ke inform kyun nahi kiya?",
+    "timerSeconds": 7,
+    "baseSuspicion": 13,
+    "tags": [
+      "rent",
+      "home",
+      "proof"
+    ],
+    "failLine": "Landlord brought plumber and judgement.",
+    "optionIds": [
+      "landlord_plumber_token",
+      "landlord_water_meter",
+      "weak_neighbor_wifi",
+      "fake_blurry_photo"
+    ],
+    "correctAnswerId": "landlord_plumber_token"
+  },
+  {
+    "id": "landlord_guest",
+    "npcId": "landlord",
+    "chapter": "rent_due",
+    "prompt": "Guest stay rule break kyun hua?",
+    "timerSeconds": 7,
+    "baseSuspicion": 14,
+    "tags": [
+      "rent",
+      "home",
+      "document"
+    ],
+    "failLine": "Landlord counted the slippers.",
+    "optionIds": [
+      "landlord_guest_entry",
+      "landlord_noise_guest",
+      "weak_phone_in_fridge",
+      "fake_email_draft"
+    ],
+    "correctAnswerId": "landlord_guest_entry"
+  },
+  {
+    "id": "landlord_upi_limit",
+    "npcId": "landlord",
+    "chapter": "rent_due",
+    "prompt": "UPI failed bola, proof kahan hai?",
+    "timerSeconds": 6,
+    "baseSuspicion": 13,
+    "tags": [
+      "rent",
+      "money",
+      "tech"
+    ],
+    "failLine": "Landlord ne QR code refresh kiya.",
+    "optionIds": [
+      "landlord_upi_limit",
+      "landlord_payment_ref",
+      "fake_bank_pending",
+      "weak_auto_correct"
+    ],
+    "correctAnswerId": "landlord_upi_limit"
+  },
+  {
+    "id": "landlord_society_notice",
+    "npcId": "landlord",
+    "chapter": "rent_due",
+    "prompt": "Society fine tumhare naam pe kyun hai?",
+    "timerSeconds": 7,
+    "baseSuspicion": 14,
+    "tags": [
+      "rent",
+      "document",
+      "proof"
+    ],
+    "failLine": "Secretary uncle entered the chat.",
+    "optionIds": [
+      "landlord_society_notice",
+      "landlord_guest_entry",
+      "fake_pdf_final_final",
+      "weak_vibes_wrong"
+    ],
+    "correctAnswerId": "landlord_society_notice"
+  },
+  {
+    "id": "landlord_extension",
+    "npcId": "landlord",
+    "chapter": "rent_due",
+    "prompt": "Har month extension kyun chahiye?",
+    "timerSeconds": 6,
+    "baseSuspicion": 13,
+    "tags": [
+      "rent",
+      "money",
+      "respect"
+    ],
+    "failLine": "Landlord ne calendar pe red circle bana diya.",
+    "optionIds": [
+      "landlord_polite_extension",
+      "landlord_bank_delay",
+      "weak_universe_testing",
+      "weak_cat_keyboard"
+    ],
+    "correctAnswerId": "landlord_polite_extension"
+  }
+]

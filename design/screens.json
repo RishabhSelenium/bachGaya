@@ -1,0 +1,169 @@
+[
+  {
+    "id": "splash",
+    "purpose": "First load and brand punch",
+    "primaryComponents": [
+      "logo",
+      "player panic illustration",
+      "loading/progress bar"
+    ],
+    "actions": [
+      "auto advance to home after assets/data load"
+    ]
+  },
+  {
+    "id": "home",
+    "purpose": "Main entry",
+    "primaryComponents": [
+      "resource bar",
+      "player card",
+      "Play CTA",
+      "Story Mode CTA",
+      "Daily Disaster CTA",
+      "bottom nav"
+    ],
+    "actions": [
+      "play endless",
+      "open story",
+      "open daily",
+      "open characters/cards/hall/shop"
+    ]
+  },
+  {
+    "id": "modeSelection",
+    "purpose": "Choose game mode",
+    "primaryComponents": [
+      "back",
+      "mode cards: endless/story/daily/time attack"
+    ],
+    "actions": [
+      "select mode"
+    ]
+  },
+  {
+    "id": "gamePlay",
+    "purpose": "NPC challenge setup",
+    "primaryComponents": [
+      "pause",
+      "lives",
+      "score",
+      "NPC portrait",
+      "speech bubble",
+      "timer",
+      "suspicion meter"
+    ],
+    "actions": [
+      "open excuse builder",
+      "timeout"
+    ]
+  },
+  {
+    "id": "excuseBuilder",
+    "purpose": "Choose 1 cause + 1 emotion + 1 proof",
+    "primaryComponents": [
+      "3 card groups",
+      "selected state",
+      "Use Excuse button"
+    ],
+    "actions": [
+      "select/deselect cards",
+      "submit excuse"
+    ]
+  },
+  {
+    "id": "resultSuccess",
+    "purpose": "Reward and feedback",
+    "primaryComponents": [
+      "success headline",
+      "NPC reaction",
+      "stat deltas",
+      "next/share buttons"
+    ],
+    "actions": [
+      "next round",
+      "share result"
+    ]
+  },
+  {
+    "id": "resultFail",
+    "purpose": "Bad round feedback without full game over",
+    "primaryComponents": [
+      "fail headline",
+      "NPC reaction",
+      "suspicion/shame/score deltas",
+      "try again/share"
+    ],
+    "actions": [
+      "continue if not game over",
+      "share"
+    ]
+  },
+  {
+    "id": "gameOver",
+    "purpose": "Final fail state",
+    "primaryComponents": [
+      "game over",
+      "final suspicion",
+      "funny failure line",
+      "home/play again buttons"
+    ],
+    "actions": [
+      "restart",
+      "home"
+    ]
+  },
+  {
+    "id": "storyMap",
+    "purpose": "Chapter progression",
+    "primaryComponents": [
+      "map path",
+      "level nodes",
+      "stars",
+      "locked boss"
+    ],
+    "actions": [
+      "start unlocked level"
+    ]
+  },
+  {
+    "id": "characters",
+    "purpose": "NPC roster and traits",
+    "primaryComponents": [
+      "NPC rows",
+      "difficulty badges",
+      "portrait thumbnails"
+    ],
+    "actions": [
+      "open NPC details later"
+    ]
+  },
+  {
+    "id": "hallOfShame",
+    "purpose": "Shareable result card",
+    "primaryComponents": [
+      "paper card",
+      "excuse text",
+      "believability/confidence",
+      "stamp",
+      "share/save"
+    ],
+    "actions": [
+      "share image",
+      "save image"
+    ]
+  },
+  {
+    "id": "settings",
+    "purpose": "Audio, haptics, language, reset",
+    "primaryComponents": [
+      "toggle rows",
+      "language row",
+      "tutorial/privacy/rate",
+      "reset progress"
+    ],
+    "actions": [
+      "toggle settings",
+      "reset with confirmation"
+    ]
+  }
+]

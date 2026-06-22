@@ -1,0 +1,29 @@
+{
+  "success": [
+    "Bach gaye! Kamal ki bakchodi.",
+    "They got confused. You live to lie another day.",
+    "Suspicion down. Confidence illegally high.",
+    "Excuse accepted. Shame pending.",
+    "Somehow the logic had matching socks today.",
+    "They paused. That counts as survival.",
+    "Jhooth passed with grace marks."
+  ],
+  "nearMiss": [
+    "Almost worked. One detail flipped the case.",
+    "They believed 80%, then remembered receipts.",
+    "Good excuse, wrong angle. Suspicion bounced back.",
+    "It sounded valid until the tiny plot hole screamed.",
+    "They paused... then caught the mismatch.",
+    "Close call. The reason betrayed you at the end."
+  ],
+  "fail": [
+    "This excuse was too weak.",
+    "They rejected it instantly.",
+    "No one was buying that one.",
+    "Excuse factory produced nonsense.",
+    "Wrong card. Suspicion went up.",
+    "This answer needed more proof.",
+    "That logic collapsed immediately.",
+    "They detected premium nonsense."
+  ]
+}

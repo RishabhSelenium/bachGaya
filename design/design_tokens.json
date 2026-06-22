@@ -1,0 +1,48 @@
+{
+  "appName": "Bach Gaya! \u2014 Excuse Factory",
+  "targetPlatform": "React Native Expo mobile",
+  "colors": {
+    "backgroundDark": "#151C2B",
+    "backgroundCard": "#202A3B",
+    "primaryGold": "#FFC928",
+    "primaryOrange": "#FF9F1C",
+    "successGreen": "#32C45A",
+    "dangerRed": "#EF4444",
+    "comicPurple": "#6D35B8",
+    "cream": "#FFF4DB",
+    "paper": "#F8E7C7",
+    "text": "#FFFFFF",
+    "textDark": "#111827"
+  },
+  "radii": {
+    "screen": 28,
+    "panel": 24,
+    "card": 18,
+    "button": 16,
+    "pill": 999
+  },
+  "spacing": {
+    "xs": 4,
+    "sm": 8,
+    "md": 16,
+    "lg": 24,
+    "xl": 32,
+    "xxl": 48
+  },
+  "typography": {
+    "title": "rounded extra bold/comic",
+    "body": "system rounded bold",
+    "button": "uppercase bold"
+  },
+  "shadow": {
+    "card": "0 6 14 rgba(0,0,0,.28)",
+    "button": "0 4 0 rgba(0,0,0,.3)"
+  },
+  "motion": {
+    "buttonPressScale": 0.96,
+    "screenPopMs": 180,
+    "timerTickMs": 100,
+    "successConfetti": true,
+    "failShake": true
+  }
+}

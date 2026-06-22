@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Bach Gaya!",
+    "slug": "bach-gaya-excuse-factory",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/ui/app_icon_1024.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "bundleIdentifier": "com.bachgaya.excusefactory",
+      "buildNumber": "1",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.bachgaya.excusefactory",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/ui/app_icon_1024.png",
+        "backgroundColor": "#151C2B"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/ui/app_icon_1024.png"
+    },
+    "experiments": {
+      "baseUrl": "/bachGaya"
+    },
+    "plugins": [
+      "expo-audio",
+      "expo-asset"
+    ]
+  }
+}

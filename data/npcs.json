@@ -1,0 +1,110 @@
+[
+  {
+    "id": "boss",
+    "name": "Boss",
+    "archetype": "Suspicion Expert",
+    "difficulty": "high",
+    "likes": [
+      "proof",
+      "corporate",
+      "accountability"
+    ],
+    "hates": [
+      "drama",
+      "blame",
+      "family"
+    ],
+    "color": "#EF4444",
+    "catchphrase": "Screen share karte hain."
+  },
+  {
+    "id": "mom",
+    "name": "Mom",
+    "archetype": "Emotion Expert",
+    "difficulty": "medium",
+    "likes": [
+      "emotion",
+      "family",
+      "health"
+    ],
+    "hates": [
+      "attitude",
+      "friends",
+      "late-night"
+    ],
+    "color": "#F59E0B",
+    "catchphrase": "Video call karo abhi."
+  },
+  {
+    "id": "aunty",
+    "name": "Aunty",
+    "archetype": "Sanskar Radar",
+    "difficulty": "high",
+    "likes": [
+      "sanskar",
+      "respect",
+      "family"
+    ],
+    "hates": [
+      "dating",
+      "salary-dodge",
+      "attitude"
+    ],
+    "color": "#A855F7",
+    "catchphrase": "Beta, sach sach bolo."
+  },
+  {
+    "id": "girlfriend",
+    "name": "Girlfriend",
+    "archetype": "Memory Expert",
+    "difficulty": "medium",
+    "likes": [
+      "honesty",
+      "emotion",
+      "proof"
+    ],
+    "hates": [
+      "repeated-excuse",
+      "ghosting",
+      "blame"
+    ],
+    "color": "#EC4899",
+    "catchphrase": "Nice. Same excuse as 2022."
+  },
+  {
+    "id": "hr",
+    "name": "HR",
+    "archetype": "Policy Expert",
+    "difficulty": "high",
+    "likes": [
+      "corporate",
+      "document",
+      "calm"
+    ],
+    "hates": [
+      "anger",
+      "overshare",
+      "legal-risk"
+    ],
+    "color": "#3B82F6",
+    "catchphrase": "Let us document this."
+  },
+  {
+    "id": "landlord",
+    "name": "Landlord",
+    "archetype": "Rent Expert",
+    "difficulty": "medium",
+    "likes": [
+      "money",
+      "proof",
+      "date"
+    ],
+    "hates": [
+      "philosophy",
+      "emotion",
+      "startup"
+    ],
+    "color": "#84CC16",
+    "catchphrase": "Rent kab doge?"
+  }
+]
