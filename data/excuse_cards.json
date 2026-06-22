@@ -1,8 +1,8 @@
 [
   {
-    "id": "boss_deck_recovered",
+    "id": "office_blank_deck_1_final_deck_local_mein_reh_gaya",
     "type": "proof",
-    "title": "Recovered deck PDF",
+    "title": "Final deck local mein reh gaya.",
     "tags": [
       "office",
       "proof",
@@ -15,9 +15,52 @@
     "shame": 3
   },
   {
-    "id": "boss_status_thread",
+    "id": "office_blank_deck_2_old_file_open_ho_gayi",
     "type": "proof",
-    "title": "Status thread screenshot",
+    "title": "Old file open ho gayi.",
+    "tags": [
+      "office",
+      "document",
+      "proof"
+    ],
+    "believability": 78,
+    "drama": 5,
+    "risk": 5,
+    "proof": 82,
+    "shame": 2
+  },
+  {
+    "id": "office_blank_deck_3_pdf_backup_ready_hai",
+    "type": "cause",
+    "title": "PDF backup ready hai.",
+    "tags": [
+      "office",
+      "drama"
+    ],
+    "believability": 20,
+    "drama": 30,
+    "risk": 55,
+    "proof": 0,
+    "shame": 18
+  },
+  {
+    "id": "office_blank_deck_4_template_galti_se_khul_gaya",
+    "type": "cause",
+    "title": "Template galti se khul gaya.",
+    "tags": [
+      "document",
+      "risky"
+    ],
+    "believability": 42,
+    "drama": 8,
+    "risk": 36,
+    "proof": 10,
+    "shame": 9
+  },
+  {
+    "id": "boss_missing_status_1_update_thread_mein_daal_diya",
+    "type": "proof",
+    "title": "Update thread mein daal diya.",
     "tags": [
       "office",
       "corporate",
@@ -31,9 +74,52 @@
     "shame": 3
   },
   {
-    "id": "boss_camera_bandwidth",
+    "id": "boss_missing_status_2_blocker_clear_nahi_tha",
+    "type": "emotion",
+    "title": "Blocker clear nahi tha.",
+    "tags": [
+      "office",
+      "accountability",
+      "calm"
+    ],
+    "believability": 70,
+    "drama": 6,
+    "risk": 7,
+    "proof": 0,
+    "shame": 7
+  },
+  {
+    "id": "boss_missing_status_3_draft_submit_karna_miss_hua",
+    "type": "emotion",
+    "title": "Draft submit karna miss hua.",
+    "tags": [
+      "philosophy",
+      "calm"
+    ],
+    "believability": 36,
+    "drama": 14,
+    "risk": 28,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "boss_missing_status_4_call_mein_update_de_diya",
     "type": "cause",
-    "title": "Bandwidth died mid-call",
+    "title": "Call mein update de diya.",
+    "tags": [
+      "office",
+      "blame"
+    ],
+    "believability": 28,
+    "drama": 24,
+    "risk": 48,
+    "proof": 0,
+    "shame": 14
+  },
+  {
+    "id": "boss_camera_off_1_video_on_karte_hi_call_freeze",
+    "type": "cause",
+    "title": "Video on karte hi call freeze.",
     "tags": [
       "office",
       "tech",
@@ -46,9 +132,54 @@
     "shame": 4
   },
   {
-    "id": "boss_version_history",
+    "id": "boss_camera_off_2_laptop_battery_low_thi",
     "type": "proof",
-    "title": "Version history proof",
+    "title": "Laptop battery low thi.",
+    "tags": [
+      "office",
+      "corporate",
+      "accountability",
+      "proof"
+    ],
+    "believability": 74,
+    "drama": 6,
+    "risk": 7,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "boss_camera_off_3_background_mein_repair_tha",
+    "type": "emotion",
+    "title": "Background mein repair tha.",
+    "tags": [
+      "emotion",
+      "tech"
+    ],
+    "believability": 32,
+    "drama": 28,
+    "risk": 34,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "boss_camera_off_4_camera_permission_issue_tha",
+    "type": "emotion",
+    "title": "Camera permission issue tha.",
+    "tags": [
+      "tech",
+      "emotion",
+      "risky"
+    ],
+    "believability": 32,
+    "drama": 8,
+    "risk": 48,
+    "proof": 0,
+    "shame": 13
+  },
+  {
+    "id": "boss_client_deck_old_1_same_file_name_se_confusion",
+    "type": "proof",
+    "title": "Same file name se confusion.",
     "tags": [
       "office",
       "document",
@@ -61,9 +192,52 @@
     "shame": 2
   },
   {
-    "id": "boss_lunch_client_call",
+    "id": "boss_client_deck_old_2_old_attachment_send_ho_gaya",
+    "type": "proof",
+    "title": "Old attachment send ho gaya.",
+    "tags": [
+      "office",
+      "proof",
+      "document"
+    ],
+    "believability": 72,
+    "drama": 8,
+    "risk": 6,
+    "proof": 78,
+    "shame": 3
+  },
+  {
+    "id": "boss_client_deck_old_3_drive_sync_late_hua",
     "type": "cause",
-    "title": "Client callback came",
+    "title": "Drive sync late hua.",
+    "tags": [
+      "document",
+      "risky"
+    ],
+    "believability": 42,
+    "drama": 8,
+    "risk": 36,
+    "proof": 10,
+    "shame": 9
+  },
+  {
+    "id": "boss_client_deck_old_4_old_thread_reply_ho_gaya",
+    "type": "cause",
+    "title": "Old thread reply ho gaya.",
+    "tags": [
+      "tech",
+      "drama"
+    ],
+    "believability": 34,
+    "drama": 18,
+    "risk": 34,
+    "proof": 0,
+    "shame": 12
+  },
+  {
+    "id": "boss_lunch_overrun_1_client_callback_aa_gaya",
+    "type": "cause",
+    "title": "Client callback aa gaya.",
     "tags": [
       "office",
       "calendar",
@@ -76,9 +250,52 @@
     "shame": 4
   },
   {
-    "id": "boss_shared_drive_sync",
+    "id": "boss_lunch_overrun_2_cafeteria_network_gaya",
     "type": "cause",
-    "title": "Drive sync got stuck",
+    "title": "Cafeteria network gaya.",
+    "tags": [
+      "office",
+      "calendar",
+      "corporate"
+    ],
+    "believability": 65,
+    "drama": 8,
+    "risk": 10,
+    "proof": 24,
+    "shame": 4
+  },
+  {
+    "id": "boss_lunch_overrun_3_urgent_personal_call_thi",
+    "type": "cause",
+    "title": "Urgent personal call thi.",
+    "tags": [
+      "travel",
+      "philosophy"
+    ],
+    "believability": 30,
+    "drama": 22,
+    "risk": 40,
+    "proof": 0,
+    "shame": 13
+  },
+  {
+    "id": "boss_lunch_overrun_4_meeting_time_confuse_hua",
+    "type": "cause",
+    "title": "Meeting time confuse hua.",
+    "tags": [
+      "late",
+      "home"
+    ],
+    "believability": 38,
+    "drama": 10,
+    "risk": 24,
+    "proof": 0,
+    "shame": 8
+  },
+  {
+    "id": "boss_file_missing_1_file_local_mein_save_ho_gayi",
+    "type": "cause",
+    "title": "File local mein save ho gayi.",
     "tags": [
       "office",
       "tech",
@@ -91,9 +308,52 @@
     "shame": 4
   },
   {
-    "id": "boss_sprint_blocker",
+    "id": "boss_file_missing_2_upload_fail_ho_gaya",
+    "type": "proof",
+    "title": "Upload fail ho gaya.",
+    "tags": [
+      "office",
+      "document",
+      "proof"
+    ],
+    "believability": 78,
+    "drama": 5,
+    "risk": 5,
+    "proof": 82,
+    "shame": 2
+  },
+  {
+    "id": "boss_file_missing_3_wrong_folder_mein_chali_gayi",
     "type": "emotion",
-    "title": "Blocked, not lazy",
+    "title": "Wrong folder mein chali gayi.",
+    "tags": [
+      "document",
+      "emotion"
+    ],
+    "believability": 44,
+    "drama": 5,
+    "risk": 30,
+    "proof": 0,
+    "shame": 8
+  },
+  {
+    "id": "boss_file_missing_4_file_rename_ho_gayi",
+    "type": "cause",
+    "title": "File rename ho gayi.",
+    "tags": [
+      "tech",
+      "philosophy"
+    ],
+    "believability": 24,
+    "drama": 24,
+    "risk": 46,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "boss_sprint_delay_1_dependency_clear_nahi_thi",
+    "type": "emotion",
+    "title": "Dependency clear nahi thi.",
     "tags": [
       "office",
       "accountability",
@@ -106,9 +366,53 @@
     "shame": 7
   },
   {
-    "id": "boss_late_build_logs",
+    "id": "boss_sprint_delay_2_requirement_change_ho_gaya",
     "type": "proof",
-    "title": "Build logs prove work",
+    "title": "Requirement change ho gaya.",
+    "tags": [
+      "office",
+      "corporate",
+      "accountability",
+      "proof"
+    ],
+    "believability": 74,
+    "drama": 6,
+    "risk": 7,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "boss_sprint_delay_3_testing_issue_mila",
+    "type": "emotion",
+    "title": "Testing issue mila.",
+    "tags": [
+      "startup",
+      "philosophy"
+    ],
+    "believability": 30,
+    "drama": 20,
+    "risk": 38,
+    "proof": 0,
+    "shame": 14
+  },
+  {
+    "id": "boss_sprint_delay_4_task_expected_se_bada_tha",
+    "type": "cause",
+    "title": "Task expected se bada tha.",
+    "tags": [
+      "office",
+      "drama"
+    ],
+    "believability": 20,
+    "drama": 30,
+    "risk": 55,
+    "proof": 0,
+    "shame": 18
+  },
+  {
+    "id": "boss_working_late_1_debugging_chal_rahi_thi",
+    "type": "proof",
+    "title": "Debugging chal rahi thi.",
     "tags": [
       "office",
       "proof",
@@ -121,9 +425,53 @@
     "shame": 3
   },
   {
-    "id": "boss_client_timezone",
+    "id": "boss_working_late_2_draft_ready_hai",
     "type": "cause",
-    "title": "Timezone mix-up happened",
+    "title": "Draft ready hai.",
+    "tags": [
+      "office",
+      "tech",
+      "document"
+    ],
+    "believability": 68,
+    "drama": 8,
+    "risk": 8,
+    "proof": 30,
+    "shame": 4
+  },
+  {
+    "id": "boss_working_late_3_data_verify_kar_raha_tha",
+    "type": "emotion",
+    "title": "Data verify kar raha tha.",
+    "tags": [
+      "emotion",
+      "tech"
+    ],
+    "believability": 32,
+    "drama": 20,
+    "risk": 35,
+    "proof": 0,
+    "shame": 12
+  },
+  {
+    "id": "boss_working_late_4_build_run_ho_raha_tha",
+    "type": "emotion",
+    "title": "Build run ho raha tha.",
+    "tags": [
+      "tech",
+      "emotion",
+      "risky"
+    ],
+    "believability": 32,
+    "drama": 8,
+    "risk": 48,
+    "proof": 0,
+    "shame": 13
+  },
+  {
+    "id": "boss_client_timezone_1_calendar_timezone_wrong_tha",
+    "type": "cause",
+    "title": "Calendar timezone wrong tha.",
     "tags": [
       "office",
       "calendar",
@@ -136,9 +484,53 @@
     "shame": 4
   },
   {
-    "id": "boss_demo_backup",
+    "id": "boss_client_timezone_2_invite_old_mail_mein_tha",
+    "type": "cause",
+    "title": "Invite old mail mein tha.",
+    "tags": [
+      "office",
+      "calendar",
+      "corporate"
+    ],
+    "believability": 66,
+    "drama": 8,
+    "risk": 9,
+    "proof": 28,
+    "shame": 4
+  },
+  {
+    "id": "boss_client_timezone_3_reminder_nahi_aaya",
+    "type": "emotion",
+    "title": "Reminder nahi aaya.",
+    "tags": [
+      "calendar",
+      "emotion",
+      "risky"
+    ],
+    "believability": 26,
+    "drama": 10,
+    "risk": 52,
+    "proof": 0,
+    "shame": 15
+  },
+  {
+    "id": "boss_client_timezone_4_previous_meeting_overrun_hui",
+    "type": "cause",
+    "title": "Previous meeting overrun hui.",
+    "tags": [
+      "late",
+      "home"
+    ],
+    "believability": 38,
+    "drama": 10,
+    "risk": 24,
+    "proof": 0,
+    "shame": 8
+  },
+  {
+    "id": "startup_demo_crash_1_crash_logs_check_kar_raha_tha",
     "type": "proof",
-    "title": "Backup demo ready",
+    "title": "Crash logs check kar raha tha.",
     "tags": [
       "office",
       "proof",
@@ -151,9 +543,52 @@
     "shame": 4
   },
   {
-    "id": "mom_cab_receipt",
+    "id": "startup_demo_crash_2_backup_build_open_kar_raha_tha",
     "type": "proof",
-    "title": "Cab receipt, Maa",
+    "title": "Backup build open kar raha tha.",
+    "tags": [
+      "office",
+      "proof",
+      "tech"
+    ],
+    "believability": 76,
+    "drama": 7,
+    "risk": 6,
+    "proof": 80,
+    "shame": 3
+  },
+  {
+    "id": "startup_demo_crash_3_net_reconnect_kar_raha_tha",
+    "type": "emotion",
+    "title": "Net reconnect kar raha tha.",
+    "tags": [
+      "startup",
+      "philosophy"
+    ],
+    "believability": 30,
+    "drama": 20,
+    "risk": 38,
+    "proof": 0,
+    "shame": 14
+  },
+  {
+    "id": "startup_demo_crash_4_dev_ko_call_kar_raha_tha",
+    "type": "cause",
+    "title": "Dev ko call kar raha tha.",
+    "tags": [
+      "tech",
+      "philosophy"
+    ],
+    "believability": 24,
+    "drama": 24,
+    "risk": 46,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "late_home_1_cab_late_mili",
+    "type": "proof",
+    "title": "Cab late mili.",
     "tags": [
       "family",
       "late-night",
@@ -166,100 +601,9 @@
     "shame": 3
   },
   {
-    "id": "mom_medicine_bill",
-    "type": "proof",
-    "title": "Medicine bill saved",
-    "tags": [
-      "family",
-      "health",
-      "proof"
-    ],
-    "believability": 78,
-    "drama": 6,
-    "risk": 5,
-    "proof": 82,
-    "shame": 2
-  },
-  {
-    "id": "mom_function_voice_note",
-    "type": "emotion",
-    "title": "Chachu confirmed lovingly",
-    "tags": [
-      "family",
-      "emotion",
-      "respect"
-    ],
-    "believability": 70,
-    "drama": 12,
-    "risk": 8,
-    "proof": 0,
-    "shame": 4
-  },
-  {
-    "id": "mom_cleaning_before_photo",
-    "type": "proof",
-    "title": "Before-cleaning photo",
-    "tags": [
-      "family",
-      "home",
-      "proof"
-    ],
-    "believability": 68,
-    "drama": 8,
-    "risk": 8,
-    "proof": 60,
-    "shame": 5
-  },
-  {
-    "id": "mom_order_for_you",
-    "type": "emotion",
-    "title": "Ordered for you",
-    "tags": [
-      "family",
-      "food",
-      "emotion"
-    ],
-    "believability": 69,
-    "drama": 12,
-    "risk": 7,
-    "proof": 0,
-    "shame": 5
-  },
-  {
-    "id": "mom_train_ticket",
-    "type": "proof",
-    "title": "Train ticket screenshot",
-    "tags": [
-      "family",
-      "travel",
-      "proof"
-    ],
-    "believability": 76,
-    "drama": 5,
-    "risk": 5,
-    "proof": 82,
-    "shame": 2
-  },
-  {
-    "id": "mom_router_blinking",
-    "type": "proof",
-    "title": "Router light video",
-    "tags": [
-      "family",
-      "home",
-      "tech",
-      "proof"
-    ],
-    "believability": 72,
-    "drama": 6,
-    "risk": 6,
-    "proof": 76,
-    "shame": 3
-  },
-  {
-    "id": "mom_honest_low_battery",
+    "id": "late_home_2_office_call_aa_gayi",
     "type": "cause",
-    "title": "Phone died honestly",
+    "title": "Office call aa gayi.",
     "tags": [
       "family",
       "emotion",
@@ -272,9 +616,226 @@
     "shame": 6
   },
   {
-    "id": "mom_tiffin_respect",
+    "id": "late_home_3_metro_miss_ho_gayi",
+    "type": "cause",
+    "title": "Metro miss ho gayi.",
+    "tags": [
+      "travel",
+      "philosophy"
+    ],
+    "believability": 30,
+    "drama": 22,
+    "risk": 40,
+    "proof": 0,
+    "shame": 13
+  },
+  {
+    "id": "late_home_4_friend_ko_drop_kiya",
+    "type": "cause",
+    "title": "Friend ko drop kiya.",
+    "tags": [
+      "home",
+      "tech"
+    ],
+    "believability": 30,
+    "drama": 20,
+    "risk": 42,
+    "proof": 4,
+    "shame": 15
+  },
+  {
+    "id": "mom_medicine_1_same_medicine_nahi_mili",
+    "type": "proof",
+    "title": "Same medicine nahi mili.",
+    "tags": [
+      "family",
+      "health",
+      "proof"
+    ],
+    "believability": 78,
+    "drama": 6,
+    "risk": 5,
+    "proof": 82,
+    "shame": 2
+  },
+  {
+    "id": "mom_medicine_2_shop_band_thi",
+    "type": "proof",
+    "title": "Shop band thi.",
+    "tags": [
+      "family",
+      "late-night",
+      "proof"
+    ],
+    "believability": 72,
+    "drama": 7,
+    "risk": 6,
+    "proof": 72,
+    "shame": 3
+  },
+  {
+    "id": "mom_medicine_3_prescription_blur_thi",
+    "type": "cause",
+    "title": "Prescription blur thi.",
+    "tags": [
+      "money",
+      "drama"
+    ],
+    "believability": 36,
+    "drama": 8,
+    "risk": 42,
+    "proof": 8,
+    "shame": 12
+  },
+  {
+    "id": "mom_medicine_4_packet_counter_pe_reh_gaya",
     "type": "emotion",
-    "title": "Saved tiffin respectfully",
+    "title": "Packet counter pe reh gaya.",
+    "tags": [
+      "emotion",
+      "philosophy"
+    ],
+    "believability": 26,
+    "drama": 30,
+    "risk": 48,
+    "proof": 0,
+    "shame": 17
+  },
+  {
+    "id": "mom_function_no_show_1_office_call_stretch_ho_gayi",
+    "type": "emotion",
+    "title": "Office call stretch ho gayi.",
+    "tags": [
+      "family",
+      "emotion",
+      "respect"
+    ],
+    "believability": 70,
+    "drama": 12,
+    "risk": 8,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "mom_function_no_show_2_traffic_jam_tha",
+    "type": "cause",
+    "title": "Traffic jam tha.",
+    "tags": [
+      "family",
+      "sanskar",
+      "calendar"
+    ],
+    "believability": 73,
+    "drama": 10,
+    "risk": 6,
+    "proof": 10,
+    "shame": 3
+  },
+  {
+    "id": "mom_function_no_show_3_health_off_thi",
+    "type": "emotion",
+    "title": "Health off thi.",
+    "tags": [
+      "respect",
+      "home"
+    ],
+    "believability": 38,
+    "drama": 18,
+    "risk": 30,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "mom_function_no_show_4_time_galat_samjha",
+    "type": "cause",
+    "title": "Time galat samjha.",
+    "tags": [
+      "tech",
+      "drama"
+    ],
+    "believability": 40,
+    "drama": 12,
+    "risk": 34,
+    "proof": 8,
+    "shame": 9
+  },
+  {
+    "id": "mom_dirty_room_1_cleaning_start_ki_thi",
+    "type": "proof",
+    "title": "Cleaning start ki thi.",
+    "tags": [
+      "family",
+      "home",
+      "proof"
+    ],
+    "believability": 68,
+    "drama": 8,
+    "risk": 8,
+    "proof": 60,
+    "shame": 5
+  },
+  {
+    "id": "mom_dirty_room_2_office_call_aa_gayi",
+    "type": "proof",
+    "title": "Office call aa gayi.",
+    "tags": [
+      "rent",
+      "home",
+      "proof"
+    ],
+    "believability": 73,
+    "drama": 6,
+    "risk": 6,
+    "proof": 74,
+    "shame": 3
+  },
+  {
+    "id": "mom_dirty_room_3_laundry_sort_kar_raha_tha",
+    "type": "cause",
+    "title": "Laundry sort kar raha tha.",
+    "tags": [
+      "home",
+      "tech"
+    ],
+    "believability": 36,
+    "drama": 16,
+    "risk": 32,
+    "proof": 0,
+    "shame": 11
+  },
+  {
+    "id": "mom_dirty_room_4_cupboard_khali_kar_diya",
+    "type": "emotion",
+    "title": "Cupboard khali kar diya.",
+    "tags": [
+      "emotion",
+      "risky"
+    ],
+    "believability": 38,
+    "drama": 8,
+    "risk": 36,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "mom_online_order_1_khana_khaya_snacks_order_kiye",
+    "type": "emotion",
+    "title": "Khana khaya, snacks order kiye.",
+    "tags": [
+      "family",
+      "food",
+      "emotion"
+    ],
+    "believability": 69,
+    "drama": 12,
+    "risk": 7,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "mom_online_order_2_lunch_late_hua",
+    "type": "emotion",
+    "title": "Lunch late hua.",
     "tags": [
       "family",
       "food",
@@ -287,9 +848,111 @@
     "shame": 4
   },
   {
-    "id": "mom_video_freeze",
+    "id": "mom_online_order_3_friend_ke_liye_order_tha",
+    "type": "emotion",
+    "title": "Friend ke liye order tha.",
+    "tags": [
+      "honesty",
+      "attitude"
+    ],
+    "believability": 34,
+    "drama": 16,
+    "risk": 32,
+    "proof": 0,
+    "shame": 12
+  },
+  {
+    "id": "mom_online_order_4_sabzi_khatam_ho_gayi",
     "type": "cause",
-    "title": "Video froze, promise",
+    "title": "Sabzi khatam ho gayi.",
+    "tags": [
+      "money",
+      "drama"
+    ],
+    "believability": 36,
+    "drama": 8,
+    "risk": 42,
+    "proof": 8,
+    "shame": 12
+  },
+  {
+    "id": "mom_train_delay_1_exit_pe_bahut_bheed_thi",
+    "type": "proof",
+    "title": "Exit pe bahut bheed thi.",
+    "tags": [
+      "family",
+      "travel",
+      "proof"
+    ],
+    "believability": 76,
+    "drama": 5,
+    "risk": 5,
+    "proof": 82,
+    "shame": 2
+  },
+  {
+    "id": "mom_train_delay_2_cab_point_nahi_mila",
+    "type": "proof",
+    "title": "Cab point nahi mila.",
+    "tags": [
+      "family",
+      "late-night",
+      "proof"
+    ],
+    "believability": 72,
+    "drama": 7,
+    "risk": 6,
+    "proof": 72,
+    "shame": 3
+  },
+  {
+    "id": "mom_train_delay_3_luggage_heavy_tha",
+    "type": "cause",
+    "title": "Luggage heavy tha.",
+    "tags": [
+      "travel",
+      "philosophy"
+    ],
+    "believability": 30,
+    "drama": 22,
+    "risk": 40,
+    "proof": 0,
+    "shame": 13
+  },
+  {
+    "id": "mom_train_delay_4_train_late_lagi",
+    "type": "cause",
+    "title": "Train late lagi.",
+    "tags": [
+      "tech",
+      "risky"
+    ],
+    "believability": 38,
+    "drama": 6,
+    "risk": 38,
+    "proof": 8,
+    "shame": 10
+  },
+  {
+    "id": "mom_router_1_network_drop_ho_gaya",
+    "type": "proof",
+    "title": "Network drop ho gaya.",
+    "tags": [
+      "family",
+      "home",
+      "tech",
+      "proof"
+    ],
+    "believability": 72,
+    "drama": 6,
+    "risk": 6,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "mom_router_2_battery_low_thi",
+    "type": "cause",
+    "title": "Battery low thi.",
     "tags": [
       "family",
       "home",
@@ -302,264 +965,53 @@
     "shame": 4
   },
   {
-    "id": "aunty_salary_tax",
+    "id": "mom_router_3_background_noise_tha",
     "type": "cause",
-    "title": "Tax season confusion",
+    "title": "Background noise tha.",
     "tags": [
-      "shaadi",
-      "salary-dodge",
-      "sanskar"
+      "home",
+      "tech"
+    ],
+    "believability": 36,
+    "drama": 16,
+    "risk": 32,
+    "proof": 0,
+    "shame": 11
+  },
+  {
+    "id": "mom_router_4_urgent_call_aa_gayi",
+    "type": "emotion",
+    "title": "Urgent call aa gayi.",
+    "tags": [
+      "tech",
+      "emotion",
+      "risky"
+    ],
+    "believability": 32,
+    "drama": 8,
+    "risk": 48,
+    "proof": 0,
+    "shame": 13
+  },
+  {
+    "id": "mom_missed_call_1_phone_silent_pe_tha",
+    "type": "cause",
+    "title": "Phone silent pe tha.",
+    "tags": [
+      "family",
+      "emotion",
+      "tech"
     ],
     "believability": 64,
     "drama": 8,
     "risk": 10,
-    "proof": 10,
+    "proof": 14,
     "shame": 6
   },
   {
-    "id": "aunty_shaadi_elder_first",
-    "type": "emotion",
-    "title": "Elders first, aunty",
-    "tags": [
-      "shaadi",
-      "family",
-      "sanskar"
-    ],
-    "believability": 74,
-    "drama": 10,
-    "risk": 6,
-    "proof": 0,
-    "shame": 4
-  },
-  {
-    "id": "aunty_job_learning",
-    "type": "emotion",
-    "title": "Learning before switching",
-    "tags": [
-      "shaadi",
-      "respect",
-      "calm"
-    ],
-    "believability": 68,
-    "drama": 6,
-    "risk": 7,
-    "proof": 0,
-    "shame": 5
-  },
-  {
-    "id": "aunty_photo_formal",
+    "id": "mom_missed_call_2_phone_charging_pe_tha",
     "type": "proof",
-    "title": "Formal photo pending",
-    "tags": [
-      "shaadi",
-      "proof",
-      "sanskar"
-    ],
-    "believability": 70,
-    "drama": 7,
-    "risk": 7,
-    "proof": 62,
-    "shame": 4
-  },
-  {
-    "id": "aunty_whatsapp_muted",
-    "type": "cause",
-    "title": "Family group muted",
-    "tags": [
-      "family",
-      "tech",
-      "respect"
-    ],
-    "believability": 62,
-    "drama": 6,
-    "risk": 12,
-    "proof": 8,
-    "shame": 5
-  },
-  {
-    "id": "aunty_salary_rounding",
-    "type": "emotion",
-    "title": "Rounded down humbly",
-    "tags": [
-      "salary-dodge",
-      "sanskar",
-      "respect"
-    ],
-    "believability": 67,
-    "drama": 7,
-    "risk": 8,
-    "proof": 0,
-    "shame": 4
-  },
-  {
-    "id": "aunty_sunday_pooja",
-    "type": "cause",
-    "title": "Pooja timing clash",
-    "tags": [
-      "family",
-      "sanskar",
-      "calendar"
-    ],
-    "believability": 73,
-    "drama": 10,
-    "risk": 6,
-    "proof": 10,
-    "shame": 3
-  },
-  {
-    "id": "aunty_biodata_update",
-    "type": "proof",
-    "title": "Biodata being updated",
-    "tags": [
-      "shaadi",
-      "proof",
-      "family"
-    ],
-    "believability": 69,
-    "drama": 8,
-    "risk": 8,
-    "proof": 60,
-    "shame": 5
-  },
-  {
-    "id": "aunty_career_blessings",
-    "type": "emotion",
-    "title": "Need blessings first",
-    "tags": [
-      "shaadi",
-      "respect",
-      "emotion"
-    ],
-    "believability": 72,
-    "drama": 9,
-    "risk": 6,
-    "proof": 0,
-    "shame": 4
-  },
-  {
-    "id": "aunty_network_issue",
-    "type": "cause",
-    "title": "Network went sanskari",
-    "tags": [
-      "family",
-      "tech",
-      "sanskar"
-    ],
-    "believability": 61,
-    "drama": 9,
-    "risk": 13,
-    "proof": 10,
-    "shame": 7
-  },
-  {
-    "id": "gf_seen_typing",
-    "type": "emotion",
-    "title": "Reply draft got heavy",
-    "tags": [
-      "dating",
-      "ghosting",
-      "emotion"
-    ],
-    "believability": 70,
-    "drama": 9,
-    "risk": 7,
-    "proof": 0,
-    "shame": 4
-  },
-  {
-    "id": "gf_anniversary_alarm",
-    "type": "proof",
-    "title": "Alarm was set",
-    "tags": [
-      "dating",
-      "calendar",
-      "proof"
-    ],
-    "believability": 75,
-    "drama": 8,
-    "risk": 6,
-    "proof": 78,
-    "shame": 3
-  },
-  {
-    "id": "gf_plan_migraine",
-    "type": "cause",
-    "title": "Migraine hit suddenly",
-    "tags": [
-      "dating",
-      "health",
-      "emotion"
-    ],
-    "believability": 66,
-    "drama": 14,
-    "risk": 9,
-    "proof": 12,
-    "shame": 6
-  },
-  {
-    "id": "gf_story_auto_open",
-    "type": "cause",
-    "title": "Story auto-opened",
-    "tags": [
-      "dating",
-      "ghosting",
-      "tech"
-    ],
-    "believability": 62,
-    "drama": 9,
-    "risk": 12,
-    "proof": 12,
-    "shame": 6
-  },
-  {
-    "id": "gf_location_old_cache",
-    "type": "cause",
-    "title": "Location cache purana",
-    "tags": [
-      "dating",
-      "tech",
-      "proof"
-    ],
-    "believability": 65,
-    "drama": 7,
-    "risk": 10,
-    "proof": 24,
-    "shame": 5
-  },
-  {
-    "id": "gf_gift_tracking",
-    "type": "proof",
-    "title": "Gift tracking link",
-    "tags": [
-      "dating",
-      "proof",
-      "calendar"
-    ],
-    "believability": 76,
-    "drama": 7,
-    "risk": 5,
-    "proof": 80,
-    "shame": 3
-  },
-  {
-    "id": "gf_new_excuse_note",
-    "type": "emotion",
-    "title": "No repeat, honest",
-    "tags": [
-      "dating",
-      "honesty",
-      "emotion"
-    ],
-    "believability": 70,
-    "drama": 10,
-    "risk": 7,
-    "proof": 0,
-    "shame": 5
-  },
-  {
-    "id": "gf_battery_receipt",
-    "type": "proof",
-    "title": "Low battery screenshot",
+    "title": "Phone charging pe tha.",
     "tags": [
       "dating",
       "tech",
@@ -572,24 +1024,752 @@
     "shame": 3
   },
   {
-    "id": "gf_calendar_shared",
-    "type": "proof",
-    "title": "Shared calendar proof",
+    "id": "mom_missed_call_3_network_issue_tha",
+    "type": "emotion",
+    "title": "Network issue tha.",
     "tags": [
-      "dating",
-      "calendar",
+      "emotion",
+      "tech"
+    ],
+    "believability": 32,
+    "drama": 20,
+    "risk": 35,
+    "proof": 0,
+    "shame": 12
+  },
+  {
+    "id": "mom_missed_call_4_call_back_karne_wala_tha",
+    "type": "emotion",
+    "title": "Call back karne wala tha.",
+    "tags": [
+      "honesty",
+      "attitude"
+    ],
+    "believability": 34,
+    "drama": 16,
+    "risk": 32,
+    "proof": 0,
+    "shame": 12
+  },
+  {
+    "id": "mom_food_1_office_lunch_arrange_tha",
+    "type": "emotion",
+    "title": "Office lunch arrange tha.",
+    "tags": [
+      "family",
+      "food",
+      "respect"
+    ],
+    "believability": 70,
+    "drama": 8,
+    "risk": 6,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "mom_food_2_lunch_skip_ho_gaya",
+    "type": "emotion",
+    "title": "Lunch skip ho gaya.",
+    "tags": [
+      "family",
+      "food",
+      "emotion"
+    ],
+    "believability": 69,
+    "drama": 12,
+    "risk": 7,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "mom_food_3_tiffin_bag_mein_reh_gaya",
+    "type": "emotion",
+    "title": "Tiffin bag mein reh gaya.",
+    "tags": [
+      "drama",
+      "attitude"
+    ],
+    "believability": 24,
+    "drama": 26,
+    "risk": 44,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "mom_food_4_plan_cancel_ho_gaya",
+    "type": "cause",
+    "title": "Plan cancel ho gaya.",
+    "tags": [
+      "money",
+      "drama"
+    ],
+    "believability": 36,
+    "drama": 8,
+    "risk": 42,
+    "proof": 8,
+    "shame": 12
+  },
+  {
+    "id": "family_video_background_1_room_clean_kar_raha_tha",
+    "type": "cause",
+    "title": "Room clean kar raha tha.",
+    "tags": [
+      "family",
+      "home",
+      "tech"
+    ],
+    "believability": 65,
+    "drama": 7,
+    "risk": 9,
+    "proof": 18,
+    "shame": 4
+  },
+  {
+    "id": "family_video_background_2_laundry_peeche_thi",
+    "type": "proof",
+    "title": "Laundry peeche thi.",
+    "tags": [
+      "family",
+      "home",
+      "tech",
       "proof"
     ],
-    "believability": 74,
+    "believability": 72,
     "drama": 6,
     "risk": 6,
     "proof": 76,
     "shame": 3
   },
   {
-    "id": "gf_call_anxiety",
+    "id": "family_video_background_3_camera_angle_galat_tha",
+    "type": "cause",
+    "title": "Camera angle galat tha.",
+    "tags": [
+      "home",
+      "tech"
+    ],
+    "believability": 30,
+    "drama": 20,
+    "risk": 42,
+    "proof": 4,
+    "shame": 15
+  },
+  {
+    "id": "family_video_background_4_friend_ka_bag_tha",
     "type": "emotion",
-    "title": "I froze, sorry",
+    "title": "Friend ka bag tha.",
+    "tags": [
+      "tech",
+      "emotion"
+    ],
+    "believability": 46,
+    "drama": 5,
+    "risk": 28,
+    "proof": 0,
+    "shame": 8
+  },
+  {
+    "id": "salary_question_1_exact_share_nahi_kar_sakta",
+    "type": "cause",
+    "title": "Exact share nahi kar sakta.",
+    "tags": [
+      "shaadi",
+      "salary-dodge",
+      "sanskar"
+    ],
+    "believability": 64,
+    "drama": 8,
+    "risk": 10,
+    "proof": 10,
+    "shame": 6
+  },
+  {
+    "id": "salary_question_2_comfortable_package_hai",
+    "type": "emotion",
+    "title": "Comfortable package hai.",
+    "tags": [
+      "salary-dodge",
+      "sanskar",
+      "respect"
+    ],
+    "believability": 67,
+    "drama": 7,
+    "risk": 8,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "salary_question_3_fixed_plus_variable_hai",
+    "type": "emotion",
+    "title": "Fixed plus variable hai.",
+    "tags": [
+      "philosophy",
+      "attitude"
+    ],
+    "believability": 28,
+    "drama": 18,
+    "risk": 38,
+    "proof": 0,
+    "shame": 14
+  },
+  {
+    "id": "salary_question_4_market_ke_aas_paas_hai",
+    "type": "cause",
+    "title": "Market ke aas-paas hai.",
+    "tags": [
+      "document",
+      "risky"
+    ],
+    "believability": 42,
+    "drama": 8,
+    "risk": 36,
+    "proof": 10,
+    "shame": 9
+  },
+  {
+    "id": "aunty_marriage_1_career_settle_kar_raha_hoon",
+    "type": "emotion",
+    "title": "Career settle kar raha hoon.",
+    "tags": [
+      "shaadi",
+      "family",
+      "sanskar"
+    ],
+    "believability": 74,
+    "drama": 10,
+    "risk": 6,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "aunty_marriage_2_sahi_person_milne_do",
+    "type": "emotion",
+    "title": "Sahi person milne do.",
+    "tags": [
+      "shaadi",
+      "respect",
+      "emotion"
+    ],
+    "believability": 72,
+    "drama": 9,
+    "risk": 6,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "aunty_marriage_3_ghar_wale_dekh_rahe_hain",
+    "type": "emotion",
+    "title": "Ghar wale dekh rahe hain.",
+    "tags": [
+      "emotion",
+      "philosophy"
+    ],
+    "believability": 26,
+    "drama": 30,
+    "risk": 48,
+    "proof": 0,
+    "shame": 17
+  },
+  {
+    "id": "aunty_marriage_4_thoda_time_chahiye",
+    "type": "emotion",
+    "title": "Thoda time chahiye.",
+    "tags": [
+      "drama",
+      "attitude"
+    ],
+    "believability": 24,
+    "drama": 24,
+    "risk": 46,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "aunty_job_switch_1_better_role_ke_liye",
+    "type": "emotion",
+    "title": "Better role ke liye.",
+    "tags": [
+      "shaadi",
+      "respect",
+      "calm"
+    ],
+    "believability": 68,
+    "drama": 6,
+    "risk": 7,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "aunty_job_switch_2_learning_badh_rahi_thi",
+    "type": "emotion",
+    "title": "Learning badh rahi thi.",
+    "tags": [
+      "office",
+      "corporate",
+      "calm"
+    ],
+    "believability": 71,
+    "drama": 4,
+    "risk": 5,
+    "proof": 0,
+    "shame": 3
+  },
+  {
+    "id": "aunty_job_switch_3_startup_projects_change_hue",
+    "type": "emotion",
+    "title": "Startup projects change hue.",
+    "tags": [
+      "startup",
+      "philosophy"
+    ],
+    "believability": 30,
+    "drama": 20,
+    "risk": 38,
+    "proof": 0,
+    "shame": 14
+  },
+  {
+    "id": "aunty_job_switch_4_growth_opportunity_better_thi",
+    "type": "emotion",
+    "title": "Growth opportunity better thi.",
+    "tags": [
+      "drama",
+      "attitude"
+    ],
+    "believability": 24,
+    "drama": 26,
+    "risk": 44,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "aunty_biodata_photo_1_recent_photo_nahi_hai",
+    "type": "proof",
+    "title": "Recent photo nahi hai.",
+    "tags": [
+      "shaadi",
+      "proof",
+      "sanskar"
+    ],
+    "believability": 70,
+    "drama": 7,
+    "risk": 7,
+    "proof": 62,
+    "shame": 4
+  },
+  {
+    "id": "aunty_biodata_photo_2_old_photo_outdated_hai",
+    "type": "proof",
+    "title": "Old photo outdated hai.",
+    "tags": [
+      "shaadi",
+      "proof",
+      "family"
+    ],
+    "believability": 69,
+    "drama": 8,
+    "risk": 8,
+    "proof": 60,
+    "shame": 5
+  },
+  {
+    "id": "aunty_biodata_photo_3_weekend_pe_bhej_dunga",
+    "type": "emotion",
+    "title": "Weekend pe bhej dunga.",
+    "tags": [
+      "emotion",
+      "risky"
+    ],
+    "believability": 38,
+    "drama": 8,
+    "risk": 36,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "aunty_biodata_photo_4_photo_shortlist_kar_raha_hoon",
+    "type": "emotion",
+    "title": "Photo shortlist kar raha hoon.",
+    "tags": [
+      "respect",
+      "home"
+    ],
+    "believability": 38,
+    "drama": 18,
+    "risk": 30,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "aunty_family_whatsapp_1_group_mute_pe_tha",
+    "type": "cause",
+    "title": "Group mute pe tha.",
+    "tags": [
+      "family",
+      "tech",
+      "respect"
+    ],
+    "believability": 62,
+    "drama": 6,
+    "risk": 12,
+    "proof": 8,
+    "shame": 5
+  },
+  {
+    "id": "aunty_family_whatsapp_2_office_mein_busy_tha",
+    "type": "cause",
+    "title": "Office mein busy tha.",
+    "tags": [
+      "family",
+      "emotion",
+      "tech"
+    ],
+    "believability": 64,
+    "drama": 8,
+    "risk": 10,
+    "proof": 14,
+    "shame": 6
+  },
+  {
+    "id": "aunty_family_whatsapp_3_call_karke_reply_karna_tha",
+    "type": "emotion",
+    "title": "Call karke reply karna tha.",
+    "tags": [
+      "honesty",
+      "attitude"
+    ],
+    "believability": 34,
+    "drama": 16,
+    "risk": 32,
+    "proof": 0,
+    "shame": 12
+  },
+  {
+    "id": "aunty_family_whatsapp_4_message_scroll_ho_gaya",
+    "type": "cause",
+    "title": "Message scroll ho gaya.",
+    "tags": [
+      "tech",
+      "drama"
+    ],
+    "believability": 40,
+    "drama": 12,
+    "risk": 34,
+    "proof": 8,
+    "shame": 9
+  },
+  {
+    "id": "aunty_salary_round_1_exact_breakup_variable_hai",
+    "type": "emotion",
+    "title": "Exact breakup variable hai.",
+    "tags": [
+      "salary-dodge",
+      "sanskar",
+      "respect"
+    ],
+    "believability": 67,
+    "drama": 7,
+    "risk": 8,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "aunty_salary_round_2_approx_figure_bataya",
+    "type": "cause",
+    "title": "Approx figure bataya.",
+    "tags": [
+      "shaadi",
+      "salary-dodge",
+      "sanskar"
+    ],
+    "believability": 64,
+    "drama": 8,
+    "risk": 10,
+    "proof": 10,
+    "shame": 6
+  },
+  {
+    "id": "aunty_salary_round_3_hr_policy_hai",
+    "type": "emotion",
+    "title": "HR policy hai.",
+    "tags": [
+      "philosophy",
+      "calm"
+    ],
+    "believability": 36,
+    "drama": 14,
+    "risk": 28,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "aunty_salary_round_4_ctc_aur_in_hand_alag_hai",
+    "type": "emotion",
+    "title": "CTC aur in-hand alag hai.",
+    "tags": [
+      "money",
+      "emotion"
+    ],
+    "believability": 42,
+    "drama": 5,
+    "risk": 32,
+    "proof": 0,
+    "shame": 9
+  },
+  {
+    "id": "aunty_sunday_visit_1_office_escalation_aa_gaya",
+    "type": "cause",
+    "title": "Office escalation aa gaya.",
+    "tags": [
+      "family",
+      "sanskar",
+      "calendar"
+    ],
+    "believability": 73,
+    "drama": 10,
+    "risk": 6,
+    "proof": 10,
+    "shame": 3
+  },
+  {
+    "id": "aunty_sunday_visit_2_health_down_thi",
+    "type": "emotion",
+    "title": "Health down thi.",
+    "tags": [
+      "family",
+      "emotion",
+      "respect"
+    ],
+    "believability": 70,
+    "drama": 12,
+    "risk": 8,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "aunty_sunday_visit_3_family_ka_urgent_kaam_tha",
+    "type": "cause",
+    "title": "Family ka urgent kaam tha.",
+    "tags": [
+      "late",
+      "home"
+    ],
+    "believability": 38,
+    "drama": 10,
+    "risk": 24,
+    "proof": 0,
+    "shame": 8
+  },
+  {
+    "id": "aunty_sunday_visit_4_cab_issue_ho_gaya",
+    "type": "emotion",
+    "title": "Cab issue ho gaya.",
+    "tags": [
+      "calendar",
+      "emotion",
+      "risky"
+    ],
+    "believability": 26,
+    "drama": 10,
+    "risk": 52,
+    "proof": 0,
+    "shame": 15
+  },
+  {
+    "id": "aunty_biodata_update_1_field_fill_karna_miss_hua",
+    "type": "proof",
+    "title": "Field fill karna miss hua.",
+    "tags": [
+      "shaadi",
+      "proof",
+      "family"
+    ],
+    "believability": 69,
+    "drama": 8,
+    "risk": 8,
+    "proof": 60,
+    "shame": 5
+  },
+  {
+    "id": "aunty_biodata_update_2_old_template_use_hua",
+    "type": "proof",
+    "title": "Old template use hua.",
+    "tags": [
+      "shaadi",
+      "proof",
+      "sanskar"
+    ],
+    "believability": 70,
+    "drama": 7,
+    "risk": 7,
+    "proof": 62,
+    "shame": 4
+  },
+  {
+    "id": "aunty_biodata_update_3_measurement_confirm_karna_tha",
+    "type": "cause",
+    "title": "Measurement confirm karna tha.",
+    "tags": [
+      "tech",
+      "risky"
+    ],
+    "believability": 38,
+    "drama": 6,
+    "risk": 38,
+    "proof": 8,
+    "shame": 10
+  },
+  {
+    "id": "aunty_biodata_update_4_pdf_export_issue_tha",
+    "type": "cause",
+    "title": "PDF export issue tha.",
+    "tags": [
+      "philosophy",
+      "drama"
+    ],
+    "believability": 22,
+    "drama": 35,
+    "risk": 52,
+    "proof": 0,
+    "shame": 18
+  },
+  {
+    "id": "aunty_career_blessings_1_product_ai_side_grow_karna_hai",
+    "type": "emotion",
+    "title": "Product AI side grow karna hai.",
+    "tags": [
+      "shaadi",
+      "respect",
+      "emotion"
+    ],
+    "believability": 72,
+    "drama": 9,
+    "risk": 6,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "aunty_career_blessings_2_current_role_strong_hai",
+    "type": "emotion",
+    "title": "Current role strong hai.",
+    "tags": [
+      "shaadi",
+      "respect",
+      "calm"
+    ],
+    "believability": 68,
+    "drama": 6,
+    "risk": 7,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "aunty_career_blessings_3_options_compare_kar_raha_hoon",
+    "type": "emotion",
+    "title": "Options compare kar raha hoon.",
+    "tags": [
+      "philosophy",
+      "calm"
+    ],
+    "believability": 36,
+    "drama": 14,
+    "risk": 28,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "aunty_career_blessings_4_flexible_plan_rakha_hai",
+    "type": "emotion",
+    "title": "Flexible plan rakha hai.",
+    "tags": [
+      "startup",
+      "philosophy"
+    ],
+    "believability": 30,
+    "drama": 20,
+    "risk": 38,
+    "proof": 0,
+    "shame": 14
+  },
+  {
+    "id": "aunty_network_issue_1_video_pe_network_weak_tha",
+    "type": "cause",
+    "title": "Video pe network weak tha.",
+    "tags": [
+      "family",
+      "tech",
+      "sanskar"
+    ],
+    "believability": 61,
+    "drama": 9,
+    "risk": 13,
+    "proof": 10,
+    "shame": 7
+  },
+  {
+    "id": "aunty_network_issue_2_mobile_data_switch_kar_raha_tha",
+    "type": "proof",
+    "title": "Mobile data switch kar raha tha.",
+    "tags": [
+      "family",
+      "home",
+      "tech",
+      "proof"
+    ],
+    "believability": 72,
+    "drama": 6,
+    "risk": 6,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "aunty_network_issue_3_phone_heat_ho_gaya",
+    "type": "cause",
+    "title": "Phone heat ho gaya.",
+    "tags": [
+      "home",
+      "tech"
+    ],
+    "believability": 36,
+    "drama": 16,
+    "risk": 32,
+    "proof": 0,
+    "shame": 11
+  },
+  {
+    "id": "aunty_network_issue_4_noise_ke_wajah_se_reconnect_kiya",
+    "type": "emotion",
+    "title": "Noise ke wajah se reconnect kiya.",
+    "tags": [
+      "tech",
+      "emotion",
+      "risky"
+    ],
+    "believability": 32,
+    "drama": 8,
+    "risk": 48,
+    "proof": 0,
+    "shame": 13
+  },
+  {
+    "id": "seen_no_reply_1_reply_se_pehle_call_aa_gayi",
+    "type": "emotion",
+    "title": "Reply se pehle call aa gayi.",
+    "tags": [
+      "dating",
+      "ghosting",
+      "emotion"
+    ],
+    "believability": 70,
+    "drama": 9,
+    "risk": 7,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "seen_no_reply_2_proper_reply_soch_raha_tha",
+    "type": "emotion",
+    "title": "Proper reply soch raha tha.",
     "tags": [
       "dating",
       "emotion",
@@ -602,9 +1782,562 @@
     "shame": 6
   },
   {
-    "id": "hr_doctor_certificate",
+    "id": "seen_no_reply_3_notification_clear_ho_gayi",
+    "type": "emotion",
+    "title": "Notification clear ho gayi.",
+    "tags": [
+      "honesty",
+      "attitude"
+    ],
+    "believability": 34,
+    "drama": 16,
+    "risk": 32,
+    "proof": 0,
+    "shame": 12
+  },
+  {
+    "id": "seen_no_reply_4_meeting_mein_tha",
+    "type": "cause",
+    "title": "Meeting mein tha.",
+    "tags": [
+      "tech",
+      "risky"
+    ],
+    "believability": 38,
+    "drama": 6,
+    "risk": 38,
+    "proof": 8,
+    "shame": 10
+  },
+  {
+    "id": "date_calendar_1_calendar_sync_issue_tha",
     "type": "proof",
-    "title": "Doctor certificate",
+    "title": "Calendar sync issue tha.",
+    "tags": [
+      "dating",
+      "calendar",
+      "proof"
+    ],
+    "believability": 75,
+    "drama": 8,
+    "risk": 6,
+    "proof": 78,
+    "shame": 3
+  },
+  {
+    "id": "date_calendar_2_surprise_plan_kar_raha_tha",
+    "type": "proof",
+    "title": "Surprise plan kar raha tha.",
+    "tags": [
+      "dating",
+      "calendar",
+      "proof"
+    ],
+    "believability": 74,
+    "drama": 6,
+    "risk": 6,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "date_calendar_3_old_phone_se_sync_nahi_hua",
+    "type": "emotion",
+    "title": "Old phone se sync nahi hua.",
+    "tags": [
+      "calendar",
+      "emotion",
+      "risky"
+    ],
+    "believability": 26,
+    "drama": 10,
+    "risk": 52,
+    "proof": 0,
+    "shame": 15
+  },
+  {
+    "id": "date_calendar_4_reminder_wrong_time_pe_tha",
+    "type": "cause",
+    "title": "Reminder wrong time pe tha.",
+    "tags": [
+      "late",
+      "home"
+    ],
+    "believability": 38,
+    "drama": 10,
+    "risk": 24,
+    "proof": 0,
+    "shame": 8
+  },
+  {
+    "id": "girlfriend_plan_cancel_1_office_escalation_aa_gaya",
+    "type": "cause",
+    "title": "Office escalation aa gaya.",
+    "tags": [
+      "dating",
+      "health",
+      "emotion"
+    ],
+    "believability": 66,
+    "drama": 14,
+    "risk": 9,
+    "proof": 12,
+    "shame": 6
+  },
+  {
+    "id": "girlfriend_plan_cancel_2_health_off_thi",
+    "type": "emotion",
+    "title": "Health off thi.",
+    "tags": [
+      "dating",
+      "emotion",
+      "honesty"
+    ],
+    "believability": 71,
+    "drama": 12,
+    "risk": 7,
+    "proof": 0,
+    "shame": 6
+  },
+  {
+    "id": "girlfriend_plan_cancel_3_family_ka_urgent_kaam_tha",
+    "type": "emotion",
+    "title": "Family ka urgent kaam tha.",
+    "tags": [
+      "drama",
+      "attitude"
+    ],
+    "believability": 24,
+    "drama": 26,
+    "risk": 44,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "girlfriend_plan_cancel_4_cab_timing_mess_ho_gayi",
+    "type": "emotion",
+    "title": "Cab timing mess ho gayi.",
+    "tags": [
+      "emotion",
+      "philosophy"
+    ],
+    "believability": 26,
+    "drama": 30,
+    "risk": 48,
+    "proof": 0,
+    "shame": 17
+  },
+  {
+    "id": "girlfriend_story_seen_1_story_auto_open_ho_gayi",
+    "type": "cause",
+    "title": "Story auto-open ho gayi.",
+    "tags": [
+      "dating",
+      "ghosting",
+      "tech"
+    ],
+    "believability": 62,
+    "drama": 9,
+    "risk": 12,
+    "proof": 12,
+    "shame": 6
+  },
+  {
+    "id": "girlfriend_story_seen_2_reply_soch_raha_tha",
+    "type": "emotion",
+    "title": "Reply soch raha tha.",
+    "tags": [
+      "dating",
+      "ghosting",
+      "emotion"
+    ],
+    "believability": 70,
+    "drama": 9,
+    "risk": 7,
+    "proof": 0,
+    "shame": 4
+  },
+  {
+    "id": "girlfriend_story_seen_3_chat_notification_miss_hui",
+    "type": "emotion",
+    "title": "Chat notification miss hui.",
+    "tags": [
+      "drama",
+      "attitude"
+    ],
+    "believability": 24,
+    "drama": 24,
+    "risk": 46,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "girlfriend_story_seen_4_phone_kisi_aur_ke_paas_tha",
+    "type": "emotion",
+    "title": "Phone kisi aur ke paas tha.",
+    "tags": [
+      "tech",
+      "emotion",
+      "risky"
+    ],
+    "believability": 32,
+    "drama": 8,
+    "risk": 48,
+    "proof": 0,
+    "shame": 13
+  },
+  {
+    "id": "girlfriend_location_1_tower_location_galat_thi",
+    "type": "cause",
+    "title": "Tower location galat thi.",
+    "tags": [
+      "dating",
+      "tech",
+      "proof"
+    ],
+    "believability": 65,
+    "drama": 7,
+    "risk": 10,
+    "proof": 24,
+    "shame": 5
+  },
+  {
+    "id": "girlfriend_location_2_groceries_lene_gaya_tha",
+    "type": "proof",
+    "title": "Groceries lene gaya tha.",
+    "tags": [
+      "dating",
+      "tech",
+      "proof"
+    ],
+    "believability": 70,
+    "drama": 6,
+    "risk": 7,
+    "proof": 68,
+    "shame": 3
+  },
+  {
+    "id": "girlfriend_location_3_friend_ko_pick_kiya",
+    "type": "emotion",
+    "title": "Friend ko pick kiya.",
+    "tags": [
+      "tech",
+      "emotion"
+    ],
+    "believability": 46,
+    "drama": 5,
+    "risk": 28,
+    "proof": 0,
+    "shame": 8
+  },
+  {
+    "id": "girlfriend_location_4_app_old_location_dikha_raha_tha",
+    "type": "cause",
+    "title": "App old location dikha raha tha.",
+    "tags": [
+      "home",
+      "tech"
+    ],
+    "believability": 30,
+    "drama": 20,
+    "risk": 42,
+    "proof": 4,
+    "shame": 15
+  },
+  {
+    "id": "girlfriend_gift_late_1_delivery_delay_ho_gaya",
+    "type": "proof",
+    "title": "Delivery delay ho gaya.",
+    "tags": [
+      "dating",
+      "proof",
+      "calendar"
+    ],
+    "believability": 76,
+    "drama": 7,
+    "risk": 5,
+    "proof": 80,
+    "shame": 3
+  },
+  {
+    "id": "girlfriend_gift_late_2_address_confirm_pending_tha",
+    "type": "proof",
+    "title": "Address confirm pending tha.",
+    "tags": [
+      "dating",
+      "calendar",
+      "proof"
+    ],
+    "believability": 74,
+    "drama": 6,
+    "risk": 6,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "girlfriend_gift_late_3_same_day_delivery_nahi_thi",
+    "type": "cause",
+    "title": "Same-day delivery nahi thi.",
+    "tags": [
+      "money",
+      "drama"
+    ],
+    "believability": 36,
+    "drama": 8,
+    "risk": 42,
+    "proof": 8,
+    "shame": 12
+  },
+  {
+    "id": "girlfriend_gift_late_4_better_gift_choose_kar_raha_tha",
+    "type": "emotion",
+    "title": "Better gift choose kar raha tha.",
+    "tags": [
+      "startup",
+      "philosophy"
+    ],
+    "believability": 30,
+    "drama": 20,
+    "risk": 38,
+    "proof": 0,
+    "shame": 14
+  },
+  {
+    "id": "girlfriend_same_excuse_1_situation_same_ho_gayi",
+    "type": "emotion",
+    "title": "Situation same ho gayi.",
+    "tags": [
+      "dating",
+      "honesty",
+      "emotion"
+    ],
+    "believability": 70,
+    "drama": 10,
+    "risk": 7,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "girlfriend_same_excuse_2_shortcut_nahi_maar_raha",
+    "type": "emotion",
+    "title": "Shortcut nahi maar raha.",
+    "tags": [
+      "dating",
+      "emotion",
+      "honesty"
+    ],
+    "believability": 71,
+    "drama": 12,
+    "risk": 7,
+    "proof": 0,
+    "shame": 6
+  },
+  {
+    "id": "girlfriend_same_excuse_3_pehle_explain_nahi_kar_paya",
+    "type": "emotion",
+    "title": "Pehle explain nahi kar paya.",
+    "tags": [
+      "honesty",
+      "attitude"
+    ],
+    "believability": 34,
+    "drama": 16,
+    "risk": 32,
+    "proof": 0,
+    "shame": 12
+  },
+  {
+    "id": "girlfriend_same_excuse_4_is_baar_proof_bhi_hai",
+    "type": "emotion",
+    "title": "Is baar proof bhi hai.",
+    "tags": [
+      "philosophy",
+      "attitude"
+    ],
+    "believability": 28,
+    "drama": 18,
+    "risk": 38,
+    "proof": 0,
+    "shame": 14
+  },
+  {
+    "id": "girlfriend_battery_dead_1_whatsapp_web_open_tha",
+    "type": "proof",
+    "title": "WhatsApp web open tha.",
+    "tags": [
+      "dating",
+      "tech",
+      "proof"
+    ],
+    "believability": 70,
+    "drama": 6,
+    "risk": 7,
+    "proof": 68,
+    "shame": 3
+  },
+  {
+    "id": "girlfriend_battery_dead_2_phone_charging_pe_tha",
+    "type": "cause",
+    "title": "Phone charging pe tha.",
+    "tags": [
+      "dating",
+      "tech",
+      "proof"
+    ],
+    "believability": 65,
+    "drama": 7,
+    "risk": 10,
+    "proof": 24,
+    "shame": 5
+  },
+  {
+    "id": "girlfriend_battery_dead_3_online_status_delay_hua",
+    "type": "emotion",
+    "title": "Online status delay hua.",
+    "tags": [
+      "tech",
+      "emotion"
+    ],
+    "believability": 46,
+    "drama": 5,
+    "risk": 28,
+    "proof": 0,
+    "shame": 8
+  },
+  {
+    "id": "girlfriend_battery_dead_4_tablet_pe_account_open_tha",
+    "type": "cause",
+    "title": "Tablet pe account open tha.",
+    "tags": [
+      "tech",
+      "philosophy"
+    ],
+    "believability": 24,
+    "drama": 24,
+    "risk": 46,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "girlfriend_double_booked_1_calendar_overlap_miss_hua",
+    "type": "proof",
+    "title": "Calendar overlap miss hua.",
+    "tags": [
+      "dating",
+      "calendar",
+      "proof"
+    ],
+    "believability": 74,
+    "drama": 6,
+    "risk": 6,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "girlfriend_double_booked_2_ek_plan_tentative_tha",
+    "type": "proof",
+    "title": "Ek plan tentative tha.",
+    "tags": [
+      "dating",
+      "calendar",
+      "proof"
+    ],
+    "believability": 75,
+    "drama": 8,
+    "risk": 6,
+    "proof": 78,
+    "shame": 3
+  },
+  {
+    "id": "girlfriend_double_booked_3_time_slots_alag_samjhe",
+    "type": "emotion",
+    "title": "Time slots alag samjhe.",
+    "tags": [
+      "calendar",
+      "emotion",
+      "risky"
+    ],
+    "believability": 26,
+    "drama": 10,
+    "risk": 52,
+    "proof": 0,
+    "shame": 15
+  },
+  {
+    "id": "girlfriend_double_booked_4_office_plan_aa_gaya",
+    "type": "emotion",
+    "title": "Office plan aa gaya.",
+    "tags": [
+      "philosophy",
+      "calm"
+    ],
+    "believability": 36,
+    "drama": 14,
+    "risk": 28,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "girlfriend_call_cut_1_app_freeze_ho_gayi",
+    "type": "emotion",
+    "title": "App freeze ho gayi.",
+    "tags": [
+      "dating",
+      "emotion",
+      "honesty"
+    ],
+    "believability": 71,
+    "drama": 12,
+    "risk": 7,
+    "proof": 0,
+    "shame": 6
+  },
+  {
+    "id": "girlfriend_call_cut_2_urgent_message_aa_gaya",
+    "type": "emotion",
+    "title": "Urgent message aa gaya.",
+    "tags": [
+      "dating",
+      "honesty",
+      "emotion"
+    ],
+    "believability": 70,
+    "drama": 10,
+    "risk": 7,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "girlfriend_call_cut_3_phone_hang_ho_gaya",
+    "type": "emotion",
+    "title": "Phone hang ho gaya.",
+    "tags": [
+      "emotion",
+      "tech"
+    ],
+    "believability": 32,
+    "drama": 20,
+    "risk": 35,
+    "proof": 0,
+    "shame": 12
+  },
+  {
+    "id": "girlfriend_call_cut_4_call_back_better_laga",
+    "type": "cause",
+    "title": "Call back better laga.",
+    "tags": [
+      "tech",
+      "drama"
+    ],
+    "believability": 40,
+    "drama": 12,
+    "risk": 34,
+    "proof": 8,
+    "shame": 9
+  },
+  {
+    "id": "sick_leave_party_1_old_story_upload_ho_gayi",
+    "type": "proof",
+    "title": "Old story upload ho gayi.",
     "tags": [
       "office",
       "health",
@@ -618,114 +2351,9 @@
     "shame": 2
   },
   {
-    "id": "hr_goa_work_log",
-    "type": "proof",
-    "title": "Work log attached",
-    "tags": [
-      "office",
-      "document",
-      "calm"
-    ],
-    "believability": 74,
-    "drama": 5,
-    "risk": 6,
-    "proof": 78,
-    "shame": 2
-  },
-  {
-    "id": "hr_founder_permission",
-    "type": "proof",
-    "title": "Learning approval mail",
-    "tags": [
-      "startup",
-      "corporate",
-      "document"
-    ],
-    "believability": 70,
-    "drama": 7,
-    "risk": 8,
-    "proof": 70,
-    "shame": 3
-  },
-  {
-    "id": "hr_timesheet_draft",
-    "type": "proof",
-    "title": "Timesheet draft saved",
-    "tags": [
-      "office",
-      "document",
-      "proof"
-    ],
-    "believability": 76,
-    "drama": 5,
-    "risk": 5,
-    "proof": 82,
-    "shame": 2
-  },
-  {
-    "id": "hr_training_certificate",
-    "type": "proof",
-    "title": "Training certificate",
-    "tags": [
-      "office",
-      "document",
-      "corporate"
-    ],
-    "believability": 78,
-    "drama": 4,
-    "risk": 4,
-    "proof": 84,
-    "shame": 2
-  },
-  {
-    "id": "hr_leave_portal_bug",
-    "type": "cause",
-    "title": "Leave portal bug",
-    "tags": [
-      "office",
-      "tech",
-      "document"
-    ],
-    "believability": 67,
-    "drama": 6,
-    "risk": 9,
-    "proof": 28,
-    "shame": 4
-  },
-  {
-    "id": "hr_cafe_wifi_invoice",
-    "type": "proof",
-    "title": "Cafe Wi-Fi invoice",
-    "tags": [
-      "office",
-      "proof",
-      "document"
-    ],
-    "believability": 70,
-    "drama": 6,
-    "risk": 7,
-    "proof": 70,
-    "shame": 4
-  },
-  {
-    "id": "hr_expense_gst_bill",
-    "type": "proof",
-    "title": "GST bill attached",
-    "tags": [
-      "office",
-      "document",
-      "money"
-    ],
-    "believability": 79,
-    "drama": 4,
-    "risk": 4,
-    "proof": 84,
-    "shame": 2
-  },
-  {
-    "id": "hr_policy_ack",
+    "id": "sick_leave_party_2_friend_ne_tag_kiya",
     "type": "emotion",
-    "title": "Policy acknowledged calmly",
+    "title": "Friend ne tag kiya.",
     "tags": [
       "office",
       "corporate",
@@ -738,9 +2366,52 @@
     "shame": 3
   },
   {
-    "id": "hr_meeting_notes",
+    "id": "sick_leave_party_3_story_previous_night_ki_thi",
+    "type": "cause",
+    "title": "Story previous night ki thi.",
+    "tags": [
+      "money",
+      "drama"
+    ],
+    "believability": 36,
+    "drama": 8,
+    "risk": 42,
+    "proof": 8,
+    "shame": 12
+  },
+  {
+    "id": "sick_leave_party_4_medicine_lene_gaya_tha",
+    "type": "emotion",
+    "title": "Medicine lene gaya tha.",
+    "tags": [
+      "drama",
+      "attitude"
+    ],
+    "believability": 24,
+    "drama": 24,
+    "risk": 46,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "hr_asap_1_remote_work_kar_raha_tha",
     "type": "proof",
-    "title": "Meeting notes attached",
+    "title": "Remote work kar raha tha.",
+    "tags": [
+      "office",
+      "document",
+      "calm"
+    ],
+    "believability": 74,
+    "drama": 5,
+    "risk": 6,
+    "proof": 78,
+    "shame": 2
+  },
+  {
+    "id": "hr_asap_2_status_joke_tha",
+    "type": "proof",
+    "title": "Status joke tha.",
     "tags": [
       "office",
       "document",
@@ -753,327 +2424,9 @@
     "shame": 3
   },
   {
-    "id": "landlord_bank_delay",
-    "type": "cause",
-    "title": "Bank delay message",
-    "tags": [
-      "rent",
-      "money",
-      "date"
-    ],
-    "believability": 68,
-    "drama": 5,
-    "risk": 8,
-    "proof": 20,
-    "shame": 4
-  },
-  {
-    "id": "landlord_payment_ref",
-    "type": "proof",
-    "title": "Payment ref number",
-    "tags": [
-      "rent",
-      "money",
-      "proof"
-    ],
-    "believability": 82,
-    "drama": 4,
-    "risk": 4,
-    "proof": 88,
-    "shame": 2
-  },
-  {
-    "id": "landlord_water_meter",
-    "type": "proof",
-    "title": "Meter photo proof",
-    "tags": [
-      "rent",
-      "home",
-      "proof"
-    ],
-    "believability": 75,
-    "drama": 5,
-    "risk": 5,
-    "proof": 78,
-    "shame": 3
-  },
-  {
-    "id": "landlord_noise_guest",
+    "id": "hr_asap_3_travel_tha_logged_in_tha",
     "type": "emotion",
-    "title": "Guests left early",
-    "tags": [
-      "rent",
-      "home",
-      "respect"
-    ],
-    "believability": 67,
-    "drama": 7,
-    "risk": 8,
-    "proof": 0,
-    "shame": 5
-  },
-  {
-    "id": "landlord_deposit_receipt",
-    "type": "proof",
-    "title": "Deposit receipt",
-    "tags": [
-      "rent",
-      "money",
-      "document"
-    ],
-    "believability": 80,
-    "drama": 4,
-    "risk": 4,
-    "proof": 86,
-    "shame": 2
-  },
-  {
-    "id": "landlord_plumber_token",
-    "type": "proof",
-    "title": "Plumber token photo",
-    "tags": [
-      "rent",
-      "home",
-      "proof"
-    ],
-    "believability": 73,
-    "drama": 6,
-    "risk": 6,
-    "proof": 74,
-    "shame": 3
-  },
-  {
-    "id": "landlord_guest_entry",
-    "type": "proof",
-    "title": "Guest entry register",
-    "tags": [
-      "rent",
-      "home",
-      "document"
-    ],
-    "believability": 72,
-    "drama": 5,
-    "risk": 6,
-    "proof": 76,
-    "shame": 3
-  },
-  {
-    "id": "landlord_upi_limit",
-    "type": "cause",
-    "title": "UPI limit hit",
-    "tags": [
-      "rent",
-      "money",
-      "tech"
-    ],
-    "believability": 66,
-    "drama": 5,
-    "risk": 10,
-    "proof": 18,
-    "shame": 5
-  },
-  {
-    "id": "landlord_society_notice",
-    "type": "proof",
-    "title": "Society notice photo",
-    "tags": [
-      "rent",
-      "document",
-      "proof"
-    ],
-    "believability": 74,
-    "drama": 5,
-    "risk": 6,
-    "proof": 76,
-    "shame": 3
-  },
-  {
-    "id": "landlord_polite_extension",
-    "type": "emotion",
-    "title": "Two days, pakka",
-    "tags": [
-      "rent",
-      "money",
-      "respect"
-    ],
-    "believability": 66,
-    "drama": 6,
-    "risk": 9,
-    "proof": 0,
-    "shame": 5
-  },
-  {
-    "id": "weak_alarm_failed",
-    "type": "cause",
-    "title": "Alarm betrayed me",
-    "tags": [
-      "late",
-      "home"
-    ],
-    "believability": 38,
-    "drama": 10,
-    "risk": 24,
-    "proof": 0,
-    "shame": 8
-  },
-  {
-    "id": "weak_cat_keyboard",
-    "type": "cause",
-    "title": "Cat typed nonsense",
-    "tags": [
-      "tech",
-      "blame"
-    ],
-    "believability": 24,
-    "drama": 28,
-    "risk": 50,
-    "proof": 0,
-    "shame": 16
-  },
-  {
-    "id": "weak_cosmic_mercury",
-    "type": "cause",
-    "title": "Mercury retrograde",
-    "tags": [
-      "philosophy",
-      "drama"
-    ],
-    "believability": 22,
-    "drama": 35,
-    "risk": 52,
-    "proof": 0,
-    "shame": 18
-  },
-  {
-    "id": "weak_intern_again",
-    "type": "cause",
-    "title": "Intern again, obviously",
-    "tags": [
-      "office",
-      "blame"
-    ],
-    "believability": 28,
-    "drama": 24,
-    "risk": 48,
-    "proof": 0,
-    "shame": 14
-  },
-  {
-    "id": "weak_phone_in_fridge",
-    "type": "cause",
-    "title": "Phone fridge mein tha",
-    "tags": [
-      "home",
-      "tech"
-    ],
-    "believability": 30,
-    "drama": 20,
-    "risk": 42,
-    "proof": 4,
-    "shame": 15
-  },
-  {
-    "id": "weak_auto_correct",
-    "type": "cause",
-    "title": "Autocorrect ruined life",
-    "tags": [
-      "tech",
-      "drama"
-    ],
-    "believability": 34,
-    "drama": 18,
-    "risk": 34,
-    "proof": 0,
-    "shame": 12
-  },
-  {
-    "id": "weak_neighbor_wifi",
-    "type": "cause",
-    "title": "Neighbor Wi-Fi jealous",
-    "tags": [
-      "home",
-      "tech"
-    ],
-    "believability": 36,
-    "drama": 16,
-    "risk": 32,
-    "proof": 0,
-    "shame": 11
-  },
-  {
-    "id": "weak_cloud_angry",
-    "type": "cause",
-    "title": "Cloud was angry",
-    "tags": [
-      "tech",
-      "philosophy"
-    ],
-    "believability": 24,
-    "drama": 24,
-    "risk": 46,
-    "proof": 0,
-    "shame": 16
-  },
-  {
-    "id": "weak_traffic_spiritual",
-    "type": "cause",
-    "title": "Traffic felt spiritual",
-    "tags": [
-      "travel",
-      "philosophy"
-    ],
-    "believability": 30,
-    "drama": 22,
-    "risk": 40,
-    "proof": 0,
-    "shame": 13
-  },
-  {
-    "id": "weak_meeting_dream",
-    "type": "cause",
-    "title": "Meeting happened in dream",
-    "tags": [
-      "office",
-      "drama"
-    ],
-    "believability": 20,
-    "drama": 30,
-    "risk": 55,
-    "proof": 0,
-    "shame": 18
-  },
-  {
-    "id": "weak_crying_wifi",
-    "type": "emotion",
-    "title": "Wi-Fi made me emotional",
-    "tags": [
-      "emotion",
-      "tech"
-    ],
-    "believability": 32,
-    "drama": 28,
-    "risk": 34,
-    "proof": 0,
-    "shame": 16
-  },
-  {
-    "id": "weak_deep_thinking",
-    "type": "emotion",
-    "title": "I was thinking deeply",
-    "tags": [
-      "philosophy",
-      "calm"
-    ],
-    "believability": 36,
-    "drama": 14,
-    "risk": 28,
-    "proof": 0,
-    "shame": 10
-  },
-  {
-    "id": "weak_vibes_wrong",
-    "type": "emotion",
-    "title": "Vibes were incorrect",
+    "title": "Travel tha, logged in tha.",
     "tags": [
       "drama",
       "attitude"
@@ -1085,107 +2438,9 @@
     "shame": 16
   },
   {
-    "id": "weak_silence_powerful",
-    "type": "emotion",
-    "title": "Silence is powerful",
-    "tags": [
-      "philosophy",
-      "attitude"
-    ],
-    "believability": 28,
-    "drama": 18,
-    "risk": 38,
-    "proof": 0,
-    "shame": 14
-  },
-  {
-    "id": "weak_too_honest",
-    "type": "emotion",
-    "title": "Too honest to reply",
-    "tags": [
-      "honesty",
-      "attitude"
-    ],
-    "believability": 34,
-    "drama": 16,
-    "risk": 32,
-    "proof": 0,
-    "shame": 12
-  },
-  {
-    "id": "weak_universe_testing",
-    "type": "emotion",
-    "title": "Universe was testing me",
-    "tags": [
-      "emotion",
-      "philosophy"
-    ],
-    "believability": 26,
-    "drama": 30,
-    "risk": 48,
-    "proof": 0,
-    "shame": 17
-  },
-  {
-    "id": "weak_main_character",
-    "type": "emotion",
-    "title": "Main character moment",
-    "tags": [
-      "drama",
-      "attitude"
-    ],
-    "believability": 24,
-    "drama": 24,
-    "risk": 46,
-    "proof": 0,
-    "shame": 16
-  },
-  {
-    "id": "weak_manifesting_success",
-    "type": "emotion",
-    "title": "Manifesting completion",
-    "tags": [
-      "startup",
-      "philosophy"
-    ],
-    "believability": 30,
-    "drama": 20,
-    "risk": 38,
-    "proof": 0,
-    "shame": 14
-  },
-  {
-    "id": "weak_respectfully_sleeping",
-    "type": "emotion",
-    "title": "Respectfully sleeping",
-    "tags": [
-      "respect",
-      "home"
-    ],
-    "believability": 38,
-    "drama": 18,
-    "risk": 30,
-    "proof": 0,
-    "shame": 10
-  },
-  {
-    "id": "weak_mood_buffering",
-    "type": "emotion",
-    "title": "Mood was buffering",
-    "tags": [
-      "emotion",
-      "tech"
-    ],
-    "believability": 32,
-    "drama": 20,
-    "risk": 35,
-    "proof": 0,
-    "shame": 12
-  },
-  {
-    "id": "fake_screenshot_crop",
+    "id": "hr_asap_4_old_location_pick_hui",
     "type": "cause",
-    "title": "Screenshot cropped itself",
+    "title": "Old location pick hui.",
     "tags": [
       "tech",
       "risky"
@@ -1197,9 +2452,53 @@
     "shame": 10
   },
   {
-    "id": "fake_pdf_final_final",
+    "id": "hr_startup_fire_1_recording_lunch_break_mein_thi",
+    "type": "proof",
+    "title": "Recording lunch break mein thi.",
+    "tags": [
+      "startup",
+      "corporate",
+      "document"
+    ],
+    "believability": 70,
+    "drama": 7,
+    "risk": 8,
+    "proof": 70,
+    "shame": 3
+  },
+  {
+    "id": "hr_startup_fire_2_approved_discussion_tha",
+    "type": "emotion",
+    "title": "Approved discussion tha.",
+    "tags": [
+      "office",
+      "corporate",
+      "calm"
+    ],
+    "believability": 71,
+    "drama": 4,
+    "risk": 5,
+    "proof": 0,
+    "shame": 3
+  },
+  {
+    "id": "hr_startup_fire_3_calendar_block_tha",
+    "type": "emotion",
+    "title": "Calendar block tha.",
+    "tags": [
+      "startup",
+      "philosophy"
+    ],
+    "believability": 30,
+    "drama": 20,
+    "risk": 38,
+    "proof": 0,
+    "shame": 14
+  },
+  {
+    "id": "hr_startup_fire_4_old_commitment_tha",
     "type": "cause",
-    "title": "PDF acted official",
+    "title": "Old commitment tha.",
     "tags": [
       "document",
       "risky"
@@ -1211,37 +2510,111 @@
     "shame": 9
   },
   {
-    "id": "fake_voice_static",
-    "type": "cause",
-    "title": "Mic recorded static",
+    "id": "hr_timesheet_1_draft_save_blank_submit_hua",
+    "type": "proof",
+    "title": "Draft save, blank submit hua.",
     "tags": [
-      "tech",
-      "drama"
+      "office",
+      "document",
+      "proof"
     ],
-    "believability": 40,
-    "drama": 12,
-    "risk": 34,
-    "proof": 8,
-    "shame": 9
+    "believability": 76,
+    "drama": 5,
+    "risk": 5,
+    "proof": 82,
+    "shame": 2
   },
   {
-    "id": "fake_old_receipt",
-    "type": "cause",
-    "title": "Receipt time-travelled",
+    "id": "hr_timesheet_2_jira_hours_logged_hain",
+    "type": "proof",
+    "title": "Jira hours logged hain.",
     "tags": [
-      "money",
-      "drama"
+      "office",
+      "document",
+      "accountability"
+    ],
+    "believability": 73,
+    "drama": 4,
+    "risk": 6,
+    "proof": 74,
+    "shame": 3
+  },
+  {
+    "id": "hr_timesheet_3_template_load_nahi_hua",
+    "type": "emotion",
+    "title": "Template load nahi hua.",
+    "tags": [
+      "document",
+      "emotion"
+    ],
+    "believability": 44,
+    "drama": 5,
+    "risk": 30,
+    "proof": 0,
+    "shame": 8
+  },
+  {
+    "id": "hr_timesheet_4_placeholder_submit_ho_gaya",
+    "type": "emotion",
+    "title": "Placeholder submit ho gaya.",
+    "tags": [
+      "philosophy",
+      "calm"
     ],
     "believability": 36,
-    "drama": 8,
-    "risk": 42,
-    "proof": 8,
-    "shame": 12
+    "drama": 14,
+    "risk": 28,
+    "proof": 0,
+    "shame": 10
   },
   {
-    "id": "fake_loading_gif",
+    "id": "hr_policy_training_1_client_escalation_overlap_tha",
+    "type": "proof",
+    "title": "Client escalation overlap tha.",
+    "tags": [
+      "office",
+      "document",
+      "corporate"
+    ],
+    "believability": 78,
+    "drama": 4,
+    "risk": 4,
+    "proof": 84,
+    "shame": 2
+  },
+  {
+    "id": "hr_policy_training_2_invite_calendar_mein_nahi_tha",
     "type": "emotion",
-    "title": "Loading emotionally",
+    "title": "Invite calendar mein nahi tha.",
+    "tags": [
+      "office",
+      "corporate",
+      "calm"
+    ],
+    "believability": 71,
+    "drama": 4,
+    "risk": 5,
+    "proof": 0,
+    "shame": 3
+  },
+  {
+    "id": "hr_policy_training_3_recording_dekhni_thi",
+    "type": "emotion",
+    "title": "Recording dekhni thi.",
+    "tags": [
+      "respect",
+      "home"
+    ],
+    "believability": 38,
+    "drama": 18,
+    "risk": 30,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "hr_policy_training_4_login_issue_tha",
+    "type": "emotion",
+    "title": "Login issue tha.",
     "tags": [
       "tech",
       "emotion",
@@ -1254,37 +2627,39 @@
     "shame": 13
   },
   {
-    "id": "fake_blurry_photo",
-    "type": "emotion",
-    "title": "Photo felt shy",
+    "id": "hr_leave_balance_1_comp_off_adjust_nahi_hua",
+    "type": "cause",
+    "title": "Comp-off adjust nahi hua.",
     "tags": [
-      "emotion",
-      "risky"
+      "office",
+      "tech",
+      "document"
     ],
-    "believability": 38,
-    "drama": 8,
-    "risk": 36,
-    "proof": 0,
-    "shame": 10
+    "believability": 67,
+    "drama": 6,
+    "risk": 9,
+    "proof": 28,
+    "shame": 4
   },
   {
-    "id": "fake_email_draft",
-    "type": "emotion",
-    "title": "Draft needed courage",
+    "id": "hr_leave_balance_2_half_day_full_count_hua",
+    "type": "proof",
+    "title": "Half-day full count hua.",
     "tags": [
+      "office",
       "document",
-      "emotion"
+      "proof"
     ],
-    "believability": 44,
+    "believability": 76,
     "drama": 5,
-    "risk": 30,
-    "proof": 0,
-    "shame": 8
+    "risk": 5,
+    "proof": 82,
+    "shame": 2
   },
   {
-    "id": "fake_calendar_1970",
+    "id": "hr_leave_balance_3_old_correction_pending_hai",
     "type": "emotion",
-    "title": "Calendar time-travelled",
+    "title": "Old correction pending hai.",
     "tags": [
       "calendar",
       "emotion",
@@ -1297,9 +2672,111 @@
     "shame": 15
   },
   {
-    "id": "fake_bank_pending",
+    "id": "hr_leave_balance_4_payroll_sync_delay_hai",
+    "type": "cause",
+    "title": "Payroll sync delay hai.",
+    "tags": [
+      "philosophy",
+      "drama"
+    ],
+    "believability": 22,
+    "drama": 35,
+    "risk": 52,
+    "proof": 0,
+    "shame": 18
+  },
+  {
+    "id": "hr_work_from_cafe_1_cafe_wi_fi_se_work_kiya",
+    "type": "proof",
+    "title": "Cafe Wi-Fi se work kiya.",
+    "tags": [
+      "office",
+      "proof",
+      "document"
+    ],
+    "believability": 70,
+    "drama": 6,
+    "risk": 7,
+    "proof": 70,
+    "shame": 4
+  },
+  {
+    "id": "hr_work_from_cafe_2_quiet_place_chahiye_tha",
+    "type": "proof",
+    "title": "Quiet place chahiye tha.",
+    "tags": [
+      "office",
+      "document",
+      "calm"
+    ],
+    "believability": 74,
+    "drama": 5,
+    "risk": 6,
+    "proof": 78,
+    "shame": 2
+  },
+  {
+    "id": "hr_work_from_cafe_3_power_cut_tha",
+    "type": "cause",
+    "title": "Power cut tha.",
+    "tags": [
+      "tech",
+      "blame"
+    ],
+    "believability": 24,
+    "drama": 28,
+    "risk": 50,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "hr_work_from_cafe_4_lunch_bill_tha",
     "type": "emotion",
-    "title": "Bank believed slowly",
+    "title": "Lunch bill tha.",
+    "tags": [
+      "drama",
+      "attitude"
+    ],
+    "believability": 24,
+    "drama": 26,
+    "risk": 44,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "hr_expense_bill_1_duplicate_bill_mangaya_hai",
+    "type": "proof",
+    "title": "Duplicate bill mangaya hai.",
+    "tags": [
+      "office",
+      "document",
+      "money"
+    ],
+    "believability": 79,
+    "drama": 4,
+    "risk": 4,
+    "proof": 84,
+    "shame": 2
+  },
+  {
+    "id": "hr_expense_bill_2_receipt_spam_mein_gayi",
+    "type": "proof",
+    "title": "Receipt spam mein gayi.",
+    "tags": [
+      "office",
+      "proof",
+      "document"
+    ],
+    "believability": 70,
+    "drama": 6,
+    "risk": 7,
+    "proof": 70,
+    "shame": 4
+  },
+  {
+    "id": "hr_expense_bill_3_physical_bill_bag_mein_hai",
+    "type": "emotion",
+    "title": "Physical bill bag mein hai.",
     "tags": [
       "money",
       "emotion"
@@ -1311,17 +2788,713 @@
     "shame": 9
   },
   {
-    "id": "fake_screenshot_low_battery",
-    "type": "emotion",
-    "title": "Battery got dramatic",
+    "id": "hr_expense_bill_4_attachment_miss_ho_gaya",
+    "type": "cause",
+    "title": "Attachment miss ho gaya.",
     "tags": [
       "tech",
+      "drama"
+    ],
+    "believability": 34,
+    "drama": 18,
+    "risk": 34,
+    "proof": 0,
+    "shame": 12
+  },
+  {
+    "id": "hr_policy_ack_1_button_click_miss_hua",
+    "type": "emotion",
+    "title": "Button click miss hua.",
+    "tags": [
+      "office",
+      "corporate",
+      "calm"
+    ],
+    "believability": 71,
+    "drama": 4,
+    "risk": 5,
+    "proof": 0,
+    "shame": 3
+  },
+  {
+    "id": "hr_policy_ack_2_portal_login_issue_tha",
+    "type": "proof",
+    "title": "Portal login issue tha.",
+    "tags": [
+      "office",
+      "document",
+      "corporate"
+    ],
+    "believability": 78,
+    "drama": 4,
+    "risk": 4,
+    "proof": 84,
+    "shame": 2
+  },
+  {
+    "id": "hr_policy_ack_3_policy_review_kar_raha_tha",
+    "type": "emotion",
+    "title": "Policy review kar raha tha.",
+    "tags": [
+      "philosophy",
+      "attitude"
+    ],
+    "believability": 28,
+    "drama": 18,
+    "risk": 38,
+    "proof": 0,
+    "shame": 14
+  },
+  {
+    "id": "hr_policy_ack_4_reminder_spam_mein_tha",
+    "type": "emotion",
+    "title": "Reminder spam mein tha.",
+    "tags": [
+      "document",
       "emotion"
     ],
-    "believability": 46,
+    "believability": 44,
     "drama": 5,
-    "risk": 28,
+    "risk": 30,
     "proof": 0,
     "shame": 8
+  },
+  {
+    "id": "startup_pitch_numbers_1_deck_latest_forecast_tha",
+    "type": "proof",
+    "title": "Deck latest forecast tha.",
+    "tags": [
+      "office",
+      "document",
+      "accountability"
+    ],
+    "believability": 73,
+    "drama": 4,
+    "risk": 6,
+    "proof": 74,
+    "shame": 3
+  },
+  {
+    "id": "startup_pitch_numbers_2_rounding_difference_tha",
+    "type": "proof",
+    "title": "Rounding difference tha.",
+    "tags": [
+      "startup",
+      "corporate",
+      "document"
+    ],
+    "believability": 70,
+    "drama": 7,
+    "risk": 8,
+    "proof": 70,
+    "shame": 3
+  },
+  {
+    "id": "startup_pitch_numbers_3_sheet_refresh_nahi_hui",
+    "type": "cause",
+    "title": "Sheet refresh nahi hui.",
+    "tags": [
+      "document",
+      "risky"
+    ],
+    "believability": 42,
+    "drama": 8,
+    "risk": 36,
+    "proof": 10,
+    "shame": 9
+  },
+  {
+    "id": "startup_pitch_numbers_4_finance_confirmation_pending_tha",
+    "type": "cause",
+    "title": "Finance confirmation pending tha.",
+    "tags": [
+      "tech",
+      "blame"
+    ],
+    "believability": 24,
+    "drama": 28,
+    "risk": 50,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "rent_late_1_salary_credit_delay_hua",
+    "type": "cause",
+    "title": "Salary credit delay hua.",
+    "tags": [
+      "rent",
+      "money",
+      "date"
+    ],
+    "believability": 68,
+    "drama": 5,
+    "risk": 8,
+    "proof": 20,
+    "shame": 4
+  },
+  {
+    "id": "rent_late_2_bank_transfer_fail_hua",
+    "type": "emotion",
+    "title": "Bank transfer fail hua.",
+    "tags": [
+      "rent",
+      "money",
+      "respect"
+    ],
+    "believability": 66,
+    "drama": 6,
+    "risk": 9,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "rent_late_3_upi_limit_hit_ho_gayi",
+    "type": "emotion",
+    "title": "UPI limit hit ho gayi.",
+    "tags": [
+      "philosophy",
+      "calm"
+    ],
+    "believability": 36,
+    "drama": 14,
+    "risk": 28,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "rent_late_4_emergency_expense_aa_gaya",
+    "type": "emotion",
+    "title": "Emergency expense aa gaya.",
+    "tags": [
+      "money",
+      "emotion"
+    ],
+    "believability": 42,
+    "drama": 5,
+    "risk": 32,
+    "proof": 0,
+    "shame": 9
+  },
+  {
+    "id": "rent_transaction_1_payment_pending_dikha_raha_hai",
+    "type": "proof",
+    "title": "Payment pending dikha raha hai.",
+    "tags": [
+      "rent",
+      "money",
+      "proof"
+    ],
+    "believability": 82,
+    "drama": 4,
+    "risk": 4,
+    "proof": 88,
+    "shame": 2
+  },
+  {
+    "id": "rent_transaction_2_screenshot_old_phone_mein_hai",
+    "type": "cause",
+    "title": "Screenshot old phone mein hai.",
+    "tags": [
+      "rent",
+      "money",
+      "date"
+    ],
+    "believability": 68,
+    "drama": 5,
+    "risk": 8,
+    "proof": 20,
+    "shame": 4
+  },
+  {
+    "id": "rent_transaction_3_transaction_pending_hai",
+    "type": "emotion",
+    "title": "Transaction pending hai.",
+    "tags": [
+      "money",
+      "emotion"
+    ],
+    "believability": 42,
+    "drama": 5,
+    "risk": 32,
+    "proof": 0,
+    "shame": 9
+  },
+  {
+    "id": "rent_transaction_4_receipt_download_nahi_hui",
+    "type": "cause",
+    "title": "Receipt download nahi hui.",
+    "tags": [
+      "tech",
+      "risky"
+    ],
+    "believability": 38,
+    "drama": 6,
+    "risk": 38,
+    "proof": 8,
+    "shame": 10
+  },
+  {
+    "id": "landlord_water_bill_1_flush_tank_leak_tha",
+    "type": "proof",
+    "title": "Flush tank leak tha.",
+    "tags": [
+      "rent",
+      "home",
+      "proof"
+    ],
+    "believability": 75,
+    "drama": 5,
+    "risk": 5,
+    "proof": 78,
+    "shame": 3
+  },
+  {
+    "id": "landlord_water_bill_2_meter_estimate_adjust_hua",
+    "type": "proof",
+    "title": "Meter estimate adjust hua.",
+    "tags": [
+      "rent",
+      "document",
+      "proof"
+    ],
+    "believability": 74,
+    "drama": 5,
+    "risk": 6,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "landlord_water_bill_3_guest_stay_tha",
+    "type": "cause",
+    "title": "Guest stay tha.",
+    "tags": [
+      "philosophy",
+      "drama"
+    ],
+    "believability": 22,
+    "drama": 35,
+    "risk": 52,
+    "proof": 0,
+    "shame": 18
+  },
+  {
+    "id": "landlord_water_bill_4_previous_pending_add_hua",
+    "type": "emotion",
+    "title": "Previous pending add hua.",
+    "tags": [
+      "emotion",
+      "risky"
+    ],
+    "believability": 38,
+    "drama": 8,
+    "risk": 36,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "landlord_party_noise_1_furniture_shift_kar_raha_tha",
+    "type": "emotion",
+    "title": "Furniture shift kar raha tha.",
+    "tags": [
+      "rent",
+      "home",
+      "respect"
+    ],
+    "believability": 67,
+    "drama": 7,
+    "risk": 8,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "landlord_party_noise_2_repair_wale_late_aaye",
+    "type": "proof",
+    "title": "Repair wale late aaye.",
+    "tags": [
+      "rent",
+      "home",
+      "document"
+    ],
+    "believability": 72,
+    "drama": 5,
+    "risk": 6,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "landlord_party_noise_3_guest_luggage_move_kiya",
+    "type": "emotion",
+    "title": "Guest luggage move kiya.",
+    "tags": [
+      "drama",
+      "attitude"
+    ],
+    "believability": 24,
+    "drama": 24,
+    "risk": 46,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "landlord_party_noise_4_tv_volume_high_tha",
+    "type": "cause",
+    "title": "TV volume high tha.",
+    "tags": [
+      "tech",
+      "drama"
+    ],
+    "believability": 40,
+    "drama": 12,
+    "risk": 34,
+    "proof": 8,
+    "shame": 9
+  },
+  {
+    "id": "landlord_deposit_1_bank_mail_mein_hai",
+    "type": "proof",
+    "title": "Bank mail mein hai.",
+    "tags": [
+      "rent",
+      "money",
+      "document"
+    ],
+    "believability": 80,
+    "drama": 4,
+    "risk": 4,
+    "proof": 86,
+    "shame": 2
+  },
+  {
+    "id": "landlord_deposit_2_whatsapp_chat_mein_hai",
+    "type": "proof",
+    "title": "WhatsApp chat mein hai.",
+    "tags": [
+      "rent",
+      "money",
+      "proof"
+    ],
+    "believability": 82,
+    "drama": 4,
+    "risk": 4,
+    "proof": 88,
+    "shame": 2
+  },
+  {
+    "id": "landlord_deposit_3_drive_mein_pdf_hai",
+    "type": "cause",
+    "title": "Drive mein PDF hai.",
+    "tags": [
+      "money",
+      "drama"
+    ],
+    "believability": 36,
+    "drama": 8,
+    "risk": 42,
+    "proof": 8,
+    "shame": 12
+  },
+  {
+    "id": "landlord_deposit_4_reference_number_hai",
+    "type": "cause",
+    "title": "Reference number hai.",
+    "tags": [
+      "tech",
+      "philosophy"
+    ],
+    "believability": 24,
+    "drama": 24,
+    "risk": 46,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "landlord_broken_tap_1_initially_minor_leak_laga",
+    "type": "proof",
+    "title": "Initially minor leak laga.",
+    "tags": [
+      "rent",
+      "home",
+      "proof"
+    ],
+    "believability": 73,
+    "drama": 6,
+    "risk": 6,
+    "proof": 74,
+    "shame": 3
+  },
+  {
+    "id": "landlord_broken_tap_2_plumber_ko_call_kiya",
+    "type": "proof",
+    "title": "Plumber ko call kiya.",
+    "tags": [
+      "rent",
+      "home",
+      "proof"
+    ],
+    "believability": 75,
+    "drama": 5,
+    "risk": 5,
+    "proof": 78,
+    "shame": 3
+  },
+  {
+    "id": "landlord_broken_tap_3_message_send_miss_hua",
+    "type": "cause",
+    "title": "Message send miss hua.",
+    "tags": [
+      "home",
+      "tech"
+    ],
+    "believability": 36,
+    "drama": 16,
+    "risk": 32,
+    "proof": 0,
+    "shame": 11
+  },
+  {
+    "id": "landlord_broken_tap_4_roommate_ne_bola_inform_kiya",
+    "type": "emotion",
+    "title": "Roommate ne bola inform kiya.",
+    "tags": [
+      "emotion",
+      "risky"
+    ],
+    "believability": 38,
+    "drama": 8,
+    "risk": 36,
+    "proof": 0,
+    "shame": 10
+  },
+  {
+    "id": "landlord_guest_1_emergency_guest_tha",
+    "type": "proof",
+    "title": "Emergency guest tha.",
+    "tags": [
+      "rent",
+      "home",
+      "document"
+    ],
+    "believability": 72,
+    "drama": 5,
+    "risk": 6,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "landlord_guest_2_family_member_tha",
+    "type": "emotion",
+    "title": "Family member tha.",
+    "tags": [
+      "rent",
+      "home",
+      "respect"
+    ],
+    "believability": 67,
+    "drama": 7,
+    "risk": 8,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "landlord_guest_3_permission_message_miss_hua",
+    "type": "cause",
+    "title": "Permission message miss hua.",
+    "tags": [
+      "home",
+      "tech"
+    ],
+    "believability": 30,
+    "drama": 20,
+    "risk": 42,
+    "proof": 4,
+    "shame": 15
+  },
+  {
+    "id": "landlord_guest_4_stay_unexpectedly_extend_hua",
+    "type": "emotion",
+    "title": "Stay unexpectedly extend hua.",
+    "tags": [
+      "document",
+      "emotion"
+    ],
+    "believability": 44,
+    "drama": 5,
+    "risk": 30,
+    "proof": 0,
+    "shame": 8
+  },
+  {
+    "id": "landlord_upi_limit_1_failed_screenshot_bhej_raha_hoon",
+    "type": "cause",
+    "title": "Failed screenshot bhej raha hoon.",
+    "tags": [
+      "rent",
+      "money",
+      "tech"
+    ],
+    "believability": 66,
+    "drama": 5,
+    "risk": 10,
+    "proof": 18,
+    "shame": 5
+  },
+  {
+    "id": "landlord_upi_limit_2_bank_sms_forward_karta_hoon",
+    "type": "proof",
+    "title": "Bank SMS forward karta hoon.",
+    "tags": [
+      "rent",
+      "money",
+      "proof"
+    ],
+    "believability": 82,
+    "drama": 4,
+    "risk": 4,
+    "proof": 88,
+    "shame": 2
+  },
+  {
+    "id": "landlord_upi_limit_3_pending_se_failed_hua",
+    "type": "emotion",
+    "title": "Pending se failed hua.",
+    "tags": [
+      "money",
+      "emotion"
+    ],
+    "believability": 42,
+    "drama": 5,
+    "risk": 32,
+    "proof": 0,
+    "shame": 9
+  },
+  {
+    "id": "landlord_upi_limit_4_app_history_refresh_nahi_hui",
+    "type": "cause",
+    "title": "App history refresh nahi hui.",
+    "tags": [
+      "tech",
+      "drama"
+    ],
+    "believability": 34,
+    "drama": 18,
+    "risk": 34,
+    "proof": 0,
+    "shame": 12
+  },
+  {
+    "id": "landlord_society_notice_1_wrong_flat_number_tag_hua",
+    "type": "proof",
+    "title": "Wrong flat number tag hua.",
+    "tags": [
+      "rent",
+      "document",
+      "proof"
+    ],
+    "believability": 74,
+    "drama": 5,
+    "risk": 6,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "landlord_society_notice_2_delivery_wrong_gate_se_gayi",
+    "type": "proof",
+    "title": "Delivery wrong gate se gayi.",
+    "tags": [
+      "rent",
+      "home",
+      "document"
+    ],
+    "believability": 72,
+    "drama": 5,
+    "risk": 6,
+    "proof": 76,
+    "shame": 3
+  },
+  {
+    "id": "landlord_society_notice_3_guard_ne_old_entry_repeat_ki",
+    "type": "cause",
+    "title": "Guard ne old entry repeat ki.",
+    "tags": [
+      "document",
+      "risky"
+    ],
+    "believability": 42,
+    "drama": 8,
+    "risk": 36,
+    "proof": 10,
+    "shame": 9
+  },
+  {
+    "id": "landlord_society_notice_4_society_office_clarify_kar_raha_hoon",
+    "type": "emotion",
+    "title": "Society office clarify kar raha hoon.",
+    "tags": [
+      "drama",
+      "attitude"
+    ],
+    "believability": 24,
+    "drama": 26,
+    "risk": 44,
+    "proof": 0,
+    "shame": 16
+  },
+  {
+    "id": "landlord_extension_1_salary_cycle_mismatch_hai",
+    "type": "emotion",
+    "title": "Salary cycle mismatch hai.",
+    "tags": [
+      "rent",
+      "money",
+      "respect"
+    ],
+    "believability": 66,
+    "drama": 6,
+    "risk": 9,
+    "proof": 0,
+    "shame": 5
+  },
+  {
+    "id": "landlord_extension_2_payment_delay_ho_jaati_hai",
+    "type": "cause",
+    "title": "Payment delay ho jaati hai.",
+    "tags": [
+      "rent",
+      "money",
+      "date"
+    ],
+    "believability": 68,
+    "drama": 5,
+    "risk": 8,
+    "proof": 20,
+    "shame": 4
+  },
+  {
+    "id": "landlord_extension_3_auto_transfer_date_wrong_hai",
+    "type": "emotion",
+    "title": "Auto-transfer date wrong hai.",
+    "tags": [
+      "emotion",
+      "philosophy"
+    ],
+    "believability": 26,
+    "drama": 30,
+    "risk": 48,
+    "proof": 0,
+    "shame": 17
+  },
+  {
+    "id": "landlord_extension_4_next_month_se_regular_kar_dunga",
+    "type": "cause",
+    "title": "Next month se regular kar dunga.",
+    "tags": [
+      "tech",
+      "blame"
+    ],
+    "believability": 24,
+    "drama": 28,
+    "risk": 50,
+    "proof": 0,
+    "shame": 16
   }
 ]

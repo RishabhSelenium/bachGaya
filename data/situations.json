@@ -13,12 +13,12 @@
     ],
     "failLine": "Boss ne live screen share laga diya.",
     "optionIds": [
-      "boss_deck_recovered",
-      "boss_version_history",
-      "weak_meeting_dream",
-      "fake_pdf_final_final"
+      "office_blank_deck_1_final_deck_local_mein_reh_gaya",
+      "office_blank_deck_2_old_file_open_ho_gayi",
+      "office_blank_deck_3_pdf_backup_ready_hai",
+      "office_blank_deck_4_template_galti_se_khul_gaya"
     ],
-    "correctAnswerId": "boss_deck_recovered"
+    "correctAnswerId": "office_blank_deck_1_final_deck_local_mein_reh_gaya"
   },
   {
     "id": "boss_missing_status",
@@ -34,12 +34,12 @@
     ],
     "failLine": "Boss ne status sheet public kar di.",
     "optionIds": [
-      "boss_status_thread",
-      "boss_sprint_blocker",
-      "weak_deep_thinking",
-      "weak_intern_again"
+      "boss_missing_status_1_update_thread_mein_daal_diya",
+      "boss_missing_status_2_blocker_clear_nahi_tha",
+      "boss_missing_status_3_draft_submit_karna_miss_hua",
+      "boss_missing_status_4_call_mein_update_de_diya"
     ],
-    "correctAnswerId": "boss_status_thread"
+    "correctAnswerId": "boss_missing_status_1_update_thread_mein_daal_diya"
   },
   {
     "id": "boss_camera_off",
@@ -55,12 +55,12 @@
     ],
     "failLine": "Boss ne quick sync bhej diya.",
     "optionIds": [
-      "boss_camera_bandwidth",
-      "boss_status_thread",
-      "weak_crying_wifi",
-      "fake_loading_gif"
+      "boss_camera_off_1_video_on_karte_hi_call_freeze",
+      "boss_camera_off_2_laptop_battery_low_thi",
+      "boss_camera_off_3_background_mein_repair_tha",
+      "boss_camera_off_4_camera_permission_issue_tha"
     ],
-    "correctAnswerId": "boss_camera_bandwidth"
+    "correctAnswerId": "boss_camera_off_1_video_on_karte_hi_call_freeze"
   },
   {
     "id": "boss_client_deck_old",
@@ -76,12 +76,12 @@
     ],
     "failLine": "Client ne version history khol di.",
     "optionIds": [
-      "boss_version_history",
-      "boss_deck_recovered",
-      "fake_pdf_final_final",
-      "weak_auto_correct"
+      "boss_client_deck_old_1_same_file_name_se_confusion",
+      "boss_client_deck_old_2_old_attachment_send_ho_gaya",
+      "boss_client_deck_old_3_drive_sync_late_hua",
+      "boss_client_deck_old_4_old_thread_reply_ho_gaya"
     ],
-    "correctAnswerId": "boss_version_history"
+    "correctAnswerId": "boss_client_deck_old_1_same_file_name_se_confusion"
   },
   {
     "id": "boss_lunch_overrun",
@@ -97,12 +97,12 @@
     ],
     "failLine": "Boss ne cafeteria CCTV mention kar diya.",
     "optionIds": [
-      "boss_lunch_client_call",
-      "boss_client_timezone",
-      "weak_traffic_spiritual",
-      "weak_alarm_failed"
+      "boss_lunch_overrun_1_client_callback_aa_gaya",
+      "boss_lunch_overrun_2_cafeteria_network_gaya",
+      "boss_lunch_overrun_3_urgent_personal_call_thi",
+      "boss_lunch_overrun_4_meeting_time_confuse_hua"
     ],
-    "correctAnswerId": "boss_lunch_client_call"
+    "correctAnswerId": "boss_lunch_overrun_1_client_callback_aa_gaya"
   },
   {
     "id": "boss_file_missing",
@@ -118,12 +118,12 @@
     ],
     "failLine": "Boss ne access logs nikal liye.",
     "optionIds": [
-      "boss_shared_drive_sync",
-      "boss_version_history",
-      "fake_email_draft",
-      "weak_cloud_angry"
+      "boss_file_missing_1_file_local_mein_save_ho_gayi",
+      "boss_file_missing_2_upload_fail_ho_gaya",
+      "boss_file_missing_3_wrong_folder_mein_chali_gayi",
+      "boss_file_missing_4_file_rename_ho_gayi"
     ],
-    "correctAnswerId": "boss_shared_drive_sync"
+    "correctAnswerId": "boss_file_missing_1_file_local_mein_save_ho_gayi"
   },
   {
     "id": "boss_sprint_delay",
@@ -139,12 +139,12 @@
     ],
     "failLine": "Boss ne Jira ko courtroom bana diya.",
     "optionIds": [
-      "boss_sprint_blocker",
-      "boss_status_thread",
-      "weak_manifesting_success",
-      "weak_meeting_dream"
+      "boss_sprint_delay_1_dependency_clear_nahi_thi",
+      "boss_sprint_delay_2_requirement_change_ho_gaya",
+      "boss_sprint_delay_3_testing_issue_mila",
+      "boss_sprint_delay_4_task_expected_se_bada_tha"
     ],
-    "correctAnswerId": "boss_sprint_blocker"
+    "correctAnswerId": "boss_sprint_delay_1_dependency_clear_nahi_thi"
   },
   {
     "id": "boss_working_late",
@@ -160,12 +160,12 @@
     ],
     "failLine": "Boss ne activity graph zoom kar diya.",
     "optionIds": [
-      "boss_late_build_logs",
-      "boss_shared_drive_sync",
-      "weak_mood_buffering",
-      "fake_loading_gif"
+      "boss_working_late_1_debugging_chal_rahi_thi",
+      "boss_working_late_2_draft_ready_hai",
+      "boss_working_late_3_data_verify_kar_raha_tha",
+      "boss_working_late_4_build_run_ho_raha_tha"
     ],
-    "correctAnswerId": "boss_late_build_logs"
+    "correctAnswerId": "boss_working_late_1_debugging_chal_rahi_thi"
   },
   {
     "id": "boss_client_timezone",
@@ -181,12 +181,12 @@
     ],
     "failLine": "Boss ne recording bhej di. You were absent in 4K.",
     "optionIds": [
-      "boss_client_timezone",
-      "boss_lunch_client_call",
-      "fake_calendar_1970",
-      "weak_alarm_failed"
+      "boss_client_timezone_1_calendar_timezone_wrong_tha",
+      "boss_client_timezone_2_invite_old_mail_mein_tha",
+      "boss_client_timezone_3_reminder_nahi_aaya",
+      "boss_client_timezone_4_previous_meeting_overrun_hui"
     ],
-    "correctAnswerId": "boss_client_timezone"
+    "correctAnswerId": "boss_client_timezone_1_calendar_timezone_wrong_tha"
   },
   {
     "id": "startup_demo_crash",
@@ -202,12 +202,12 @@
     ],
     "failLine": "Investor ne silence ko feature samajh liya.",
     "optionIds": [
-      "boss_demo_backup",
-      "boss_late_build_logs",
-      "weak_manifesting_success",
-      "weak_cloud_angry"
+      "startup_demo_crash_1_crash_logs_check_kar_raha_tha",
+      "startup_demo_crash_2_backup_build_open_kar_raha_tha",
+      "startup_demo_crash_3_net_reconnect_kar_raha_tha",
+      "startup_demo_crash_4_dev_ko_call_kar_raha_tha"
     ],
-    "correctAnswerId": "boss_demo_backup"
+    "correctAnswerId": "startup_demo_crash_1_crash_logs_check_kar_raha_tha"
   },
   {
     "id": "late_home",
@@ -223,12 +223,12 @@
     ],
     "failLine": "Mom ne society CCTV nikalwa liya.",
     "optionIds": [
-      "mom_cab_receipt",
-      "mom_honest_low_battery",
-      "weak_traffic_spiritual",
-      "weak_phone_in_fridge"
+      "late_home_1_cab_late_mili",
+      "late_home_2_office_call_aa_gayi",
+      "late_home_3_metro_miss_ho_gayi",
+      "late_home_4_friend_ko_drop_kiya"
     ],
-    "correctAnswerId": "mom_cab_receipt"
+    "correctAnswerId": "late_home_1_cab_late_mili"
   },
   {
     "id": "mom_medicine",
@@ -244,12 +244,12 @@
     ],
     "failLine": "Mom ne pharmacy uncle ko call kar diya.",
     "optionIds": [
-      "mom_medicine_bill",
-      "mom_cab_receipt",
-      "fake_old_receipt",
-      "weak_universe_testing"
+      "mom_medicine_1_same_medicine_nahi_mili",
+      "mom_medicine_2_shop_band_thi",
+      "mom_medicine_3_prescription_blur_thi",
+      "mom_medicine_4_packet_counter_pe_reh_gaya"
     ],
-    "correctAnswerId": "mom_medicine_bill"
+    "correctAnswerId": "mom_medicine_1_same_medicine_nahi_mili"
   },
   {
     "id": "mom_function_no_show",
@@ -265,12 +265,12 @@
     ],
     "failLine": "Entire family group ne attendance le li.",
     "optionIds": [
-      "mom_function_voice_note",
-      "aunty_sunday_pooja",
-      "weak_respectfully_sleeping",
-      "fake_voice_static"
+      "mom_function_no_show_1_office_call_stretch_ho_gayi",
+      "mom_function_no_show_2_traffic_jam_tha",
+      "mom_function_no_show_3_health_off_thi",
+      "mom_function_no_show_4_time_galat_samjha"
     ],
-    "correctAnswerId": "mom_function_voice_note"
+    "correctAnswerId": "mom_function_no_show_1_office_call_stretch_ho_gayi"
   },
   {
     "id": "mom_dirty_room",
@@ -286,12 +286,12 @@
     ],
     "failLine": "Mom ne inspection mode on kar diya.",
     "optionIds": [
-      "mom_cleaning_before_photo",
-      "landlord_plumber_token",
-      "weak_neighbor_wifi",
-      "fake_blurry_photo"
+      "mom_dirty_room_1_cleaning_start_ki_thi",
+      "mom_dirty_room_2_office_call_aa_gayi",
+      "mom_dirty_room_3_laundry_sort_kar_raha_tha",
+      "mom_dirty_room_4_cupboard_khali_kar_diya"
     ],
-    "correctAnswerId": "mom_cleaning_before_photo"
+    "correctAnswerId": "mom_dirty_room_1_cleaning_start_ki_thi"
   },
   {
     "id": "mom_online_order",
@@ -307,12 +307,12 @@
     ],
     "failLine": "Swiggy notification loud mode mein aa gaya.",
     "optionIds": [
-      "mom_order_for_you",
-      "mom_tiffin_respect",
-      "weak_too_honest",
-      "fake_old_receipt"
+      "mom_online_order_1_khana_khaya_snacks_order_kiye",
+      "mom_online_order_2_lunch_late_hua",
+      "mom_online_order_3_friend_ke_liye_order_tha",
+      "mom_online_order_4_sabzi_khatam_ho_gayi"
     ],
-    "correctAnswerId": "mom_order_for_you"
+    "correctAnswerId": "mom_online_order_1_khana_khaya_snacks_order_kiye"
   },
   {
     "id": "mom_train_delay",
@@ -328,12 +328,12 @@
     ],
     "failLine": "Mom ne platform announcement sun li.",
     "optionIds": [
-      "mom_train_ticket",
-      "mom_cab_receipt",
-      "weak_traffic_spiritual",
-      "fake_screenshot_crop"
+      "mom_train_delay_1_exit_pe_bahut_bheed_thi",
+      "mom_train_delay_2_cab_point_nahi_mila",
+      "mom_train_delay_3_luggage_heavy_tha",
+      "mom_train_delay_4_train_late_lagi"
     ],
-    "correctAnswerId": "mom_train_ticket"
+    "correctAnswerId": "mom_train_delay_1_exit_pe_bahut_bheed_thi"
   },
   {
     "id": "mom_router",
@@ -349,12 +349,12 @@
     ],
     "failLine": "Mom ne Wi-Fi wale uncle ko phone kar diya.",
     "optionIds": [
-      "mom_router_blinking",
-      "mom_video_freeze",
-      "weak_neighbor_wifi",
-      "fake_loading_gif"
+      "mom_router_1_network_drop_ho_gaya",
+      "mom_router_2_battery_low_thi",
+      "mom_router_3_background_noise_tha",
+      "mom_router_4_urgent_call_aa_gayi"
     ],
-    "correctAnswerId": "mom_router_blinking"
+    "correctAnswerId": "mom_router_1_network_drop_ho_gaya"
   },
   {
     "id": "mom_missed_call",
@@ -370,12 +370,12 @@
     ],
     "failLine": "Mom ne papa ko conference call pe daal diya.",
     "optionIds": [
-      "mom_honest_low_battery",
-      "gf_battery_receipt",
-      "weak_mood_buffering",
-      "weak_too_honest"
+      "mom_missed_call_1_phone_silent_pe_tha",
+      "mom_missed_call_2_phone_charging_pe_tha",
+      "mom_missed_call_3_network_issue_tha",
+      "mom_missed_call_4_call_back_karne_wala_tha"
     ],
-    "correctAnswerId": "mom_honest_low_battery"
+    "correctAnswerId": "mom_missed_call_1_phone_silent_pe_tha"
   },
   {
     "id": "mom_food",
@@ -391,12 +391,12 @@
     ],
     "failLine": "Mom ne dabbe se truth smell kar li.",
     "optionIds": [
-      "mom_tiffin_respect",
-      "mom_order_for_you",
-      "weak_vibes_wrong",
-      "fake_old_receipt"
+      "mom_food_1_office_lunch_arrange_tha",
+      "mom_food_2_lunch_skip_ho_gaya",
+      "mom_food_3_tiffin_bag_mein_reh_gaya",
+      "mom_food_4_plan_cancel_ho_gaya"
     ],
-    "correctAnswerId": "mom_tiffin_respect"
+    "correctAnswerId": "mom_food_1_office_lunch_arrange_tha"
   },
   {
     "id": "family_video_background",
@@ -412,12 +412,12 @@
     ],
     "failLine": "Mom ne background zoom kar diya.",
     "optionIds": [
-      "mom_video_freeze",
-      "mom_router_blinking",
-      "weak_phone_in_fridge",
-      "fake_screenshot_low_battery"
+      "family_video_background_1_room_clean_kar_raha_tha",
+      "family_video_background_2_laundry_peeche_thi",
+      "family_video_background_3_camera_angle_galat_tha",
+      "family_video_background_4_friend_ka_bag_tha"
     ],
-    "correctAnswerId": "mom_video_freeze"
+    "correctAnswerId": "family_video_background_1_room_clean_kar_raha_tha"
   },
   {
     "id": "salary_question",
@@ -433,12 +433,12 @@
     ],
     "failLine": "Biodata group mein forward ho gaya.",
     "optionIds": [
-      "aunty_salary_tax",
-      "aunty_salary_rounding",
-      "weak_silence_powerful",
-      "fake_pdf_final_final"
+      "salary_question_1_exact_share_nahi_kar_sakta",
+      "salary_question_2_comfortable_package_hai",
+      "salary_question_3_fixed_plus_variable_hai",
+      "salary_question_4_market_ke_aas_paas_hai"
     ],
-    "correctAnswerId": "aunty_salary_tax"
+    "correctAnswerId": "salary_question_1_exact_share_nahi_kar_sakta"
   },
   {
     "id": "aunty_marriage",
@@ -454,12 +454,12 @@
     ],
     "failLine": "Aunty ne rishta bhej diya.",
     "optionIds": [
-      "aunty_shaadi_elder_first",
-      "aunty_career_blessings",
-      "weak_universe_testing",
-      "weak_main_character"
+      "aunty_marriage_1_career_settle_kar_raha_hoon",
+      "aunty_marriage_2_sahi_person_milne_do",
+      "aunty_marriage_3_ghar_wale_dekh_rahe_hain",
+      "aunty_marriage_4_thoda_time_chahiye"
     ],
-    "correctAnswerId": "aunty_shaadi_elder_first"
+    "correctAnswerId": "aunty_marriage_1_career_settle_kar_raha_hoon"
   },
   {
     "id": "aunty_job_switch",
@@ -475,12 +475,12 @@
     ],
     "failLine": "Aunty ne LinkedIn stalk kar liya.",
     "optionIds": [
-      "aunty_job_learning",
-      "hr_policy_ack",
-      "weak_manifesting_success",
-      "weak_vibes_wrong"
+      "aunty_job_switch_1_better_role_ke_liye",
+      "aunty_job_switch_2_learning_badh_rahi_thi",
+      "aunty_job_switch_3_startup_projects_change_hue",
+      "aunty_job_switch_4_growth_opportunity_better_thi"
     ],
-    "correctAnswerId": "aunty_job_learning"
+    "correctAnswerId": "aunty_job_switch_1_better_role_ke_liye"
   },
   {
     "id": "aunty_biodata_photo",
@@ -496,12 +496,12 @@
     ],
     "failLine": "Aunty ne childhood photo use kar di.",
     "optionIds": [
-      "aunty_photo_formal",
-      "aunty_biodata_update",
-      "fake_blurry_photo",
-      "weak_respectfully_sleeping"
+      "aunty_biodata_photo_1_recent_photo_nahi_hai",
+      "aunty_biodata_photo_2_old_photo_outdated_hai",
+      "aunty_biodata_photo_3_weekend_pe_bhej_dunga",
+      "aunty_biodata_photo_4_photo_shortlist_kar_raha_hoon"
     ],
-    "correctAnswerId": "aunty_photo_formal"
+    "correctAnswerId": "aunty_biodata_photo_1_recent_photo_nahi_hai"
   },
   {
     "id": "aunty_family_whatsapp",
@@ -517,12 +517,12 @@
     ],
     "failLine": "Aunty ne good morning audit chala diya.",
     "optionIds": [
-      "aunty_whatsapp_muted",
-      "mom_honest_low_battery",
-      "weak_too_honest",
-      "fake_voice_static"
+      "aunty_family_whatsapp_1_group_mute_pe_tha",
+      "aunty_family_whatsapp_2_office_mein_busy_tha",
+      "aunty_family_whatsapp_3_call_karke_reply_karna_tha",
+      "aunty_family_whatsapp_4_message_scroll_ho_gaya"
     ],
-    "correctAnswerId": "aunty_whatsapp_muted"
+    "correctAnswerId": "aunty_family_whatsapp_1_group_mute_pe_tha"
   },
   {
     "id": "aunty_salary_round",
@@ -538,12 +538,12 @@
     ],
     "failLine": "Aunty ne calculator nikal liya.",
     "optionIds": [
-      "aunty_salary_rounding",
-      "aunty_salary_tax",
-      "weak_deep_thinking",
-      "fake_bank_pending"
+      "aunty_salary_round_1_exact_breakup_variable_hai",
+      "aunty_salary_round_2_approx_figure_bataya",
+      "aunty_salary_round_3_hr_policy_hai",
+      "aunty_salary_round_4_ctc_aur_in_hand_alag_hai"
     ],
-    "correctAnswerId": "aunty_salary_rounding"
+    "correctAnswerId": "aunty_salary_round_1_exact_breakup_variable_hai"
   },
   {
     "id": "aunty_sunday_visit",
@@ -559,12 +559,12 @@
     ],
     "failLine": "Aunty ne ghar ka route share kar diya.",
     "optionIds": [
-      "aunty_sunday_pooja",
-      "mom_function_voice_note",
-      "weak_alarm_failed",
-      "fake_calendar_1970"
+      "aunty_sunday_visit_1_office_escalation_aa_gaya",
+      "aunty_sunday_visit_2_health_down_thi",
+      "aunty_sunday_visit_3_family_ka_urgent_kaam_tha",
+      "aunty_sunday_visit_4_cab_issue_ho_gaya"
     ],
-    "correctAnswerId": "aunty_sunday_pooja"
+    "correctAnswerId": "aunty_sunday_visit_1_office_escalation_aa_gaya"
   },
   {
     "id": "aunty_biodata_update",
@@ -580,12 +580,12 @@
     ],
     "failLine": "Aunty measuring tape le aayi.",
     "optionIds": [
-      "aunty_biodata_update",
-      "aunty_photo_formal",
-      "fake_screenshot_crop",
-      "weak_cosmic_mercury"
+      "aunty_biodata_update_1_field_fill_karna_miss_hua",
+      "aunty_biodata_update_2_old_template_use_hua",
+      "aunty_biodata_update_3_measurement_confirm_karna_tha",
+      "aunty_biodata_update_4_pdf_export_issue_tha"
     ],
-    "correctAnswerId": "aunty_biodata_update"
+    "correctAnswerId": "aunty_biodata_update_1_field_fill_karna_miss_hua"
   },
   {
     "id": "aunty_career_blessings",
@@ -601,12 +601,12 @@
     ],
     "failLine": "Aunty ne five-year plan mang liya.",
     "optionIds": [
-      "aunty_career_blessings",
-      "aunty_job_learning",
-      "weak_deep_thinking",
-      "weak_manifesting_success"
+      "aunty_career_blessings_1_product_ai_side_grow_karna_hai",
+      "aunty_career_blessings_2_current_role_strong_hai",
+      "aunty_career_blessings_3_options_compare_kar_raha_hoon",
+      "aunty_career_blessings_4_flexible_plan_rakha_hai"
     ],
-    "correctAnswerId": "aunty_career_blessings"
+    "correctAnswerId": "aunty_career_blessings_1_product_ai_side_grow_karna_hai"
   },
   {
     "id": "aunty_network_issue",
@@ -622,12 +622,12 @@
     ],
     "failLine": "Aunty ne landline se call kar diya.",
     "optionIds": [
-      "aunty_network_issue",
-      "mom_router_blinking",
-      "weak_neighbor_wifi",
-      "fake_loading_gif"
+      "aunty_network_issue_1_video_pe_network_weak_tha",
+      "aunty_network_issue_2_mobile_data_switch_kar_raha_tha",
+      "aunty_network_issue_3_phone_heat_ho_gaya",
+      "aunty_network_issue_4_noise_ke_wajah_se_reconnect_kiya"
     ],
-    "correctAnswerId": "aunty_network_issue"
+    "correctAnswerId": "aunty_network_issue_1_video_pe_network_weak_tha"
   },
   {
     "id": "seen_no_reply",
@@ -643,12 +643,12 @@
     ],
     "failLine": "She opened the screenshots folder.",
     "optionIds": [
-      "gf_seen_typing",
-      "gf_call_anxiety",
-      "weak_too_honest",
-      "fake_screenshot_crop"
+      "seen_no_reply_1_reply_se_pehle_call_aa_gayi",
+      "seen_no_reply_2_proper_reply_soch_raha_tha",
+      "seen_no_reply_3_notification_clear_ho_gayi",
+      "seen_no_reply_4_meeting_mein_tha"
     ],
-    "correctAnswerId": "gf_seen_typing"
+    "correctAnswerId": "seen_no_reply_1_reply_se_pehle_call_aa_gayi"
   },
   {
     "id": "date_calendar",
@@ -664,12 +664,12 @@
     ],
     "failLine": "She sent a screenshot named receipts_final_final.",
     "optionIds": [
-      "gf_anniversary_alarm",
-      "gf_calendar_shared",
-      "fake_calendar_1970",
-      "weak_alarm_failed"
+      "date_calendar_1_calendar_sync_issue_tha",
+      "date_calendar_2_surprise_plan_kar_raha_tha",
+      "date_calendar_3_old_phone_se_sync_nahi_hua",
+      "date_calendar_4_reminder_wrong_time_pe_tha"
     ],
-    "correctAnswerId": "gf_anniversary_alarm"
+    "correctAnswerId": "date_calendar_1_calendar_sync_issue_tha"
   },
   {
     "id": "girlfriend_plan_cancel",
@@ -685,12 +685,12 @@
     ],
     "failLine": "She asked one-word question: real?",
     "optionIds": [
-      "gf_plan_migraine",
-      "gf_call_anxiety",
-      "weak_vibes_wrong",
-      "weak_universe_testing"
+      "girlfriend_plan_cancel_1_office_escalation_aa_gaya",
+      "girlfriend_plan_cancel_2_health_off_thi",
+      "girlfriend_plan_cancel_3_family_ka_urgent_kaam_tha",
+      "girlfriend_plan_cancel_4_cab_timing_mess_ho_gayi"
     ],
-    "correctAnswerId": "gf_plan_migraine"
+    "correctAnswerId": "girlfriend_plan_cancel_1_office_escalation_aa_gaya"
   },
   {
     "id": "girlfriend_story_seen",
@@ -706,12 +706,12 @@
     ],
     "failLine": "She made a slideshow of evidence.",
     "optionIds": [
-      "gf_story_auto_open",
-      "gf_seen_typing",
-      "weak_main_character",
-      "fake_loading_gif"
+      "girlfriend_story_seen_1_story_auto_open_ho_gayi",
+      "girlfriend_story_seen_2_reply_soch_raha_tha",
+      "girlfriend_story_seen_3_chat_notification_miss_hui",
+      "girlfriend_story_seen_4_phone_kisi_aur_ke_paas_tha"
     ],
-    "correctAnswerId": "gf_story_auto_open"
+    "correctAnswerId": "girlfriend_story_seen_1_story_auto_open_ho_gayi"
   },
   {
     "id": "girlfriend_location",
@@ -727,12 +727,12 @@
     ],
     "failLine": "She zoomed into the map.",
     "optionIds": [
-      "gf_location_old_cache",
-      "gf_battery_receipt",
-      "fake_screenshot_low_battery",
-      "weak_phone_in_fridge"
+      "girlfriend_location_1_tower_location_galat_thi",
+      "girlfriend_location_2_groceries_lene_gaya_tha",
+      "girlfriend_location_3_friend_ko_pick_kiya",
+      "girlfriend_location_4_app_old_location_dikha_raha_tha"
     ],
-    "correctAnswerId": "gf_location_old_cache"
+    "correctAnswerId": "girlfriend_location_1_tower_location_galat_thi"
   },
   {
     "id": "girlfriend_gift_late",
@@ -748,12 +748,12 @@
     ],
     "failLine": "She checked the empty doorstep.",
     "optionIds": [
-      "gf_gift_tracking",
-      "gf_calendar_shared",
-      "fake_old_receipt",
-      "weak_manifesting_success"
+      "girlfriend_gift_late_1_delivery_delay_ho_gaya",
+      "girlfriend_gift_late_2_address_confirm_pending_tha",
+      "girlfriend_gift_late_3_same_day_delivery_nahi_thi",
+      "girlfriend_gift_late_4_better_gift_choose_kar_raha_tha"
     ],
-    "correctAnswerId": "gf_gift_tracking"
+    "correctAnswerId": "girlfriend_gift_late_1_delivery_delay_ho_gaya"
   },
   {
     "id": "girlfriend_same_excuse",
@@ -769,12 +769,12 @@
     ],
     "failLine": "She quoted your 2022 message.",
     "optionIds": [
-      "gf_new_excuse_note",
-      "gf_call_anxiety",
-      "weak_too_honest",
-      "weak_silence_powerful"
+      "girlfriend_same_excuse_1_situation_same_ho_gayi",
+      "girlfriend_same_excuse_2_shortcut_nahi_maar_raha",
+      "girlfriend_same_excuse_3_pehle_explain_nahi_kar_paya",
+      "girlfriend_same_excuse_4_is_baar_proof_bhi_hai"
     ],
-    "correctAnswerId": "gf_new_excuse_note"
+    "correctAnswerId": "girlfriend_same_excuse_1_situation_same_ho_gayi"
   },
   {
     "id": "girlfriend_battery_dead",
@@ -790,12 +790,12 @@
     ],
     "failLine": "She sent the green dot screenshot.",
     "optionIds": [
-      "gf_battery_receipt",
-      "gf_location_old_cache",
-      "fake_screenshot_low_battery",
-      "weak_cloud_angry"
+      "girlfriend_battery_dead_1_whatsapp_web_open_tha",
+      "girlfriend_battery_dead_2_phone_charging_pe_tha",
+      "girlfriend_battery_dead_3_online_status_delay_hua",
+      "girlfriend_battery_dead_4_tablet_pe_account_open_tha"
     ],
-    "correctAnswerId": "gf_battery_receipt"
+    "correctAnswerId": "girlfriend_battery_dead_1_whatsapp_web_open_tha"
   },
   {
     "id": "girlfriend_double_booked",
@@ -811,12 +811,12 @@
     ],
     "failLine": "She found the other invite.",
     "optionIds": [
-      "gf_calendar_shared",
-      "gf_anniversary_alarm",
-      "fake_calendar_1970",
-      "weak_deep_thinking"
+      "girlfriend_double_booked_1_calendar_overlap_miss_hua",
+      "girlfriend_double_booked_2_ek_plan_tentative_tha",
+      "girlfriend_double_booked_3_time_slots_alag_samjhe",
+      "girlfriend_double_booked_4_office_plan_aa_gaya"
     ],
-    "correctAnswerId": "gf_calendar_shared"
+    "correctAnswerId": "girlfriend_double_booked_1_calendar_overlap_miss_hua"
   },
   {
     "id": "girlfriend_call_cut",
@@ -832,12 +832,12 @@
     ],
     "failLine": "She counted the seconds.",
     "optionIds": [
-      "gf_call_anxiety",
-      "gf_new_excuse_note",
-      "weak_mood_buffering",
-      "fake_voice_static"
+      "girlfriend_call_cut_1_app_freeze_ho_gayi",
+      "girlfriend_call_cut_2_urgent_message_aa_gaya",
+      "girlfriend_call_cut_3_phone_hang_ho_gaya",
+      "girlfriend_call_cut_4_call_back_better_laga"
     ],
-    "correctAnswerId": "gf_call_anxiety"
+    "correctAnswerId": "girlfriend_call_cut_1_app_freeze_ho_gayi"
   },
   {
     "id": "sick_leave_party",
@@ -853,12 +853,12 @@
     ],
     "failLine": "HR has joined the chat.",
     "optionIds": [
-      "hr_doctor_certificate",
-      "hr_policy_ack",
-      "fake_old_receipt",
-      "weak_main_character"
+      "sick_leave_party_1_old_story_upload_ho_gayi",
+      "sick_leave_party_2_friend_ne_tag_kiya",
+      "sick_leave_party_3_story_previous_night_ki_thi",
+      "sick_leave_party_4_medicine_lene_gaya_tha"
     ],
-    "correctAnswerId": "hr_doctor_certificate"
+    "correctAnswerId": "sick_leave_party_1_old_story_upload_ho_gayi"
   },
   {
     "id": "hr_asap",
@@ -874,12 +874,12 @@
     ],
     "failLine": "HR booked a meeting called Alignment.",
     "optionIds": [
-      "hr_goa_work_log",
-      "hr_meeting_notes",
-      "weak_vibes_wrong",
-      "fake_screenshot_crop"
+      "hr_asap_1_remote_work_kar_raha_tha",
+      "hr_asap_2_status_joke_tha",
+      "hr_asap_3_travel_tha_logged_in_tha",
+      "hr_asap_4_old_location_pick_hui"
     ],
-    "correctAnswerId": "hr_goa_work_log"
+    "correctAnswerId": "hr_asap_1_remote_work_kar_raha_tha"
   },
   {
     "id": "hr_startup_fire",
@@ -895,12 +895,12 @@
     ],
     "failLine": "HR added your manager to the thread.",
     "optionIds": [
-      "hr_founder_permission",
-      "hr_policy_ack",
-      "weak_manifesting_success",
-      "fake_pdf_final_final"
+      "hr_startup_fire_1_recording_lunch_break_mein_thi",
+      "hr_startup_fire_2_approved_discussion_tha",
+      "hr_startup_fire_3_calendar_block_tha",
+      "hr_startup_fire_4_old_commitment_tha"
     ],
-    "correctAnswerId": "hr_founder_permission"
+    "correctAnswerId": "hr_startup_fire_1_recording_lunch_break_mein_thi"
   },
   {
     "id": "hr_timesheet",
@@ -916,12 +916,12 @@
     ],
     "failLine": "HR opened Excel like a weapon.",
     "optionIds": [
-      "hr_timesheet_draft",
-      "hr_meeting_notes",
-      "fake_email_draft",
-      "weak_deep_thinking"
+      "hr_timesheet_1_draft_save_blank_submit_hua",
+      "hr_timesheet_2_jira_hours_logged_hain",
+      "hr_timesheet_3_template_load_nahi_hua",
+      "hr_timesheet_4_placeholder_submit_ho_gaya"
     ],
-    "correctAnswerId": "hr_timesheet_draft"
+    "correctAnswerId": "hr_timesheet_1_draft_save_blank_submit_hua"
   },
   {
     "id": "hr_policy_training",
@@ -937,12 +937,12 @@
     ],
     "failLine": "HR added completion deadline in bold.",
     "optionIds": [
-      "hr_training_certificate",
-      "hr_policy_ack",
-      "weak_respectfully_sleeping",
-      "fake_loading_gif"
+      "hr_policy_training_1_client_escalation_overlap_tha",
+      "hr_policy_training_2_invite_calendar_mein_nahi_tha",
+      "hr_policy_training_3_recording_dekhni_thi",
+      "hr_policy_training_4_login_issue_tha"
     ],
-    "correctAnswerId": "hr_training_certificate"
+    "correctAnswerId": "hr_policy_training_1_client_escalation_overlap_tha"
   },
   {
     "id": "hr_leave_balance",
@@ -958,12 +958,12 @@
     ],
     "failLine": "HR ne portal screenshot bhej diya.",
     "optionIds": [
-      "hr_leave_portal_bug",
-      "hr_timesheet_draft",
-      "fake_calendar_1970",
-      "weak_cosmic_mercury"
+      "hr_leave_balance_1_comp_off_adjust_nahi_hua",
+      "hr_leave_balance_2_half_day_full_count_hua",
+      "hr_leave_balance_3_old_correction_pending_hai",
+      "hr_leave_balance_4_payroll_sync_delay_hai"
     ],
-    "correctAnswerId": "hr_leave_portal_bug"
+    "correctAnswerId": "hr_leave_balance_1_comp_off_adjust_nahi_hua"
   },
   {
     "id": "hr_work_from_cafe",
@@ -979,12 +979,12 @@
     ],
     "failLine": "HR found the latte line item.",
     "optionIds": [
-      "hr_cafe_wifi_invoice",
-      "hr_goa_work_log",
-      "weak_cat_keyboard",
-      "weak_vibes_wrong"
+      "hr_work_from_cafe_1_cafe_wi_fi_se_work_kiya",
+      "hr_work_from_cafe_2_quiet_place_chahiye_tha",
+      "hr_work_from_cafe_3_power_cut_tha",
+      "hr_work_from_cafe_4_lunch_bill_tha"
     ],
-    "correctAnswerId": "hr_cafe_wifi_invoice"
+    "correctAnswerId": "hr_work_from_cafe_1_cafe_wi_fi_se_work_kiya"
   },
   {
     "id": "hr_expense_bill",
@@ -1000,12 +1000,12 @@
     ],
     "failLine": "Finance CC mein aa gaya.",
     "optionIds": [
-      "hr_expense_gst_bill",
-      "hr_cafe_wifi_invoice",
-      "fake_bank_pending",
-      "weak_auto_correct"
+      "hr_expense_bill_1_duplicate_bill_mangaya_hai",
+      "hr_expense_bill_2_receipt_spam_mein_gayi",
+      "hr_expense_bill_3_physical_bill_bag_mein_hai",
+      "hr_expense_bill_4_attachment_miss_ho_gaya"
     ],
-    "correctAnswerId": "hr_expense_gst_bill"
+    "correctAnswerId": "hr_expense_bill_1_duplicate_bill_mangaya_hai"
   },
   {
     "id": "hr_policy_ack",
@@ -1021,12 +1021,12 @@
     ],
     "failLine": "HR scheduled a gentle reminder storm.",
     "optionIds": [
-      "hr_policy_ack",
-      "hr_training_certificate",
-      "weak_silence_powerful",
-      "fake_email_draft"
+      "hr_policy_ack_1_button_click_miss_hua",
+      "hr_policy_ack_2_portal_login_issue_tha",
+      "hr_policy_ack_3_policy_review_kar_raha_tha",
+      "hr_policy_ack_4_reminder_spam_mein_tha"
     ],
-    "correctAnswerId": "hr_policy_ack"
+    "correctAnswerId": "hr_policy_ack_1_button_click_miss_hua"
   },
   {
     "id": "startup_pitch_numbers",
@@ -1042,12 +1042,12 @@
     ],
     "failLine": "HR opened version control.",
     "optionIds": [
-      "hr_meeting_notes",
-      "hr_founder_permission",
-      "fake_pdf_final_final",
-      "weak_cat_keyboard"
+      "startup_pitch_numbers_1_deck_latest_forecast_tha",
+      "startup_pitch_numbers_2_rounding_difference_tha",
+      "startup_pitch_numbers_3_sheet_refresh_nahi_hui",
+      "startup_pitch_numbers_4_finance_confirmation_pending_tha"
     ],
-    "correctAnswerId": "hr_meeting_notes"
+    "correctAnswerId": "startup_pitch_numbers_1_deck_latest_forecast_tha"
   },
   {
     "id": "rent_late",
@@ -1063,12 +1063,12 @@
     ],
     "failLine": "Landlord is outside your door.",
     "optionIds": [
-      "landlord_bank_delay",
-      "landlord_polite_extension",
-      "weak_deep_thinking",
-      "fake_bank_pending"
+      "rent_late_1_salary_credit_delay_hua",
+      "rent_late_2_bank_transfer_fail_hua",
+      "rent_late_3_upi_limit_hit_ho_gayi",
+      "rent_late_4_emergency_expense_aa_gaya"
     ],
-    "correctAnswerId": "landlord_bank_delay"
+    "correctAnswerId": "rent_late_1_salary_credit_delay_hua"
   },
   {
     "id": "rent_transaction",
@@ -1084,12 +1084,12 @@
     ],
     "failLine": "Landlord ne bank statement khol liya.",
     "optionIds": [
-      "landlord_payment_ref",
-      "landlord_bank_delay",
-      "fake_bank_pending",
-      "fake_screenshot_crop"
+      "rent_transaction_1_payment_pending_dikha_raha_hai",
+      "rent_transaction_2_screenshot_old_phone_mein_hai",
+      "rent_transaction_3_transaction_pending_hai",
+      "rent_transaction_4_receipt_download_nahi_hui"
     ],
-    "correctAnswerId": "landlord_payment_ref"
+    "correctAnswerId": "rent_transaction_1_payment_pending_dikha_raha_hai"
   },
   {
     "id": "landlord_water_bill",
@@ -1105,12 +1105,12 @@
     ],
     "failLine": "Landlord ne meter reading mang li.",
     "optionIds": [
-      "landlord_water_meter",
-      "landlord_society_notice",
-      "weak_cosmic_mercury",
-      "fake_blurry_photo"
+      "landlord_water_bill_1_flush_tank_leak_tha",
+      "landlord_water_bill_2_meter_estimate_adjust_hua",
+      "landlord_water_bill_3_guest_stay_tha",
+      "landlord_water_bill_4_previous_pending_add_hua"
     ],
-    "correctAnswerId": "landlord_water_meter"
+    "correctAnswerId": "landlord_water_bill_1_flush_tank_leak_tha"
   },
   {
     "id": "landlord_party_noise",
@@ -1126,12 +1126,12 @@
     ],
     "failLine": "Neighbour uncle became witness.",
     "optionIds": [
-      "landlord_noise_guest",
-      "landlord_guest_entry",
-      "weak_main_character",
-      "fake_voice_static"
+      "landlord_party_noise_1_furniture_shift_kar_raha_tha",
+      "landlord_party_noise_2_repair_wale_late_aaye",
+      "landlord_party_noise_3_guest_luggage_move_kiya",
+      "landlord_party_noise_4_tv_volume_high_tha"
     ],
-    "correctAnswerId": "landlord_noise_guest"
+    "correctAnswerId": "landlord_party_noise_1_furniture_shift_kar_raha_tha"
   },
   {
     "id": "landlord_deposit",
@@ -1147,12 +1147,12 @@
     ],
     "failLine": "Landlord ne old diary khol li.",
     "optionIds": [
-      "landlord_deposit_receipt",
-      "landlord_payment_ref",
-      "fake_old_receipt",
-      "weak_cloud_angry"
+      "landlord_deposit_1_bank_mail_mein_hai",
+      "landlord_deposit_2_whatsapp_chat_mein_hai",
+      "landlord_deposit_3_drive_mein_pdf_hai",
+      "landlord_deposit_4_reference_number_hai"
     ],
-    "correctAnswerId": "landlord_deposit_receipt"
+    "correctAnswerId": "landlord_deposit_1_bank_mail_mein_hai"
   },
   {
     "id": "landlord_broken_tap",
@@ -1168,12 +1168,12 @@
     ],
     "failLine": "Landlord brought plumber and judgement.",
     "optionIds": [
-      "landlord_plumber_token",
-      "landlord_water_meter",
-      "weak_neighbor_wifi",
-      "fake_blurry_photo"
+      "landlord_broken_tap_1_initially_minor_leak_laga",
+      "landlord_broken_tap_2_plumber_ko_call_kiya",
+      "landlord_broken_tap_3_message_send_miss_hua",
+      "landlord_broken_tap_4_roommate_ne_bola_inform_kiya"
     ],
-    "correctAnswerId": "landlord_plumber_token"
+    "correctAnswerId": "landlord_broken_tap_1_initially_minor_leak_laga"
   },
   {
     "id": "landlord_guest",
@@ -1189,12 +1189,12 @@
     ],
     "failLine": "Landlord counted the slippers.",
     "optionIds": [
-      "landlord_guest_entry",
-      "landlord_noise_guest",
-      "weak_phone_in_fridge",
-      "fake_email_draft"
+      "landlord_guest_1_emergency_guest_tha",
+      "landlord_guest_2_family_member_tha",
+      "landlord_guest_3_permission_message_miss_hua",
+      "landlord_guest_4_stay_unexpectedly_extend_hua"
     ],
-    "correctAnswerId": "landlord_guest_entry"
+    "correctAnswerId": "landlord_guest_1_emergency_guest_tha"
   },
   {
     "id": "landlord_upi_limit",
@@ -1210,12 +1210,12 @@
     ],
     "failLine": "Landlord ne QR code refresh kiya.",
     "optionIds": [
-      "landlord_upi_limit",
-      "landlord_payment_ref",
-      "fake_bank_pending",
-      "weak_auto_correct"
+      "landlord_upi_limit_1_failed_screenshot_bhej_raha_hoon",
+      "landlord_upi_limit_2_bank_sms_forward_karta_hoon",
+      "landlord_upi_limit_3_pending_se_failed_hua",
+      "landlord_upi_limit_4_app_history_refresh_nahi_hui"
     ],
-    "correctAnswerId": "landlord_upi_limit"
+    "correctAnswerId": "landlord_upi_limit_1_failed_screenshot_bhej_raha_hoon"
   },
   {
     "id": "landlord_society_notice",
@@ -1231,12 +1231,12 @@
     ],
     "failLine": "Secretary uncle entered the chat.",
     "optionIds": [
-      "landlord_society_notice",
-      "landlord_guest_entry",
-      "fake_pdf_final_final",
-      "weak_vibes_wrong"
+      "landlord_society_notice_1_wrong_flat_number_tag_hua",
+      "landlord_society_notice_2_delivery_wrong_gate_se_gayi",
+      "landlord_society_notice_3_guard_ne_old_entry_repeat_ki",
+      "landlord_society_notice_4_society_office_clarify_kar_raha_hoon"
     ],
-    "correctAnswerId": "landlord_society_notice"
+    "correctAnswerId": "landlord_society_notice_1_wrong_flat_number_tag_hua"
   },
   {
     "id": "landlord_extension",
@@ -1252,11 +1252,11 @@
     ],
     "failLine": "Landlord ne calendar pe red circle bana diya.",
     "optionIds": [
-      "landlord_polite_extension",
-      "landlord_bank_delay",
-      "weak_universe_testing",
-      "weak_cat_keyboard"
+      "landlord_extension_1_salary_cycle_mismatch_hai",
+      "landlord_extension_2_payment_delay_ho_jaati_hai",
+      "landlord_extension_3_auto_transfer_date_wrong_hai",
+      "landlord_extension_4_next_month_se_regular_kar_dunga"
     ],
-    "correctAnswerId": "landlord_polite_extension"
+    "correctAnswerId": "landlord_extension_1_salary_cycle_mismatch_hai"
   }
 ]
